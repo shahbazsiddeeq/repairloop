@@ -1,0 +1,80 @@
+{
+  "run": "gatecheck2",
+  "ratio": 1.5,
+  "mean_abs_real": 0.3125,
+  "mean_abs_null": 0.20833333333333334,
+  "rows": [
+    {
+      "key": "bigcodebench-full::BigCodeBench/8::code-open::N",
+      "arm": "N",
+      "delta_gap_real": 0.75,
+      "delta_gap_null": -0.5
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/8::code-open::EXEC-F",
+      "arm": "EXEC-F",
+      "delta_gap_real": 0.75,
+      "delta_gap_null": -0.5
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/8::code-open::EXEC-G",
+      "arm": "EXEC-G",
+      "delta_gap_real": 0.75,
+      "delta_gap_null": -0.5
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/8::code-open::ALL-F",
+      "arm": "ALL-F",
+      "delta_gap_real": 0.75,
+      "delta_gap_null": -0.5
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/8::code-open::ALL-G",
+      "arm": "ALL-G",
+      "delta_gap_real": 0.75,
+      "delta_gap_null": -0.5
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/35::code-open::N",
+      "arm": "N",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/35::code-open::EXEC-F",
+      "arm": "EXEC-F",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/35::code-open::EXEC-G",
+      "arm": "EXEC-G",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/35::code-open::ALL-F",
+      "arm": "ALL-F",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/35::code-open::ALL-G",
+      "arm": "ALL-G",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/66::frontier::N",
+      "arm": "N",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    },
+    {
+      "key": "bigcodebench-full::BigCodeBench/66::frontier::EXEC-F",
+      "arm": "EXEC-F",
+      "delta_gap_real": 0.0,
+      "delta_gap_null": 0.0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "N",
+    "EXEC-F",
+    "EXEC-G",
+    "ALL-F",
+    "ALL-G"
+  ],
+  "budget_tokens": null,
+  "dry_run": true,
+  "horizon": 2,
+  "models": [
+    {
+      "class": "ScriptedModel",
+      "name": "dry-run-stub"
+    }
+  ],
+  "run_id": "partest",
+  "sample_seed": 20260817,
+  "started_at": "2026-08-17T23:53:02",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "task_limit": 6
+}

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repairloop"
+version = "0.1.0"
+description = "Decomposing the iterative LLM code-repair loop into feedback channel and acceptance policy, measured against held-out tests"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Anonymous" },
+]
+keywords = ["empirical software engineering", "program repair", "large language models", "test overfitting"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+
+# Runtime dependencies are duplicated in requirements.txt, which stays the
+# canonical pinned list used to build the environments. This block exists so
+# `pip install -e .` alone yields a working package; it is deliberately loose
+# because the versions that matter for RESULTS are the grading environment's,
+# pinned separately in constraints-grade.txt.
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "statsmodels>=0.14",
+    "scipy>=1.12",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# Static-analysis channel for the ALL-* arms. Separated because the grading
+# sandbox does not need them and installing them there would perturb it.
+quality = ["flake8>=7.0", "radon>=6.0", "bandit>=1.7"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+# Without this, `pytest` from a fresh clone cannot import the package and every
+# test module fails at collection. It previously worked only because the
+# developer shell exported PYTHONPATH=src by hand -- exactly the kind of
+# undocumented local state an artifact evaluation is meant to catch.
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

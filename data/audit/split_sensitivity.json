@@ -1,0 +1,154 @@
+{
+ "churn": {
+  "s1": {
+   "moves": {
+    "repairable->signal_only": 12,
+    "repairable->silent_wrong": 44,
+    "signal_only->repairable": 17,
+    "signal_only->silent_wrong": 118,
+    "silent_wrong->repairable": 50,
+    "silent_wrong->signal_only": 134
+   },
+   "same": 2907,
+   "total": 3282
+  },
+  "s2": {
+   "moves": {
+    "repairable->signal_only": 13,
+    "repairable->silent_wrong": 28,
+    "signal_only->repairable": 16,
+    "signal_only->silent_wrong": 120,
+    "silent_wrong->repairable": 49,
+    "silent_wrong->signal_only": 127
+   },
+   "same": 2929,
+   "total": 3282
+  },
+  "s3": {
+   "moves": {
+    "repairable->signal_only": 14,
+    "repairable->silent_wrong": 40,
+    "signal_only->repairable": 19,
+    "signal_only->silent_wrong": 123,
+    "silent_wrong->repairable": 38,
+    "silent_wrong->signal_only": 124
+   },
+   "same": 2924,
+   "total": 3282
+  },
+  "s4": {
+   "moves": {
+    "repairable->signal_only": 24,
+    "repairable->silent_wrong": 48,
+    "signal_only->repairable": 17,
+    "signal_only->silent_wrong": 112,
+    "silent_wrong->repairable": 46,
+    "silent_wrong->signal_only": 113
+   },
+   "same": 2922,
+   "total": 3282
+  }
+ },
+ "recorded_stratum_agreement": {
+  "False": 11,
+  "True": 3271
+ },
+ "salts": [
+  "s1",
+  "s2",
+  "s3",
+  "s4"
+ ],
+ "silent_wrong_endpoints": {
+  "orig": {
+   "EXEC-F": {
+    "endpoint": 0.0682,
+    "n": 352
+   },
+   "EXEC-F/both": {
+    "endpoint": 0.0682,
+    "n": 352
+   },
+   "N": {
+    "endpoint": 0.1477,
+    "n": 352
+   },
+   "N/both": {
+    "endpoint": 0.1477,
+    "n": 352
+   }
+  },
+  "s1": {
+   "EXEC-F": {
+    "endpoint": 0.3102,
+    "n": 332
+   },
+   "EXEC-F/both": {
+    "endpoint": 0.0882,
+    "n": 170
+   },
+   "N": {
+    "endpoint": 0.1265,
+    "n": 332
+   },
+   "N/both": {
+    "endpoint": 0.1647,
+    "n": 170
+   }
+  },
+  "s2": {
+   "EXEC-F": {
+    "endpoint": 0.2654,
+    "n": 324
+   },
+   "EXEC-F/both": {
+    "endpoint": 0.0734,
+    "n": 177
+   },
+   "N": {
+    "endpoint": 0.1019,
+    "n": 324
+   },
+   "N/both": {
+    "endpoint": 0.1186,
+    "n": 177
+   }
+  },
+  "s3": {
+   "EXEC-F": {
+    "endpoint": 0.2691,
+    "n": 353
+   },
+   "EXEC-F/both": {
+    "endpoint": 0.0419,
+    "n": 191
+   },
+   "N": {
+    "endpoint": 0.1218,
+    "n": 353
+   },
+   "N/both": {
+    "endpoint": 0.1518,
+    "n": 191
+   }
+  },
+  "s4": {
+   "EXEC-F": {
+    "endpoint": 0.2699,
+    "n": 352
+   },
+   "EXEC-F/both": {
+    "endpoint": 0.0777,
+    "n": 193
+   },
+   "N": {
+    "endpoint": 0.1392,
+    "n": 352
+   },
+   "N/both": {
+    "endpoint": 0.1606,
+    "n": 193
+   }
+  }
+ }
+}

@@ -1,0 +1,1005 @@
+{
+  "exclusions": [],
+  "license": "Apache-2.0",
+  "split_rule": "Upstream distributes each task's inputs in two fields: 'base_input', the original benchmark test inputs, and 'plus_input', the inputs EvalPlus generated to expose plausible-but-wrong solutions. We use the original inputs as the visible set and the generated inputs as the hidden set. No test is written, moved, or modified by us; the partition is upstream's own distinction between the original suite and its strengthened extension. Each input case is one test unit, identified by its index within its field. Tasks with an empty side are excluded.",
+  "stats": {
+    "hidden_median": 973,
+    "hidden_min": 2,
+    "hidden_total": 122683,
+    "tasks": 164,
+    "tasks_hidden_smaller_than_visible": 1,
+    "visible_median": 7,
+    "visible_min": 1,
+    "visible_total": 1570
+  },
+  "substrate": "humanevalplus",
+  "tasks": [
+    {
+      "n_hidden": 999,
+      "n_visible": 7,
+      "split_fingerprint": "4a0143fa42a3b9f5",
+      "task_id": "HumanEval/0"
+    },
+    {
+      "n_hidden": 83,
+      "n_visible": 4,
+      "split_fingerprint": "030c92a571773424",
+      "task_id": "HumanEval/1"
+    },
+    {
+      "n_hidden": 780,
+      "n_visible": 5,
+      "split_fingerprint": "9ee46f71b465b87d",
+      "task_id": "HumanEval/10"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 5,
+      "split_fingerprint": "7e16373f1bcd5c39",
+      "task_id": "HumanEval/100"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 6,
+      "split_fingerprint": "907e5418d1379151",
+      "task_id": "HumanEval/101"
+    },
+    {
+      "n_hidden": 944,
+      "n_visible": 8,
+      "split_fingerprint": "a74b8d6f853ec1c7",
+      "task_id": "HumanEval/102"
+    },
+    {
+      "n_hidden": 939,
+      "n_visible": 12,
+      "split_fingerprint": "85f982b133d449fd",
+      "task_id": "HumanEval/103"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 4,
+      "split_fingerprint": "79a16e82bf435f08",
+      "task_id": "HumanEval/104"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 5,
+      "split_fingerprint": "58d61cb482e1782d",
+      "task_id": "HumanEval/105"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 4,
+      "split_fingerprint": "772738276cc02852",
+      "task_id": "HumanEval/106"
+    },
+    {
+      "n_hidden": 169,
+      "n_visible": 8,
+      "split_fingerprint": "084d6e2ad30e0b3a",
+      "task_id": "HumanEval/107"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 8,
+      "split_fingerprint": "d61cbe2fbfc07e19",
+      "task_id": "HumanEval/108"
+    },
+    {
+      "n_hidden": 953,
+      "n_visible": 5,
+      "split_fingerprint": "a1d1583c69208040",
+      "task_id": "HumanEval/109"
+    },
+    {
+      "n_hidden": 405,
+      "n_visible": 3,
+      "split_fingerprint": "6f8f8b880852bbed",
+      "task_id": "HumanEval/11"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 7,
+      "split_fingerprint": "38d3a181e5f2b63e",
+      "task_id": "HumanEval/110"
+    },
+    {
+      "n_hidden": 655,
+      "n_visible": 8,
+      "split_fingerprint": "8716efb038595767",
+      "task_id": "HumanEval/111"
+    },
+    {
+      "n_hidden": 997,
+      "n_visible": 9,
+      "split_fingerprint": "5f7232a81cf03d39",
+      "task_id": "HumanEval/112"
+    },
+    {
+      "n_hidden": 983,
+      "n_visible": 3,
+      "split_fingerprint": "08ceb0a7e385e03a",
+      "task_id": "HumanEval/113"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 12,
+      "split_fingerprint": "37ab39922e009a33",
+      "task_id": "HumanEval/114"
+    },
+    {
+      "n_hidden": 801,
+      "n_visible": 5,
+      "split_fingerprint": "b78919e28dd3e049",
+      "task_id": "HumanEval/115"
+    },
+    {
+      "n_hidden": 722,
+      "n_visible": 8,
+      "split_fingerprint": "13f95e7532df91d1",
+      "task_id": "HumanEval/116"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 14,
+      "split_fingerprint": "1c296a872b11e018",
+      "task_id": "HumanEval/117"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 13,
+      "split_fingerprint": "6465f3a42db58c33",
+      "task_id": "HumanEval/118"
+    },
+    {
+      "n_hidden": 648,
+      "n_visible": 12,
+      "split_fingerprint": "d887a5394693b74a",
+      "task_id": "HumanEval/119"
+    },
+    {
+      "n_hidden": 933,
+      "n_visible": 3,
+      "split_fingerprint": "9ba0af3e3320b696",
+      "task_id": "HumanEval/12"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 11,
+      "split_fingerprint": "331d18aa5046cdcb",
+      "task_id": "HumanEval/120"
+    },
+    {
+      "n_hidden": 998,
+      "n_visible": 7,
+      "split_fingerprint": "00922ca71f6b715d",
+      "task_id": "HumanEval/121"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "095ff6819668540f",
+      "task_id": "HumanEval/122"
+    },
+    {
+      "n_hidden": 139,
+      "n_visible": 4,
+      "split_fingerprint": "f62903a00ca604eb",
+      "task_id": "HumanEval/123"
+    },
+    {
+      "n_hidden": 985,
+      "n_visible": 16,
+      "split_fingerprint": "5b9f34d268ab8b9f",
+      "task_id": "HumanEval/124"
+    },
+    {
+      "n_hidden": 804,
+      "n_visible": 8,
+      "split_fingerprint": "0270a7606228cdba",
+      "task_id": "HumanEval/125"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 13,
+      "split_fingerprint": "ad622ce19af43d42",
+      "task_id": "HumanEval/126"
+    },
+    {
+      "n_hidden": 580,
+      "n_visible": 8,
+      "split_fingerprint": "8fc80c1be8ae8a97",
+      "task_id": "HumanEval/127"
+    },
+    {
+      "n_hidden": 995,
+      "n_visible": 8,
+      "split_fingerprint": "6ee0333144f7acad",
+      "task_id": "HumanEval/128"
+    },
+    {
+      "n_hidden": 189,
+      "n_visible": 10,
+      "split_fingerprint": "a80fd3e22f2d3d3b",
+      "task_id": "HumanEval/129"
+    },
+    {
+      "n_hidden": 987,
+      "n_visible": 4,
+      "split_fingerprint": "407448bbf0e6abc2",
+      "task_id": "HumanEval/13"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 10,
+      "split_fingerprint": "63ffe3c168587bba",
+      "task_id": "HumanEval/130"
+    },
+    {
+      "n_hidden": 230,
+      "n_visible": 7,
+      "split_fingerprint": "ffc410ee61a58dcf",
+      "task_id": "HumanEval/131"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 14,
+      "split_fingerprint": "52748861bc92ed80",
+      "task_id": "HumanEval/132"
+    },
+    {
+      "n_hidden": 998,
+      "n_visible": 12,
+      "split_fingerprint": "d7921d1b1c16ff3c",
+      "task_id": "HumanEval/133"
+    },
+    {
+      "n_hidden": 991,
+      "n_visible": 10,
+      "split_fingerprint": "b700d50933cf0862",
+      "task_id": "HumanEval/134"
+    },
+    {
+      "n_hidden": 970,
+      "n_visible": 5,
+      "split_fingerprint": "f25833defecc8491",
+      "task_id": "HumanEval/135"
+    },
+    {
+      "n_hidden": 998,
+      "n_visible": 11,
+      "split_fingerprint": "0c3f4d5b19de0634",
+      "task_id": "HumanEval/136"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 8,
+      "split_fingerprint": "222465bb96cee2df",
+      "task_id": "HumanEval/137"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 8,
+      "split_fingerprint": "bc9524909950a457",
+      "task_id": "HumanEval/138"
+    },
+    {
+      "n_hidden": 127,
+      "n_visible": 4,
+      "split_fingerprint": "ed93ebc133f78b6c",
+      "task_id": "HumanEval/139"
+    },
+    {
+      "n_hidden": 903,
+      "n_visible": 3,
+      "split_fingerprint": "b92b603980c52cd0",
+      "task_id": "HumanEval/14"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "f1770fc62ddd8689",
+      "task_id": "HumanEval/140"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 26,
+      "split_fingerprint": "aca922d1e9ed41d4",
+      "task_id": "HumanEval/141"
+    },
+    {
+      "n_hidden": 997,
+      "n_visible": 11,
+      "split_fingerprint": "048db1d36efdc82e",
+      "task_id": "HumanEval/142"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 7,
+      "split_fingerprint": "4b3673a77431e3ad",
+      "task_id": "HumanEval/143"
+    },
+    {
+      "n_hidden": 998,
+      "n_visible": 13,
+      "split_fingerprint": "ad82d0ab162df516",
+      "task_id": "HumanEval/144"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 6,
+      "split_fingerprint": "520a902d0595293d",
+      "task_id": "HumanEval/145"
+    },
+    {
+      "n_hidden": 988,
+      "n_visible": 7,
+      "split_fingerprint": "305f6bfce3b98046",
+      "task_id": "HumanEval/146"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 4,
+      "split_fingerprint": "e84d113e815532be",
+      "task_id": "HumanEval/147"
+    },
+    {
+      "n_hidden": 971,
+      "n_visible": 11,
+      "split_fingerprint": "2856b175d5d4e899",
+      "task_id": "HumanEval/148"
+    },
+    {
+      "n_hidden": 979,
+      "n_visible": 7,
+      "split_fingerprint": "ca916cf7cdcc31f7",
+      "task_id": "HumanEval/149"
+    },
+    {
+      "n_hidden": 134,
+      "n_visible": 3,
+      "split_fingerprint": "ca6707d2db777f78",
+      "task_id": "HumanEval/15"
+    },
+    {
+      "n_hidden": 998,
+      "n_visible": 10,
+      "split_fingerprint": "4ee8e32c7d470461",
+      "task_id": "HumanEval/150"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 7,
+      "split_fingerprint": "aa7f4cae33cdc16c",
+      "task_id": "HumanEval/151"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 4,
+      "split_fingerprint": "02fb33811cfe8521",
+      "task_id": "HumanEval/152"
+    },
+    {
+      "n_hidden": 194,
+      "n_visible": 9,
+      "split_fingerprint": "e4ec1aa5456472d2",
+      "task_id": "HumanEval/153"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 6,
+      "split_fingerprint": "7b0b52551bd00bd9",
+      "task_id": "HumanEval/154"
+    },
+    {
+      "n_hidden": 249,
+      "n_visible": 8,
+      "split_fingerprint": "c2fc604a6ce37c4a",
+      "task_id": "HumanEval/155"
+    },
+    {
+      "n_hidden": 206,
+      "n_visible": 14,
+      "split_fingerprint": "e0ccb83cd7f6986a",
+      "task_id": "HumanEval/156"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 11,
+      "split_fingerprint": "a1848db53b345811",
+      "task_id": "HumanEval/157"
+    },
+    {
+      "n_hidden": 897,
+      "n_visible": 10,
+      "split_fingerprint": "c204310b40f6fd8a",
+      "task_id": "HumanEval/158"
+    },
+    {
+      "n_hidden": 976,
+      "n_visible": 6,
+      "split_fingerprint": "77cbbee1cabe9019",
+      "task_id": "HumanEval/159"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "c26afd0235b3e10e",
+      "task_id": "HumanEval/16"
+    },
+    {
+      "n_hidden": 449,
+      "n_visible": 3,
+      "split_fingerprint": "7d7e322caffcb62b",
+      "task_id": "HumanEval/160"
+    },
+    {
+      "n_hidden": 983,
+      "n_visible": 8,
+      "split_fingerprint": "dc9bded674b3cef7",
+      "task_id": "HumanEval/161"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 4,
+      "split_fingerprint": "5b991c4757d6a05a",
+      "task_id": "HumanEval/162"
+    },
+    {
+      "n_hidden": 982,
+      "n_visible": 4,
+      "split_fingerprint": "75103ad1b462a280",
+      "task_id": "HumanEval/163"
+    },
+    {
+      "n_hidden": 215,
+      "n_visible": 5,
+      "split_fingerprint": "b94263179eb7e9e5",
+      "task_id": "HumanEval/17"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 4,
+      "split_fingerprint": "7ab1271c4543247f",
+      "task_id": "HumanEval/18"
+    },
+    {
+      "n_hidden": 128,
+      "n_visible": 5,
+      "split_fingerprint": "9c24dfba57d432e2",
+      "task_id": "HumanEval/19"
+    },
+    {
+      "n_hidden": 971,
+      "n_visible": 3,
+      "split_fingerprint": "808110fbcfefa528",
+      "task_id": "HumanEval/2"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "7a964915555688e5",
+      "task_id": "HumanEval/20"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 5,
+      "split_fingerprint": "ed5bfd2c3dac28af",
+      "task_id": "HumanEval/21"
+    },
+    {
+      "n_hidden": 953,
+      "n_visible": 3,
+      "split_fingerprint": "78ef718484556ef3",
+      "task_id": "HumanEval/22"
+    },
+    {
+      "n_hidden": 964,
+      "n_visible": 3,
+      "split_fingerprint": "9ec6f392ac41a97c",
+      "task_id": "HumanEval/23"
+    },
+    {
+      "n_hidden": 168,
+      "n_visible": 5,
+      "split_fingerprint": "d6a5cfdae3606ce7",
+      "task_id": "HumanEval/24"
+    },
+    {
+      "n_hidden": 138,
+      "n_visible": 8,
+      "split_fingerprint": "d47d3697616d3723",
+      "task_id": "HumanEval/25"
+    },
+    {
+      "n_hidden": 862,
+      "n_visible": 3,
+      "split_fingerprint": "f31780f13ee0ebb5",
+      "task_id": "HumanEval/26"
+    },
+    {
+      "n_hidden": 973,
+      "n_visible": 3,
+      "split_fingerprint": "2b7d0db026ecfe11",
+      "task_id": "HumanEval/27"
+    },
+    {
+      "n_hidden": 861,
+      "n_visible": 3,
+      "split_fingerprint": "cabfc11ffe8e77c1",
+      "task_id": "HumanEval/28"
+    },
+    {
+      "n_hidden": 996,
+      "n_visible": 2,
+      "split_fingerprint": "975122bbf5dc077d",
+      "task_id": "HumanEval/29"
+    },
+    {
+      "n_hidden": 898,
+      "n_visible": 6,
+      "split_fingerprint": "3bd016db5bd18e8d",
+      "task_id": "HumanEval/3"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 4,
+      "split_fingerprint": "878a801eca089aef",
+      "task_id": "HumanEval/30"
+    },
+    {
+      "n_hidden": 154,
+      "n_visible": 13,
+      "split_fingerprint": "11944f723e120111",
+      "task_id": "HumanEval/31"
+    },
+    {
+      "n_hidden": 788,
+      "n_visible": 100,
+      "split_fingerprint": "beb89b55a471858a",
+      "task_id": "HumanEval/32"
+    },
+    {
+      "n_hidden": 955,
+      "n_visible": 10,
+      "split_fingerprint": "d1b509569044c009",
+      "task_id": "HumanEval/33"
+    },
+    {
+      "n_hidden": 903,
+      "n_visible": 1,
+      "split_fingerprint": "05cf33197be96c26",
+      "task_id": "HumanEval/34"
+    },
+    {
+      "n_hidden": 938,
+      "n_visible": 2,
+      "split_fingerprint": "a0a732ee2caea962",
+      "task_id": "HumanEval/35"
+    },
+    {
+      "n_hidden": 148,
+      "n_visible": 8,
+      "split_fingerprint": "d27e1fc2e87de5a1",
+      "task_id": "HumanEval/36"
+    },
+    {
+      "n_hidden": 974,
+      "n_visible": 3,
+      "split_fingerprint": "338fdcf2b4f60aee",
+      "task_id": "HumanEval/37"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 100,
+      "split_fingerprint": "3c7870792f7aca18",
+      "task_id": "HumanEval/38"
+    },
+    {
+      "n_hidden": 2,
+      "n_visible": 10,
+      "split_fingerprint": "5a6a977c54d73a33",
+      "task_id": "HumanEval/39"
+    },
+    {
+      "n_hidden": 785,
+      "n_visible": 3,
+      "split_fingerprint": "6d275366b59a1af6",
+      "task_id": "HumanEval/4"
+    },
+    {
+      "n_hidden": 979,
+      "n_visible": 9,
+      "split_fingerprint": "15ffb3cba04e5002",
+      "task_id": "HumanEval/40"
+    },
+    {
+      "n_hidden": 78,
+      "n_visible": 5,
+      "split_fingerprint": "88049560331073a3",
+      "task_id": "HumanEval/41"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 3,
+      "split_fingerprint": "fcbd8ea462efd593",
+      "task_id": "HumanEval/42"
+    },
+    {
+      "n_hidden": 974,
+      "n_visible": 9,
+      "split_fingerprint": "98bdf2cd678427f5",
+      "task_id": "HumanEval/43"
+    },
+    {
+      "n_hidden": 466,
+      "n_visible": 12,
+      "split_fingerprint": "32c95f84feb12752",
+      "task_id": "HumanEval/44"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 3,
+      "split_fingerprint": "d631bdf49a5c5fb5",
+      "task_id": "HumanEval/45"
+    },
+    {
+      "n_hidden": 132,
+      "n_visible": 4,
+      "split_fingerprint": "d69ec825da5a91ff",
+      "task_id": "HumanEval/46"
+    },
+    {
+      "n_hidden": 995,
+      "n_visible": 5,
+      "split_fingerprint": "850d59e13d20cd97",
+      "task_id": "HumanEval/47"
+    },
+    {
+      "n_hidden": 989,
+      "n_visible": 7,
+      "split_fingerprint": "36fbf48f7e5902a1",
+      "task_id": "HumanEval/48"
+    },
+    {
+      "n_hidden": 983,
+      "n_visible": 7,
+      "split_fingerprint": "97c8609793e79512",
+      "task_id": "HumanEval/49"
+    },
+    {
+      "n_hidden": 153,
+      "n_visible": 3,
+      "split_fingerprint": "2e3f02b036dc9103",
+      "task_id": "HumanEval/5"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 100,
+      "split_fingerprint": "ea5be2f7f4209f8b",
+      "task_id": "HumanEval/50"
+    },
+    {
+      "n_hidden": 997,
+      "n_visible": 7,
+      "split_fingerprint": "4eb7d790df2c8371",
+      "task_id": "HumanEval/51"
+    },
+    {
+      "n_hidden": 419,
+      "n_visible": 6,
+      "split_fingerprint": "163b4e227e879196",
+      "task_id": "HumanEval/52"
+    },
+    {
+      "n_hidden": 866,
+      "n_visible": 105,
+      "split_fingerprint": "a4da6f8a50466f02",
+      "task_id": "HumanEval/53"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 7,
+      "split_fingerprint": "3ea7a50b21a23c2e",
+      "task_id": "HumanEval/54"
+    },
+    {
+      "n_hidden": 45,
+      "n_visible": 5,
+      "split_fingerprint": "88fb380d75c2444e",
+      "task_id": "HumanEval/55"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 12,
+      "split_fingerprint": "bca4fa5c2bb1b956",
+      "task_id": "HumanEval/56"
+    },
+    {
+      "n_hidden": 971,
+      "n_visible": 8,
+      "split_fingerprint": "15b514c0ce22dd0a",
+      "task_id": "HumanEval/57"
+    },
+    {
+      "n_hidden": 985,
+      "n_visible": 4,
+      "split_fingerprint": "27175bd10615ade5",
+      "task_id": "HumanEval/58"
+    },
+    {
+      "n_hidden": 174,
+      "n_visible": 5,
+      "split_fingerprint": "7a575448b4f1f316",
+      "task_id": "HumanEval/59"
+    },
+    {
+      "n_hidden": 66,
+      "n_visible": 3,
+      "split_fingerprint": "15043c9f39a10727",
+      "task_id": "HumanEval/6"
+    },
+    {
+      "n_hidden": 159,
+      "n_visible": 5,
+      "split_fingerprint": "e451154bb2f5c298",
+      "task_id": "HumanEval/60"
+    },
+    {
+      "n_hidden": 999,
+      "n_visible": 12,
+      "split_fingerprint": "d480924f06298f26",
+      "task_id": "HumanEval/61"
+    },
+    {
+      "n_hidden": 948,
+      "n_visible": 5,
+      "split_fingerprint": "e4886750629f889a",
+      "task_id": "HumanEval/62"
+    },
+    {
+      "n_hidden": 63,
+      "n_visible": 7,
+      "split_fingerprint": "620b731d46011ff5",
+      "task_id": "HumanEval/63"
+    },
+    {
+      "n_hidden": 992,
+      "n_visible": 7,
+      "split_fingerprint": "45e3e3566ff188d8",
+      "task_id": "HumanEval/64"
+    },
+    {
+      "n_hidden": 982,
+      "n_visible": 5,
+      "split_fingerprint": "9e5ad54f34746f2c",
+      "task_id": "HumanEval/65"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 8,
+      "split_fingerprint": "94f451c3a7a38785",
+      "task_id": "HumanEval/66"
+    },
+    {
+      "n_hidden": 341,
+      "n_visible": 7,
+      "split_fingerprint": "4a3573ecc69ee781",
+      "task_id": "HumanEval/67"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 8,
+      "split_fingerprint": "2c77855a35dd7ddd",
+      "task_id": "HumanEval/68"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 25,
+      "split_fingerprint": "338d6c06517f83d0",
+      "task_id": "HumanEval/69"
+    },
+    {
+      "n_hidden": 178,
+      "n_visible": 4,
+      "split_fingerprint": "afd57f032a6c11bf",
+      "task_id": "HumanEval/7"
+    },
+    {
+      "n_hidden": 975,
+      "n_visible": 9,
+      "split_fingerprint": "349547ff9e13e166",
+      "task_id": "HumanEval/70"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 9,
+      "split_fingerprint": "a00e839ba1be797c",
+      "task_id": "HumanEval/71"
+    },
+    {
+      "n_hidden": 691,
+      "n_visible": 6,
+      "split_fingerprint": "5773bd4952c0f923",
+      "task_id": "HumanEval/72"
+    },
+    {
+      "n_hidden": 962,
+      "n_visible": 8,
+      "split_fingerprint": "c0dacd73551786dd",
+      "task_id": "HumanEval/73"
+    },
+    {
+      "n_hidden": 977,
+      "n_visible": 9,
+      "split_fingerprint": "3e42dcc880c2ea42",
+      "task_id": "HumanEval/74"
+    },
+    {
+      "n_hidden": 93,
+      "n_visible": 4,
+      "split_fingerprint": "54001ee6d4328bb0",
+      "task_id": "HumanEval/75"
+    },
+    {
+      "n_hidden": 897,
+      "n_visible": 10,
+      "split_fingerprint": "6a5c0296ebe18fb3",
+      "task_id": "HumanEval/76"
+    },
+    {
+      "n_hidden": 157,
+      "n_visible": 16,
+      "split_fingerprint": "41a05e7d40a52755",
+      "task_id": "HumanEval/77"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 13,
+      "split_fingerprint": "1eb9580a9b09b4e3",
+      "task_id": "HumanEval/78"
+    },
+    {
+      "n_hidden": 198,
+      "n_visible": 4,
+      "split_fingerprint": "196292f58c5b8eef",
+      "task_id": "HumanEval/79"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "1943fd22bf7f901e",
+      "task_id": "HumanEval/8"
+    },
+    {
+      "n_hidden": 941,
+      "n_visible": 8,
+      "split_fingerprint": "bd46e3b08caa5d49",
+      "task_id": "HumanEval/80"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 6,
+      "split_fingerprint": "6b1b8137022d755a",
+      "task_id": "HumanEval/81"
+    },
+    {
+      "n_hidden": 962,
+      "n_visible": 16,
+      "split_fingerprint": "fba90a85ac0edba6",
+      "task_id": "HumanEval/82"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 5,
+      "split_fingerprint": "f07a8dd4e82bdfac",
+      "task_id": "HumanEval/83"
+    },
+    {
+      "n_hidden": 211,
+      "n_visible": 5,
+      "split_fingerprint": "6be56bf2cdda932b",
+      "task_id": "HumanEval/84"
+    },
+    {
+      "n_hidden": 994,
+      "n_visible": 4,
+      "split_fingerprint": "89e56614e68c10c2",
+      "task_id": "HumanEval/85"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 7,
+      "split_fingerprint": "ee1a08c484e6409c",
+      "task_id": "HumanEval/86"
+    },
+    {
+      "n_hidden": 207,
+      "n_visible": 6,
+      "split_fingerprint": "9cb534093714a3e8",
+      "task_id": "HumanEval/87"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 7,
+      "split_fingerprint": "c8070e62fae28fd8",
+      "task_id": "HumanEval/88"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 8,
+      "split_fingerprint": "ec0c33e6ca72f1e9",
+      "task_id": "HumanEval/89"
+    },
+    {
+      "n_hidden": 959,
+      "n_visible": 4,
+      "split_fingerprint": "6475e6841be38fb4",
+      "task_id": "HumanEval/9"
+    },
+    {
+      "n_hidden": 822,
+      "n_visible": 7,
+      "split_fingerprint": "cceebcccd97abe45",
+      "task_id": "HumanEval/90"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 6,
+      "split_fingerprint": "85176a2a3b1c1f1e",
+      "task_id": "HumanEval/91"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 10,
+      "split_fingerprint": "cb4f2c0e390746ea",
+      "task_id": "HumanEval/92"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 5,
+      "split_fingerprint": "bee24b9ea4d0b1db",
+      "task_id": "HumanEval/93"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 9,
+      "split_fingerprint": "b22bb46936a2425b",
+      "task_id": "HumanEval/94"
+    },
+    {
+      "n_hidden": 510,
+      "n_visible": 14,
+      "split_fingerprint": "3b750de27088f47e",
+      "task_id": "HumanEval/95"
+    },
+    {
+      "n_hidden": 180,
+      "n_visible": 10,
+      "split_fingerprint": "2068f84928ec15e3",
+      "task_id": "HumanEval/96"
+    },
+    {
+      "n_hidden": 969,
+      "n_visible": 16,
+      "split_fingerprint": "08c3f55d6c4367b6",
+      "task_id": "HumanEval/97"
+    },
+    {
+      "n_hidden": 1000,
+      "n_visible": 7,
+      "split_fingerprint": "153ba37302a91319",
+      "task_id": "HumanEval/98"
+    },
+    {
+      "n_hidden": 710,
+      "n_visible": 5,
+      "split_fingerprint": "b1ee3ff5d1eed909",
+      "task_id": "HumanEval/99"
+    }
+  ],
+  "uids_enumerated": false,
+  "uids_note": "Per-test ids are omitted: the rule is positional, so the per-side counts below determine the assignment exactly. The split_fingerprint is computed over the full id set regardless, so any upstream change is still detected.",
+  "upstream_url": "https://github.com/evalplus/humanevalplus_release"
+}

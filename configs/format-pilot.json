@@ -1,0 +1,15 @@
+{
+  "_comment": "Format gate across ALL open-weight candidates plus the frontier arm, at the temperature=0 setting we intend to use. This directly tests the published claim that gpt-oss collapses under greedy decoding, rather than accepting it second-hand.",
+  "substrates": ["bigcodebench-full"],
+  "models": [
+    {"provider":"anthropic","name":"frontier","model_id":"claude-sonnet-5","temperature":null},
+    {"provider":"openrouter","name":"qwen-next","model_id":"qwen/qwen3-coder-next",
+     "temperature":0.0,"seed":0,"provider_order":["Parasail"],"allow_fallbacks":false,"require_quantization":"bf16"},
+    {"provider":"openrouter","name":"qwen-480b","model_id":"qwen/qwen3-coder",
+     "temperature":0.0,"seed":0,"provider_order":["Venice"],"allow_fallbacks":false,"require_quantization":"fp8"},
+    {"provider":"openrouter","name":"qwen-30b","model_id":"qwen/qwen3-coder-30b-a3b-instruct",
+     "temperature":0.0,"seed":0,"provider_order":["Novita"],"allow_fallbacks":false,"require_quantization":"fp8"},
+    {"provider":"openrouter","name":"gpt-oss-120b","model_id":"openai/gpt-oss-120b",
+     "temperature":0.0,"seed":0,"provider_order":["DeepInfra"],"allow_fallbacks":false,"require_quantization":"bf16"}
+  ]
+}

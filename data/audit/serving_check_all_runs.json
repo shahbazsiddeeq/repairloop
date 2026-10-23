@@ -1,0 +1,21 @@
+{
+ "attributed_calls": {
+  "code-open::Parasail": 15450,
+  "frontier::Anthropic": 12345,
+  "small-open::DeepInfra": 16210
+ },
+ "backends_per_model": {
+  "code-open": 1,
+  "frontier": 1,
+  "small-open": 1
+ },
+ "note": "turn records without served_by are prescreen-cached turn-0 copies, not API calls made in these runs",
+ "runs": [
+  "main",
+  "evalplus",
+  "saturated-probe",
+  "control-v2",
+  "control-v3"
+ ],
+ "total": 44005
+}

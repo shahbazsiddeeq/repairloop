@@ -1,0 +1,1346 @@
+{
+ "caveats": [
+  "silent_wrong rates and saturated rates of each policy or arm come from different runs on different days: main-run arms use main (Aug 19-20) for silent_wrong and saturated-probe (Aug 21) for saturated; D32 policies use postgreen-*-sw and postgreen-*-sat (Sep 10); E1 uses e1-sw and e1-sat (Oct 2); corrected ALL-F uses newline-sw and newline-sat (Sep 11)",
+  "the saturated side rests on 118 cells from 47 tasks (per model 43 / 39 / 36), a seeded task-level sample of the saturated stratum, so the preservation rate s carries most of the interval width",
+  "the two rates are combined with the prescreen mixing weight q, which is itself a point estimate; stop-at-green = 1 - q is reported without an interval"
+ ],
+ "method": "Expected hidden-pass level after visible green, per policy and per arm (exploratory).\n\nFor a program whose visible tests pass at turn 0, the expected hidden-pass\nrate of a continuing policy is q r + (1 - q) s (q share of silently wrong\nprograms, r repair rate on silent_wrong cells, s preservation rate on\nsaturated cells); stopping at green scores 1 - q. This script reports that\nlevel, pooled at q = 353 / 2429 and per model at the model's own prescreen q,\nfor the post-green probe policies (D32 A, B, C; E1 A, B), the five main-run\narms (silent_wrong cells of the main run plus the same arm in the saturated\nprobe) and the corrected-harness ALL-F (newline-sw plus newline-sat). Intervals\nare percentile bootstraps over tasks drawn independently within each cell set\n(N_BOOT draws), as in scripts/analyse_mixture.py. The silent_wrong and\nsaturated rates of an arm come from different runs on different days (main run\nAug 19-20, saturated probe Aug 21; probes Sep 10 and Oct 2; corrected harness\nSep 11), and the saturated side rests on 118 cells from 47 tasks (43 / 39 / 36\nper model), so each level is a composite of two samples rather than one\nobserved rate. Exploratory, post hoc, not pre-registered. Output:\ndata/audit/pooled_visible_green.json.",
+ "model_names": {
+  "code-open": "Qwen3-Coder",
+  "frontier": "Sonnet-5",
+  "small-open": "GPT-OSS"
+ },
+ "n_boot": 10000,
+ "note": "exploratory, post hoc, not pre-registered",
+ "per_model": {
+  "code-open": {
+   "name": "Qwen3-Coder",
+   "policies": {
+    "corrected_harness/ALL-F": {
+     "expected_level": 0.7937,
+     "expected_level_ci95": [
+      0.7074,
+      0.8595
+     ],
+     "level_minus_stop_at_green": -0.0607,
+     "level_minus_stop_ci95": [
+      -0.147,
+      0.0051
+     ],
+     "preservation_rate_s": 0.9231,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0348,
+     "runs": {
+      "saturated": [
+       "newline-sat",
+       "ALL-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "newline-sw",
+       "ALL-F",
+       115,
+       115
+      ]
+     }
+    },
+    "main_arm/ALL-F": {
+     "expected_level": 0.8338,
+     "expected_level_ci95": [
+      0.7887,
+      0.8582
+     ],
+     "level_minus_stop_at_green": -0.0206,
+     "level_minus_stop_ci95": [
+      -0.0657,
+      0.0038
+     ],
+     "preservation_rate_s": 0.9744,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0087,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-F",
+       115,
+       115
+      ]
+     }
+    },
+    "main_arm/ALL-G": {
+     "expected_level": 0.8557,
+     "expected_level_ci95": [
+      0.8544,
+      0.8582
+     ],
+     "level_minus_stop_at_green": 0.0013,
+     "level_minus_stop_ci95": [
+      0.0,
+      0.0038
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0087,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-G",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-G",
+       115,
+       115
+      ]
+     }
+    },
+    "main_arm/EXEC-F": {
+     "expected_level": 0.8582,
+     "expected_level_ci95": [
+      0.8544,
+      0.8633
+     ],
+     "level_minus_stop_at_green": 0.0038,
+     "level_minus_stop_ci95": [
+      0.0,
+      0.0089
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0261,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-F",
+       115,
+       115
+      ]
+     }
+    },
+    "main_arm/EXEC-G": {
+     "expected_level": 0.8607,
+     "expected_level_ci95": [
+      0.8557,
+      0.8671
+     ],
+     "level_minus_stop_at_green": 0.0063,
+     "level_minus_stop_ci95": [
+      0.0013,
+      0.0127
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0435,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-G",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-G",
+       115,
+       115
+      ]
+     }
+    },
+    "main_arm/N": {
+     "expected_level": 0.787,
+     "expected_level_ci95": [
+      0.6981,
+      0.8578
+     ],
+     "level_minus_stop_at_green": -0.0674,
+     "level_minus_stop_ci95": [
+      -0.1563,
+      0.0034
+     ],
+     "preservation_rate_s": 0.8974,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.1391,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "N",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "main",
+       "N",
+       115,
+       115
+      ]
+     }
+    },
+    "randomized_rerun_E1/A": {
+     "expected_level": 0.862,
+     "expected_level_ci95": [
+      0.8569,
+      0.8683
+     ],
+     "level_minus_stop_at_green": 0.0076,
+     "level_minus_stop_ci95": [
+      0.0025,
+      0.0139
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0522,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v1",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v1",
+       115,
+       115
+      ]
+     }
+    },
+    "randomized_rerun_E1/B": {
+     "expected_level": 0.814,
+     "expected_level_ci95": [
+      0.7365,
+      0.8772
+     ],
+     "level_minus_stop_at_green": -0.0404,
+     "level_minus_stop_ci95": [
+      -0.1179,
+      0.0228
+     ],
+     "preservation_rate_s": 0.9231,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.1739,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v2",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v2",
+       115,
+       115
+      ]
+     }
+    },
+    "sequential_probe_D32/A": {
+     "expected_level": 0.8607,
+     "expected_level_ci95": [
+      0.8557,
+      0.8671
+     ],
+     "level_minus_stop_at_green": 0.0063,
+     "level_minus_stop_ci95": [
+      0.0013,
+      0.0127
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0435,
+     "runs": {
+      "saturated": [
+       "postgreen-A-sat",
+       "EXEC-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "postgreen-A-sw",
+       "EXEC-F",
+       115,
+       115
+      ]
+     }
+    },
+    "sequential_probe_D32/B": {
+     "expected_level": 0.8115,
+     "expected_level_ci95": [
+      0.7302,
+      0.8759
+     ],
+     "level_minus_stop_at_green": -0.0429,
+     "level_minus_stop_ci95": [
+      -0.1242,
+      0.0215
+     ],
+     "preservation_rate_s": 0.9231,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.1565,
+     "runs": {
+      "saturated": [
+       "postgreen-B-sat",
+       "EXEC-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "postgreen-B-sw",
+       "EXEC-F",
+       115,
+       115
+      ]
+     }
+    },
+    "sequential_probe_D32/C": {
+     "expected_level": 0.8633,
+     "expected_level_ci95": [
+      0.8569,
+      0.8709
+     ],
+     "level_minus_stop_at_green": 0.0089,
+     "level_minus_stop_ci95": [
+      0.0025,
+      0.0165
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1456,
+     "repair_rate_r": 0.0609,
+     "runs": {
+      "saturated": [
+       "postgreen-C-sat",
+       "EXEC-F",
+       39,
+       39
+      ],
+      "silent_wrong": [
+       "postgreen-C-sw",
+       "EXEC-F",
+       115,
+       115
+      ]
+     }
+    }
+   },
+   "q": 0.1456,
+   "stop_at_green": 0.8544
+  },
+  "frontier": {
+   "name": "Sonnet-5",
+   "policies": {
+    "corrected_harness/ALL-F": {
+     "expected_level": 0.8234,
+     "expected_level_ci95": [
+      0.7554,
+      0.8833
+     ],
+     "level_minus_stop_at_green": -0.052,
+     "level_minus_stop_ci95": [
+      -0.12,
+      0.0079
+     ],
+     "preservation_rate_s": 0.9302,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0727,
+     "runs": {
+      "saturated": [
+       "newline-sat",
+       "ALL-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "newline-sw",
+       "ALL-F",
+       110,
+       110
+      ]
+     }
+    },
+    "main_arm/ALL-F": {
+     "expected_level": 0.855,
+     "expected_level_ci95": [
+      0.8143,
+      0.8754
+     ],
+     "level_minus_stop_at_green": -0.0204,
+     "level_minus_stop_ci95": [
+      -0.0611,
+      0.0
+     ],
+     "preservation_rate_s": 0.9767,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-F",
+       110,
+       110
+      ]
+     }
+    },
+    "main_arm/ALL-G": {
+     "expected_level": 0.8754,
+     "expected_level_ci95": [
+      0.8754,
+      0.8754
+     ],
+     "level_minus_stop_at_green": 0.0,
+     "level_minus_stop_ci95": [
+      0.0,
+      0.0
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-G",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-G",
+       109,
+       109
+      ]
+     }
+    },
+    "main_arm/EXEC-F": {
+     "expected_level": 0.8845,
+     "expected_level_ci95": [
+      0.8788,
+      0.8913
+     ],
+     "level_minus_stop_at_green": 0.0091,
+     "level_minus_stop_ci95": [
+      0.0034,
+      0.0159
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0727,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-F",
+       110,
+       110
+      ]
+     }
+    },
+    "main_arm/EXEC-G": {
+     "expected_level": 0.8845,
+     "expected_level_ci95": [
+      0.8788,
+      0.8913
+     ],
+     "level_minus_stop_at_green": 0.0091,
+     "level_minus_stop_ci95": [
+      0.0034,
+      0.0159
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0727,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-G",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-G",
+       110,
+       110
+      ]
+     }
+    },
+    "main_arm/N": {
+     "expected_level": 0.7657,
+     "expected_level_ci95": [
+      0.6617,
+      0.8528
+     ],
+     "level_minus_stop_at_green": -0.1097,
+     "level_minus_stop_ci95": [
+      -0.2137,
+      -0.0226
+     ],
+     "preservation_rate_s": 0.8372,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.2636,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "N",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "main",
+       "N",
+       110,
+       110
+      ]
+     }
+    },
+    "randomized_rerun_E1/A": {
+     "expected_level": 0.8833,
+     "expected_level_ci95": [
+      0.8777,
+      0.889
+     ],
+     "level_minus_stop_at_green": 0.0079,
+     "level_minus_stop_ci95": [
+      0.0023,
+      0.0136
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0636,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v1",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v1",
+       110,
+       110
+      ]
+     }
+    },
+    "randomized_rerun_E1/B": {
+     "expected_level": 0.8517,
+     "expected_level_ci95": [
+      0.7759,
+      0.9116
+     ],
+     "level_minus_stop_at_green": -0.0237,
+     "level_minus_stop_ci95": [
+      -0.0995,
+      0.0362
+     ],
+     "preservation_rate_s": 0.9302,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.3,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v2",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v2",
+       110,
+       110
+      ]
+     }
+    },
+    "sequential_probe_D32/A": {
+     "expected_level": 0.8833,
+     "expected_level_ci95": [
+      0.8777,
+      0.889
+     ],
+     "level_minus_stop_at_green": 0.0079,
+     "level_minus_stop_ci95": [
+      0.0023,
+      0.0136
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.0636,
+     "runs": {
+      "saturated": [
+       "postgreen-A-sat",
+       "EXEC-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "postgreen-A-sw",
+       "EXEC-F",
+       110,
+       110
+      ]
+     }
+    },
+    "sequential_probe_D32/B": {
+     "expected_level": 0.8483,
+     "expected_level_ci95": [
+      0.7714,
+      0.9082
+     ],
+     "level_minus_stop_at_green": -0.0271,
+     "level_minus_stop_ci95": [
+      -0.104,
+      0.0328
+     ],
+     "preservation_rate_s": 0.9302,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.2727,
+     "runs": {
+      "saturated": [
+       "postgreen-B-sat",
+       "EXEC-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "postgreen-B-sw",
+       "EXEC-F",
+       110,
+       110
+      ]
+     }
+    },
+    "sequential_probe_D32/C": {
+     "expected_level": 0.8551,
+     "expected_level_ci95": [
+      0.7917,
+      0.8992
+     ],
+     "level_minus_stop_at_green": -0.0203,
+     "level_minus_stop_ci95": [
+      -0.0837,
+      0.0238
+     ],
+     "preservation_rate_s": 0.9535,
+     "q_used": 0.1246,
+     "repair_rate_r": 0.1636,
+     "runs": {
+      "saturated": [
+       "postgreen-C-sat",
+       "EXEC-F",
+       43,
+       43
+      ],
+      "silent_wrong": [
+       "postgreen-C-sw",
+       "EXEC-F",
+       110,
+       110
+      ]
+     }
+    }
+   },
+   "q": 0.1246,
+   "stop_at_green": 0.8754
+  },
+  "small-open": {
+   "name": "GPT-OSS",
+   "policies": {
+    "corrected_harness/ALL-F": {
+     "expected_level": 0.7259,
+     "expected_level_ci95": [
+      0.6296,
+      0.8142
+     ],
+     "level_minus_stop_at_green": -0.1048,
+     "level_minus_stop_ci95": [
+      -0.2011,
+      -0.0165
+     ],
+     "preservation_rate_s": 0.8611,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0625,
+     "runs": {
+      "saturated": [
+       "newline-sat",
+       "ALL-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "newline-sw",
+       "ALL-F",
+       128,
+       128
+      ]
+     }
+    },
+    "main_arm/ALL-F": {
+     "expected_level": 0.8076,
+     "expected_level_ci95": [
+      0.7615,
+      0.8307
+     ],
+     "level_minus_stop_at_green": -0.0231,
+     "level_minus_stop_ci95": [
+      -0.0692,
+      0.0
+     ],
+     "preservation_rate_s": 0.9722,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-F",
+       128,
+       128
+      ]
+     }
+    },
+    "main_arm/ALL-G": {
+     "expected_level": 0.832,
+     "expected_level_ci95": [
+      0.8307,
+      0.8347
+     ],
+     "level_minus_stop_at_green": 0.0013,
+     "level_minus_stop_ci95": [
+      0.0,
+      0.004
+     ],
+     "preservation_rate_s": 1.0,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0078,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "ALL-G",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "main",
+       "ALL-G",
+       128,
+       128
+      ]
+     }
+    },
+    "main_arm/EXEC-F": {
+     "expected_level": 0.7081,
+     "expected_level_ci95": [
+      0.5954,
+      0.8017
+     ],
+     "level_minus_stop_at_green": -0.1226,
+     "level_minus_stop_ci95": [
+      -0.2353,
+      -0.029
+     ],
+     "preservation_rate_s": 0.8333,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0938,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-F",
+       128,
+       128
+      ]
+     }
+    },
+    "main_arm/EXEC-G": {
+     "expected_level": 0.7925,
+     "expected_level_ci95": [
+      0.7219,
+      0.8413
+     ],
+     "level_minus_stop_at_green": -0.0382,
+     "level_minus_stop_ci95": [
+      -0.1088,
+      0.0106
+     ],
+     "preservation_rate_s": 0.9444,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0469,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "EXEC-G",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "main",
+       "EXEC-G",
+       128,
+       128
+      ]
+     }
+    },
+    "main_arm/N": {
+     "expected_level": 0.1246,
+     "expected_level_ci95": [
+      0.035,
+      0.2222
+     ],
+     "level_minus_stop_at_green": -0.7061,
+     "level_minus_stop_ci95": [
+      -0.7957,
+      -0.6085
+     ],
+     "preservation_rate_s": 0.1389,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0547,
+     "runs": {
+      "saturated": [
+       "saturated-probe",
+       "N",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "main",
+       "N",
+       128,
+       128
+      ]
+     }
+    },
+    "randomized_rerun_E1/A": {
+     "expected_level": 0.7312,
+     "expected_level_ci95": [
+      0.6336,
+      0.8195
+     ],
+     "level_minus_stop_at_green": -0.0995,
+     "level_minus_stop_ci95": [
+      -0.1971,
+      -0.0112
+     ],
+     "preservation_rate_s": 0.8611,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0938,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v1",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v1",
+       128,
+       128
+      ]
+     }
+    },
+    "randomized_rerun_E1/B": {
+     "expected_level": 0.4543,
+     "expected_level_ci95": [
+      0.3158,
+      0.5927
+     ],
+     "level_minus_stop_at_green": -0.3764,
+     "level_minus_stop_ci95": [
+      -0.5149,
+      -0.238
+     ],
+     "preservation_rate_s": 0.5278,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0938,
+     "runs": {
+      "saturated": [
+       "e1-sat",
+       "EXEC-F@v2",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "e1-sw",
+       "EXEC-F@v2",
+       128,
+       128
+      ]
+     }
+    },
+    "sequential_probe_D32/A": {
+     "expected_level": 0.7556,
+     "expected_level_ci95": [
+      0.662,
+      0.8301
+     ],
+     "level_minus_stop_at_green": -0.0751,
+     "level_minus_stop_ci95": [
+      -0.1687,
+      -0.0006
+     ],
+     "preservation_rate_s": 0.8889,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.1016,
+     "runs": {
+      "saturated": [
+       "postgreen-A-sat",
+       "EXEC-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "postgreen-A-sw",
+       "EXEC-F",
+       128,
+       128
+      ]
+     }
+    },
+    "sequential_probe_D32/B": {
+     "expected_level": 0.5888,
+     "expected_level_ci95": [
+      0.4681,
+      0.7068
+     ],
+     "level_minus_stop_at_green": -0.2419,
+     "level_minus_stop_ci95": [
+      -0.3626,
+      -0.1239
+     ],
+     "preservation_rate_s": 0.6944,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.0703,
+     "runs": {
+      "saturated": [
+       "postgreen-B-sat",
+       "EXEC-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "postgreen-B-sw",
+       "EXEC-F",
+       128,
+       128
+      ]
+     }
+    },
+    "sequential_probe_D32/C": {
+     "expected_level": 0.6699,
+     "expected_level_ci95": [
+      0.5519,
+      0.78
+     ],
+     "level_minus_stop_at_green": -0.1608,
+     "level_minus_stop_ci95": [
+      -0.2788,
+      -0.0507
+     ],
+     "preservation_rate_s": 0.7778,
+     "q_used": 0.1693,
+     "repair_rate_r": 0.1406,
+     "runs": {
+      "saturated": [
+       "postgreen-C-sat",
+       "EXEC-F",
+       36,
+       36
+      ],
+      "silent_wrong": [
+       "postgreen-C-sw",
+       "EXEC-F",
+       128,
+       128
+      ]
+     }
+    }
+   },
+   "q": 0.1693,
+   "stop_at_green": 0.8307
+  }
+ },
+ "pooled": {
+  "policies": {
+   "corrected_harness/ALL-F": {
+    "expected_level": 0.7832,
+    "expected_level_ci95": [
+     0.7184,
+     0.8345
+    ],
+    "level_minus_stop_at_green": -0.0714,
+    "level_minus_stop_ci95": [
+     -0.1363,
+     -0.0202
+    ],
+    "preservation_rate_s": 0.9068,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0567,
+    "runs": {
+     "saturated": [
+      "newline-sat",
+      "ALL-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "newline-sw",
+      "ALL-F",
+      353,
+      211
+     ]
+    }
+   },
+   "main_arm/ALL-F": {
+    "expected_level": 0.8334,
+    "expected_level_ci95": [
+     0.8067,
+     0.8551
+    ],
+    "level_minus_stop_at_green": -0.0213,
+    "level_minus_stop_ci95": [
+     -0.0479,
+     0.0004
+    ],
+    "preservation_rate_s": 0.9746,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0028,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "ALL-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "ALL-F",
+      353,
+      211
+     ]
+    }
+   },
+   "main_arm/ALL-G": {
+    "expected_level": 0.8555,
+    "expected_level_ci95": [
+     0.8547,
+     0.8568
+    ],
+    "level_minus_stop_at_green": 0.0008,
+    "level_minus_stop_ci95": [
+     0.0,
+     0.0021
+    ],
+    "preservation_rate_s": 1.0,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0057,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "ALL-G",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "ALL-G",
+      352,
+      211
+     ]
+    }
+   },
+   "main_arm/EXEC-F": {
+    "expected_level": 0.8207,
+    "expected_level_ci95": [
+     0.7859,
+     0.8502
+    ],
+    "level_minus_stop_at_green": -0.034,
+    "level_minus_stop_ci95": [
+     -0.0688,
+     -0.0044
+    ],
+    "preservation_rate_s": 0.9492,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0652,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "main_arm/EXEC-G": {
+    "expected_level": 0.848,
+    "expected_level_ci95": [
+     0.8249,
+     0.8641
+    ],
+    "level_minus_stop_at_green": -0.0067,
+    "level_minus_stop_ci95": [
+     -0.0298,
+     0.0094
+    ],
+    "preservation_rate_s": 0.9831,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0538,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "EXEC-G",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "EXEC-G",
+      353,
+      211
+     ]
+    }
+   },
+   "main_arm/N": {
+    "expected_level": 0.5719,
+    "expected_level_ci95": [
+     0.514,
+     0.6266
+    ],
+    "level_minus_stop_at_green": -0.2828,
+    "level_minus_stop_ci95": [
+     -0.3407,
+     -0.2281
+    ],
+    "preservation_rate_s": 0.6441,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.1473,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "N",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "N",
+      353,
+      211
+     ]
+    }
+   },
+   "randomized_rerun_E1/A": {
+    "expected_level": 0.8288,
+    "expected_level_ci95": [
+     0.796,
+     0.8563
+    ],
+    "level_minus_stop_at_green": -0.0259,
+    "level_minus_stop_ci95": [
+     -0.0587,
+     0.0016
+    ],
+    "preservation_rate_s": 0.9576,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0708,
+    "runs": {
+     "saturated": [
+      "e1-sat",
+      "EXEC-F@v1",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "e1-sw",
+      "EXEC-F@v1",
+      353,
+      211
+     ]
+    }
+   },
+   "randomized_rerun_E1/B": {
+    "expected_level": 0.7148,
+    "expected_level_ci95": [
+     0.6615,
+     0.767
+    ],
+    "level_minus_stop_at_green": -0.1398,
+    "level_minus_stop_ci95": [
+     -0.1932,
+     -0.0877
+    ],
+    "preservation_rate_s": 0.8051,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.1841,
+    "runs": {
+     "saturated": [
+      "e1-sat",
+      "EXEC-F@v2",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "e1-sw",
+      "EXEC-F@v2",
+      353,
+      211
+     ]
+    }
+   },
+   "sequential_probe_D32/A": {
+    "expected_level": 0.836,
+    "expected_level_ci95": [
+     0.8056,
+     0.86
+    ],
+    "level_minus_stop_at_green": -0.0187,
+    "level_minus_stop_ci95": [
+     -0.0491,
+     0.0053
+    ],
+    "preservation_rate_s": 0.9661,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.0708,
+    "runs": {
+     "saturated": [
+      "postgreen-A-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-A-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "sequential_probe_D32/B": {
+    "expected_level": 0.755,
+    "expected_level_ci95": [
+     0.7004,
+     0.8045
+    ],
+    "level_minus_stop_at_green": -0.0997,
+    "level_minus_stop_ci95": [
+     -0.1543,
+     -0.0502
+    ],
+    "preservation_rate_s": 0.8559,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.1615,
+    "runs": {
+     "saturated": [
+      "postgreen-B-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-B-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "sequential_probe_D32/C": {
+    "expected_level": 0.7999,
+    "expected_level_ci95": [
+     0.7507,
+     0.8425
+    ],
+    "level_minus_stop_at_green": -0.0547,
+    "level_minus_stop_ci95": [
+     -0.104,
+     -0.0121
+    ],
+    "preservation_rate_s": 0.9153,
+    "q_used": 0.1453,
+    "repair_rate_r": 0.1218,
+    "runs": {
+     "saturated": [
+      "postgreen-C-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-C-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   }
+  },
+  "q": 0.1453,
+  "stop_at_green": 0.8547
+ },
+ "prescreen_q": {
+  "per_model": {
+   "code-open": {
+    "q": 0.1456,
+    "silent_wrong": 115,
+    "visible_passing": 790
+   },
+   "frontier": {
+    "q": 0.1246,
+    "silent_wrong": 110,
+    "visible_passing": 883
+   },
+   "small-open": {
+    "q": 0.1693,
+    "silent_wrong": 128,
+    "visible_passing": 756
+   }
+  },
+  "pooled": {
+   "q": 0.1453,
+   "silent_wrong": 353,
+   "visible_passing": 2429
+  }
+ },
+ "q_study": 0.1453,
+ "seed": 20260817
+}

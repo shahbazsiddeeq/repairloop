@@ -1,0 +1,8 @@
+{
+  "derived_from": "main",
+  "model": "frontier",
+  "n_cells": 114,
+  "n_trajectories": 570,
+  "reason": "Anthropic account hit its configured usage limit at 35% of frontier cells; the arm was re-pointed at the same weights via OpenRouter. These cells were served by the Anthropic API directly and are kept separate so one model arm does not span two serving paths.",
+  "run_id": "main-frontier-anthropic-direct"
+}

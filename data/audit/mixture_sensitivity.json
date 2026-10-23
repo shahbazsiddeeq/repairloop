@@ -1,0 +1,204 @@
+{
+ "method": "Mixture sensitivity of the stop-at-green decision (Section IV-H).\n\nLet q be the share of silently wrong programs among programs whose visible\ntests pass at turn 0, r the hidden-all-pass rate a continuing policy reaches\non silent_wrong cells (repair) and s the rate it keeps on saturated cells\n(preservation). Expected hidden-pass rate of continuing is q r + (1 - q) s;\nstopping at green scores 1 - q. Continuing beats stopping above\nq* = (1 - s) / (r + 1 - s). The two rates come from disjoint cell sets, so the\ninterval is a percentile bootstrap over tasks drawn independently within each\nset (N_BOOT draws, threshold recomputed per draw; a draw with s = 1 gives\nq* = 0, with r = 0 and s < 1 gives q* = 1, neither is dropped). Rates are\ntaken from the sequential post-green probe (D32, conditions A, B, C; all 353\nsilent_wrong and 118 saturated cells of each store) and, as a sensitivity\ncheck, from the randomized interleaved rerun (D40, A and B). The main run's N\narm is included for reference (silent_wrong by stratum label, saturated probe).\nAlso reports continuing minus stopping at the prescreen's q. Output:\ndata/audit/mixture_sensitivity.json.",
+ "n_boot": 10000,
+ "q_study": 0.1453,
+ "seed": 20260817,
+ "sources": {
+  "randomized_rerun_E1": {
+   "A": {
+    "continue_minus_stop_at_q_study": -0.0259,
+    "continue_minus_stop_ci95": [
+     -0.0582,
+     0.0023
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 48
+    },
+    "preservation_rate_s": 0.9576,
+    "q_star": 0.374,
+    "q_star_ci95": [
+     0.116,
+     0.567
+    ],
+    "repair_rate_r": 0.0708,
+    "runs": {
+     "saturated": [
+      "e1-sat",
+      "EXEC-F@v1",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "e1-sw",
+      "EXEC-F@v1",
+      353,
+      211
+     ]
+    }
+   },
+   "B": {
+    "continue_minus_stop_at_q_study": -0.1398,
+    "continue_minus_stop_ci95": [
+     -0.1929,
+     -0.089
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 0
+    },
+    "preservation_rate_s": 0.8051,
+    "q_star": 0.514,
+    "q_star_ci95": [
+     0.409,
+     0.607
+    ],
+    "repair_rate_r": 0.1841,
+    "runs": {
+     "saturated": [
+      "e1-sat",
+      "EXEC-F@v2",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "e1-sw",
+      "EXEC-F@v2",
+      353,
+      211
+     ]
+    }
+   }
+  },
+  "sequential_probe_D32": {
+   "A": {
+    "continue_minus_stop_at_q_study": -0.0187,
+    "continue_minus_stop_ci95": [
+     -0.0491,
+     0.0053
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 139
+    },
+    "preservation_rate_s": 0.9661,
+    "q_star": 0.324,
+    "q_star_ci95": [
+     0.089,
+     0.53
+    ],
+    "repair_rate_r": 0.0708,
+    "runs": {
+     "saturated": [
+      "postgreen-A-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-A-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "B": {
+    "continue_minus_stop_at_q_study": -0.0997,
+    "continue_minus_stop_ci95": [
+     -0.1543,
+     -0.0502
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 0
+    },
+    "preservation_rate_s": 0.8559,
+    "q_star": 0.472,
+    "q_star_ci95": [
+     0.337,
+     0.588
+    ],
+    "repair_rate_r": 0.1615,
+    "runs": {
+     "saturated": [
+      "postgreen-B-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-B-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "C": {
+    "continue_minus_stop_at_q_study": -0.0547,
+    "continue_minus_stop_ci95": [
+     -0.104,
+     -0.0121
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 1
+    },
+    "preservation_rate_s": 0.9153,
+    "q_star": 0.41,
+    "q_star_ci95": [
+     0.22,
+     0.565
+    ],
+    "repair_rate_r": 0.1218,
+    "runs": {
+     "saturated": [
+      "postgreen-C-sat",
+      "EXEC-F",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "postgreen-C-sw",
+      "EXEC-F",
+      353,
+      211
+     ]
+    }
+   },
+   "N_main": {
+    "continue_minus_stop_at_q_study": -0.2828,
+    "continue_minus_stop_ci95": [
+     -0.3396,
+     -0.2265
+    ],
+    "degenerate_draws": {
+     "r_eq_0": 0,
+     "s_eq_1": 0
+    },
+    "preservation_rate_s": 0.6441,
+    "q_star": 0.707,
+    "q_star_ci95": [
+     0.637,
+     0.774
+    ],
+    "repair_rate_r": 0.1473,
+    "runs": {
+     "saturated": [
+      "saturated-probe",
+      "N",
+      118,
+      47
+     ],
+     "silent_wrong": [
+      "main",
+      "N",
+      353,
+      211
+     ]
+    }
+   }
+  }
+ }
+}

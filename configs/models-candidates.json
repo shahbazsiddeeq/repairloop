@@ -1,0 +1,39 @@
+{
+  "run_id": "prescreen-candidates",
+  "_comment": "FINAL. Frontier arm is claude-sonnet-5: every Claude model that still accepts temperature retires before the March 2027 conference (sonnet-4-6 on 17 Feb 2027), and every lifecycle-safe model rejects it. The two properties are mutually exclusive, so decoding control is sacrificed deliberately and reported. Sonnet 5 over Opus 5: 2.5x cheaper, lifecycle-safe to 30 Jun 2027, has a published external baseline, and leaves MORE turn-0 headroom -- which this study needs. Open arms pin provider+quantization because OpenRouter routes dynamically across precisions by default.",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "models": [
+    {
+      "provider": "anthropic",
+      "name": "frontier",
+      "model_id": "claude-sonnet-5",
+      "temperature": null
+    },
+    {
+      "provider": "openrouter",
+      "name": "code-open",
+      "model_id": "qwen/qwen3-coder",
+      "temperature": 0.0,
+      "seed": 0,
+      "provider_order": [
+        "Venice"
+      ],
+      "allow_fallbacks": false,
+      "require_quantization": "fp8"
+    },
+    {
+      "provider": "openrouter",
+      "name": "small-open",
+      "model_id": "openai/gpt-oss-120b",
+      "temperature": 0.0,
+      "seed": 0,
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "allow_fallbacks": false,
+      "require_quantization": "bf16"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": "frontier",
+  "run_a": "main",
+  "run_b": "main-frontier-anthropic-direct",
+  "n_overlapping_cells": 570,
+  "endpoint_agreement": 0.8719298245614036,
+  "mean_a": 0.41403508771929826,
+  "mean_b": 0.42280701754385963,
+  "identical_turn0_fraction": 1.0,
+  "turn0_caveat": "Turn 0 is reused from the prescreen cache by both runs, so identical turn-0 programs are guaranteed by construction and are NOT evidence about the serving path.",
+  "note": "Within-cell paired comparison over turns 1..K. The model sets no temperature or seed, so disagreement mixes sampling noise with any serving-path effect and the two cannot be separated without a same-vendor repeat. Report the agreement rate with that caveat, not as a clean serving-path estimate."
+}

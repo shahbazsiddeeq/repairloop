@@ -1,0 +1,793 @@
+{
+ "method": "Per-model mixture sensitivity of the stop-at-green decision (exploratory).\n\nSame estimator as scripts/analyse_mixture.py, applied within each model:\nrepair rate r on the silent_wrong cells, preservation rate s on the saturated\ncells, break-even q* = (1 - s) / (r + 1 - s), continuing minus stopping at the\nmodel's own prescreen q (silent_wrong cells over visible-passing cells of that\nmodel in prescreen-final). Intervals are percentile bootstraps over tasks drawn\nindependently within each cell set (N_BOOT draws, threshold recomputed per\ndraw). Where the point estimate has s = 1, q* is 0 by construction and the\nlower bound is not informative; such blocks are flagged and a one-sided 95%\nupper bound is reported beside the two-sided interval. Per-model cell counts\nare small on the saturated side (43 / 39 / 36 cells), so the intervals are\nwide. Exploratory, post hoc, not pre-registered. Output:\ndata/audit/mixture_sensitivity_by_model.json.",
+ "model_names": {
+  "code-open": "Qwen3-Coder",
+  "frontier": "Sonnet-5",
+  "small-open": "GPT-OSS"
+ },
+ "models": {
+  "code-open": {
+   "name": "Qwen3-Coder",
+   "q_model": 0.1456,
+   "sources": {
+    "randomized_rerun_E1": {
+     "A": {
+      "continue_minus_stop_at_q": 0.0076,
+      "continue_minus_stop_ci95": [
+       0.0025,
+       0.0139
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 17,
+       "s_eq_1": 10000
+      },
+      "expected_level_at_q": 0.862,
+      "expected_level_ci95": [
+       0.8569,
+       0.8683
+      ],
+      "preservation_rate_s": 1.0,
+      "q_star": 0.0,
+      "q_star_ci95": [
+       0.0,
+       0.0
+      ],
+      "q_star_degenerate": true,
+      "q_star_note": "s = 1 in the point estimate (no saturated cell lost in 39 cells), so q* = 0 by construction and the task bootstrap cannot move it; the two-sided interval is uninformative. q_star_one_sided_upper95 is the exact binomial 95% upper bound on the loss rate 1 - s (0.074) combined with the point estimate of r, a one-sided bound only",
+      "q_star_one_sided_upper95": 0.586,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.0522,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v1",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v1",
+        115,
+        115
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.0404,
+      "continue_minus_stop_ci95": [
+       -0.123,
+       0.0241
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 420
+      },
+      "expected_level_at_q": 0.814,
+      "expected_level_ci95": [
+       0.7314,
+       0.8785
+      ],
+      "preservation_rate_s": 0.9231,
+      "q_star": 0.307,
+      "q_star_ci95": [
+       0.0,
+       0.525
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.496,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.1739,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v2",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v2",
+        115,
+        115
+       ]
+      }
+     }
+    },
+    "sequential_probe_D32": {
+     "A": {
+      "continue_minus_stop_at_q": 0.0063,
+      "continue_minus_stop_ci95": [
+       0.0013,
+       0.0127
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 79,
+       "s_eq_1": 10000
+      },
+      "expected_level_at_q": 0.8607,
+      "expected_level_ci95": [
+       0.8557,
+       0.8671
+      ],
+      "preservation_rate_s": 1.0,
+      "q_star": 0.0,
+      "q_star_ci95": [
+       0.0,
+       0.0
+      ],
+      "q_star_degenerate": true,
+      "q_star_note": "s = 1 in the point estimate (no saturated cell lost in 39 cells), so q* = 0 by construction and the task bootstrap cannot move it; the two-sided interval is uninformative. q_star_one_sided_upper95 is the exact binomial 95% upper bound on the loss rate 1 - s (0.074) combined with the point estimate of r, a one-sided bound only",
+      "q_star_one_sided_upper95": 0.63,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.0435,
+      "runs": {
+       "saturated": [
+        "postgreen-A-sat",
+        "EXEC-F",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "postgreen-A-sw",
+        "EXEC-F",
+        115,
+        115
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.0429,
+      "continue_minus_stop_ci95": [
+       -0.1242,
+       0.0215
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 443
+      },
+      "expected_level_at_q": 0.8115,
+      "expected_level_ci95": [
+       0.7302,
+       0.8759
+      ],
+      "preservation_rate_s": 0.9231,
+      "q_star": 0.33,
+      "q_star_ci95": [
+       0.0,
+       0.558
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.525,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.1565,
+      "runs": {
+       "saturated": [
+        "postgreen-B-sat",
+        "EXEC-F",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "postgreen-B-sw",
+        "EXEC-F",
+        115,
+        115
+       ]
+      }
+     },
+     "C": {
+      "continue_minus_stop_at_q": 0.0089,
+      "continue_minus_stop_ci95": [
+       0.0025,
+       0.0165
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 7,
+       "s_eq_1": 10000
+      },
+      "expected_level_at_q": 0.8633,
+      "expected_level_ci95": [
+       0.8569,
+       0.8709
+      ],
+      "preservation_rate_s": 1.0,
+      "q_star": 0.0,
+      "q_star_ci95": [
+       0.0,
+       0.0
+      ],
+      "q_star_degenerate": true,
+      "q_star_note": "s = 1 in the point estimate (no saturated cell lost in 39 cells), so q* = 0 by construction and the task bootstrap cannot move it; the two-sided interval is uninformative. q_star_one_sided_upper95 is the exact binomial 95% upper bound on the loss rate 1 - s (0.074) combined with the point estimate of r, a one-sided bound only",
+      "q_star_one_sided_upper95": 0.548,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.0609,
+      "runs": {
+       "saturated": [
+        "postgreen-C-sat",
+        "EXEC-F",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "postgreen-C-sw",
+        "EXEC-F",
+        115,
+        115
+       ]
+      }
+     },
+     "N_main": {
+      "continue_minus_stop_at_q": -0.0674,
+      "continue_minus_stop_ci95": [
+       -0.1563,
+       0.0021
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 118
+      },
+      "expected_level_at_q": 0.787,
+      "expected_level_ci95": [
+       0.6981,
+       0.8565
+      ],
+      "preservation_rate_s": 0.8974,
+      "q_star": 0.424,
+      "q_star_ci95": [
+       0.134,
+       0.648
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.614,
+      "q_used": 0.1456,
+      "repair_rate_r": 0.1391,
+      "runs": {
+       "saturated": [
+        "saturated-probe",
+        "N",
+        39,
+        39
+       ],
+       "silent_wrong": [
+        "main",
+        "N",
+        115,
+        115
+       ]
+      }
+     }
+    }
+   }
+  },
+  "frontier": {
+   "name": "Sonnet-5",
+   "q_model": 0.1246,
+   "sources": {
+    "randomized_rerun_E1": {
+     "A": {
+      "continue_minus_stop_at_q": 0.0079,
+      "continue_minus_stop_ci95": [
+       0.0034,
+       0.0136
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 8,
+       "s_eq_1": 10000
+      },
+      "expected_level_at_q": 0.8833,
+      "expected_level_ci95": [
+       0.8788,
+       0.889
+      ],
+      "preservation_rate_s": 1.0,
+      "q_star": 0.0,
+      "q_star_ci95": [
+       0.0,
+       0.0
+      ],
+      "q_star_degenerate": true,
+      "q_star_note": "s = 1 in the point estimate (no saturated cell lost in 43 cells), so q* = 0 by construction and the task bootstrap cannot move it; the two-sided interval is uninformative. q_star_one_sided_upper95 is the exact binomial 95% upper bound on the loss rate 1 - s (0.067) combined with the point estimate of r, a one-sided bound only",
+      "q_star_one_sided_upper95": 0.514,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.0636,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v1",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v1",
+        110,
+        110
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.0237,
+      "continue_minus_stop_ci95": [
+       -0.0995,
+       0.0362
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 406
+      },
+      "expected_level_at_q": 0.8517,
+      "expected_level_ci95": [
+       0.7759,
+       0.9116
+      ],
+      "preservation_rate_s": 0.9302,
+      "q_star": 0.189,
+      "q_star_ci95": [
+       0.0,
+       0.354
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.33,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.3,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v2",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v2",
+        110,
+        110
+       ]
+      }
+     }
+    },
+    "sequential_probe_D32": {
+     "A": {
+      "continue_minus_stop_at_q": 0.0079,
+      "continue_minus_stop_ci95": [
+       0.0023,
+       0.0136
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 7,
+       "s_eq_1": 10000
+      },
+      "expected_level_at_q": 0.8833,
+      "expected_level_ci95": [
+       0.8777,
+       0.889
+      ],
+      "preservation_rate_s": 1.0,
+      "q_star": 0.0,
+      "q_star_ci95": [
+       0.0,
+       0.0
+      ],
+      "q_star_degenerate": true,
+      "q_star_note": "s = 1 in the point estimate (no saturated cell lost in 43 cells), so q* = 0 by construction and the task bootstrap cannot move it; the two-sided interval is uninformative. q_star_one_sided_upper95 is the exact binomial 95% upper bound on the loss rate 1 - s (0.067) combined with the point estimate of r, a one-sided bound only",
+      "q_star_one_sided_upper95": 0.514,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.0636,
+      "runs": {
+       "saturated": [
+        "postgreen-A-sat",
+        "EXEC-F",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "postgreen-A-sw",
+        "EXEC-F",
+        110,
+        110
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.0271,
+      "continue_minus_stop_ci95": [
+       -0.1029,
+       0.034
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 477
+      },
+      "expected_level_at_q": 0.8483,
+      "expected_level_ci95": [
+       0.7725,
+       0.9094
+      ],
+      "preservation_rate_s": 0.9302,
+      "q_star": 0.204,
+      "q_star_ci95": [
+       0.0,
+       0.38
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.354,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.2727,
+      "runs": {
+       "saturated": [
+        "postgreen-B-sat",
+        "EXEC-F",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "postgreen-B-sw",
+        "EXEC-F",
+        110,
+        110
+       ]
+      }
+     },
+     "C": {
+      "continue_minus_stop_at_q": -0.0203,
+      "continue_minus_stop_ci95": [
+       -0.0837,
+       0.0238
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 1275
+      },
+      "expected_level_at_q": 0.8551,
+      "expected_level_ci95": [
+       0.7917,
+       0.8992
+      ],
+      "preservation_rate_s": 0.9535,
+      "q_star": 0.221,
+      "q_star_ci95": [
+       0.0,
+       0.46
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.415,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.1636,
+      "runs": {
+       "saturated": [
+        "postgreen-C-sat",
+        "EXEC-F",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "postgreen-C-sw",
+        "EXEC-F",
+        110,
+        110
+       ]
+      }
+     },
+     "N_main": {
+      "continue_minus_stop_at_q": -0.1097,
+      "continue_minus_stop_ci95": [
+       -0.2137,
+       -0.0214
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 5
+      },
+      "expected_level_at_q": 0.7657,
+      "expected_level_ci95": [
+       0.6617,
+       0.854
+      ],
+      "preservation_rate_s": 0.8372,
+      "q_star": 0.382,
+      "q_star_ci95": [
+       0.184,
+       0.541
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.52,
+      "q_used": 0.1246,
+      "repair_rate_r": 0.2636,
+      "runs": {
+       "saturated": [
+        "saturated-probe",
+        "N",
+        43,
+        43
+       ],
+       "silent_wrong": [
+        "main",
+        "N",
+        110,
+        110
+       ]
+      }
+     }
+    }
+   }
+  },
+  "small-open": {
+   "name": "GPT-OSS",
+   "q_model": 0.1693,
+   "sources": {
+    "randomized_rerun_E1": {
+     "A": {
+      "continue_minus_stop_at_q": -0.0995,
+      "continue_minus_stop_ci95": [
+       -0.1997,
+       -0.0098
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 53
+      },
+      "expected_level_at_q": 0.7312,
+      "expected_level_ci95": [
+       0.631,
+       0.8209
+      ],
+      "preservation_rate_s": 0.8611,
+      "q_star": 0.597,
+      "q_star_ci95": [
+       0.262,
+       0.795
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.762,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.0938,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v1",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v1",
+        128,
+        128
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.3764,
+      "continue_minus_stop_ci95": [
+       -0.5135,
+       -0.2419
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 0
+      },
+      "expected_level_at_q": 0.4543,
+      "expected_level_ci95": [
+       0.3172,
+       0.5888
+      ],
+      "preservation_rate_s": 0.5278,
+      "q_star": 0.834,
+      "q_star_ci95": [
+       0.734,
+       0.914
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.902,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.0938,
+      "runs": {
+       "saturated": [
+        "e1-sat",
+        "EXEC-F@v2",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "e1-sw",
+        "EXEC-F@v2",
+        128,
+        128
+       ]
+      }
+     }
+    },
+    "sequential_probe_D32": {
+     "A": {
+      "continue_minus_stop_at_q": -0.0751,
+      "continue_minus_stop_ci95": [
+       -0.1687,
+       -0.0019
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 140
+      },
+      "expected_level_at_q": 0.7556,
+      "expected_level_ci95": [
+       0.662,
+       0.8288
+      ],
+      "preservation_rate_s": 0.8889,
+      "q_star": 0.522,
+      "q_star_ci95": [
+       0.182,
+       0.74
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.703,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.1016,
+      "runs": {
+       "saturated": [
+        "postgreen-A-sat",
+        "EXEC-F",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "postgreen-A-sw",
+        "EXEC-F",
+        128,
+        128
+       ]
+      }
+     },
+     "B": {
+      "continue_minus_stop_at_q": -0.2419,
+      "continue_minus_stop_ci95": [
+       -0.3639,
+       -0.1226
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 2,
+       "s_eq_1": 0
+      },
+      "expected_level_at_q": 0.5888,
+      "expected_level_ci95": [
+       0.4668,
+       0.7081
+      ],
+      "preservation_rate_s": 0.6944,
+      "q_star": 0.813,
+      "q_star_ci95": [
+       0.657,
+       0.92
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.905,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.0703,
+      "runs": {
+       "saturated": [
+        "postgreen-B-sat",
+        "EXEC-F",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "postgreen-B-sw",
+        "EXEC-F",
+        128,
+        128
+       ]
+      }
+     },
+     "C": {
+      "continue_minus_stop_at_q": -0.1608,
+      "continue_minus_stop_ci95": [
+       -0.2801,
+       -0.0494
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 0,
+       "s_eq_1": 0
+      },
+      "expected_level_at_q": 0.6699,
+      "expected_level_ci95": [
+       0.5506,
+       0.7813
+      ],
+      "preservation_rate_s": 0.7778,
+      "q_star": 0.612,
+      "q_star_ci95": [
+       0.382,
+       0.765
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.743,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.1406,
+      "runs": {
+       "saturated": [
+        "postgreen-C-sat",
+        "EXEC-F",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "postgreen-C-sw",
+        "EXEC-F",
+        128,
+        128
+       ]
+      }
+     },
+     "N_main": {
+      "continue_minus_stop_at_q": -0.7061,
+      "continue_minus_stop_ci95": [
+       -0.797,
+       -0.6072
+      ],
+      "degenerate_draws": {
+       "r_eq_0": 11,
+       "s_eq_1": 0
+      },
+      "expected_level_at_q": 0.1246,
+      "expected_level_ci95": [
+       0.0337,
+       0.2235
+      ],
+      "preservation_rate_s": 0.1389,
+      "q_star": 0.94,
+      "q_star_ci95": [
+       0.897,
+       0.982
+      ],
+      "q_star_degenerate": false,
+      "q_star_one_sided_upper95": 0.974,
+      "q_used": 0.1693,
+      "repair_rate_r": 0.0547,
+      "runs": {
+       "saturated": [
+        "saturated-probe",
+        "N",
+        36,
+        36
+       ],
+       "silent_wrong": [
+        "main",
+        "N",
+        128,
+        128
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "n_boot": 10000,
+ "note": "exploratory, post hoc, not pre-registered",
+ "prescreen_q": {
+  "per_model": {
+   "code-open": {
+    "q": 0.1456,
+    "silent_wrong": 115,
+    "visible_passing": 790
+   },
+   "frontier": {
+    "q": 0.1246,
+    "silent_wrong": 110,
+    "visible_passing": 883
+   },
+   "small-open": {
+    "q": 0.1693,
+    "silent_wrong": 128,
+    "visible_passing": 756
+   }
+  },
+  "pooled": {
+   "q": 0.1453,
+   "silent_wrong": 353,
+   "visible_passing": 2429
+  }
+ },
+ "q_star_interval_note": "two-sided 95% percentile interval over task-clustered draws; where q_star_degenerate is true only the one-sided upper bound is informative",
+ "seed": 20260817
+}

@@ -1,0 +1,48 @@
+{
+  "run": "gatecheck",
+  "endpoint": "hidden_all_passed",
+  "strata": "all",
+  "n_trajectories": 10,
+  "contrasts": [
+    {
+      "a": "EXEC-F",
+      "b": "N",
+      "question": "Does execution feedback help at all?",
+      "n_pairs": 2,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    },
+    {
+      "a": "ALL-F",
+      "b": "EXEC-F",
+      "question": "Does adding static-analysis feedback help beyond execution?",
+      "n_pairs": 2,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    },
+    {
+      "a": "EXEC-G",
+      "b": "EXEC-F",
+      "question": "What does gating add, execution feedback held constant?",
+      "n_pairs": 2,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    },
+    {
+      "a": "ALL-G",
+      "b": "ALL-F",
+      "question": "What does gating add, full feedback held constant?",
+      "n_pairs": 2,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    }
+  ]
+}

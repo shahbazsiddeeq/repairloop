@@ -1,0 +1,37 @@
+{
+  "frontier": {
+    "ast_valid_pct": 100.0,
+    "extractable_pct": 100.0,
+    "leaked_pct": 0.0,
+    "n": 40,
+    "truncated_pct": 0.0
+  },
+  "gpt-oss-120b": {
+    "ast_valid_pct": 100.0,
+    "extractable_pct": 100.0,
+    "leaked_pct": 0.0,
+    "n": 40,
+    "truncated_pct": 0.0
+  },
+  "qwen-30b": {
+    "ast_valid_pct": 97.5,
+    "extractable_pct": 100.0,
+    "leaked_pct": 0.0,
+    "n": 40,
+    "truncated_pct": 0.0
+  },
+  "qwen-480b": {
+    "ast_valid_pct": 35.0,
+    "extractable_pct": 35.0,
+    "leaked_pct": 0.0,
+    "n": 40,
+    "truncated_pct": 0.0
+  },
+  "qwen-next": {
+    "ast_valid_pct": 100.0,
+    "extractable_pct": 100.0,
+    "leaked_pct": 0.0,
+    "n": 40,
+    "truncated_pct": 0.0
+  }
+}

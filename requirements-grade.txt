@@ -1,0 +1,92 @@
+# Pinned GRADING environment (python3.12 venv at .venv-grade).
+#
+# Graded code -- benchmark references, unit tests, and model outputs -- runs
+# under these versions, pinned to the library era BigCodeBench v0.1.4 was
+# authored against (mid-2024). Running its references on 2026 releases
+# misreports upstream version drift as reference defects: pandas 3 removed
+# DataFrame.applymap and the 'M' offset alias, numpy 2 changed dtype interop,
+# and 8 of 147 references broke for exactly those reasons.
+#
+# The ANALYSIS environment (.venv, requirements.txt) is separate and current;
+# nothing here constrains it. Exact resolved versions are recorded in each run
+# manifest.
+#
+#   /opt/homebrew/opt/python@3.12/bin/python3.12 -m venv .venv-grade
+#   .venv-grade/bin/pip install --only-binary=:all: -c constraints-grade.txt -r requirements-grade.txt
+#
+# INSTALL IN ONE COMMAND WITH THE CONSTRAINTS FILE. Installing packages one at
+# a time lets pip upgrade already-pinned dependencies to satisfy later ones --
+# that is how scipy 1.18 (numpy>=2 only) once slipped in past a numpy 1.26 pin
+# and broke five libraries at import time. The constraints file binds EVERY
+# resolution in the transaction; a package that cannot satisfy the constraints
+# fails loudly instead of un-pinning the stack.
+#
+# ARCHITECTURE MATTERS on Apple Silicon: a bare `python3.12` may resolve to an
+# x86_64 Anaconda build, silently putting the entire grading environment under
+# Rosetta emulation -- slower everywhere, and the x86_64 tensorflow wheel
+# aborts on import (AVX). Use the native arm64 interpreter above and verify:
+#   .venv-grade/bin/python -c "import platform; print(platform.machine())"  # arm64
+
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+scikit-learn==1.4.2
+scipy==1.13.1
+seaborn==0.13.2
+statsmodels==0.14.2
+tensorflow==2.16.2
+keras
+
+# Untinned task dependencies (stable APIs; exact versions land in the manifest)
+requests
+beautifulsoup4
+nltk
+psutil
+flask
+flask-login
+flask-wtf
+flask-mail
+wtforms
+werkzeug
+pytz
+opencv-python-headless
+rsa
+lxml
+wordcloud
+shapely
+regex
+openpyxl
+xlwt
+pycryptodome
+cryptography
+pyquery
+python-Levenshtein
+python-docx
+pillow
+chardet
+legacy-cgi
+geopandas
+soundfile
+librosa<0.11   # 0.11+/1.x require numpy>=2
+gensim<4.4     # 4.4 requires numpy>=2
+
+# Test-only dependencies: imported by benchmark TEST suites, not solutions, so
+# they never appear in the dataset's libs metadata -- found by the reference
+# audit, not by static inspection.
+faker
+xlrd
+pytesseract   # also needs the tesseract system binary (brew install tesseract)
+django
+scikit-image
+folium
+sympy
+texttable
+textblob
+xmltodict
+wikipedia
+flask-restful
+holidays
+geopy
+requests-mock
+sendgrid
+mechanize

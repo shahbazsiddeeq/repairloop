@@ -1,0 +1,43 @@
+{
+  "run_id": "main",
+  "_comment": "FINAL experiment configuration. Three arms, ALL served through OpenRouter. The frontier arm was originally called on the Anthropic API directly; that account hit its configured usage limit 35% of the way through its cells (access returning 2026-09-01), so the arm was re-pointed at the same weights via OpenRouter and its cells re-run from scratch. The 114 direct-served cells are preserved in runs/main-frontier-anthropic-direct and are NOT pooled with these -- one model arm must not span two serving paths -- but they support a serving-path robustness check. The frontier arm cannot set temperature (deprecated on Claude 4.7+) and every Claude that still accepts it retires before the March 2027 conference, so decoding control is sacrificed deliberately and reported per model. Open arms pin provider AND quantization because the gateway routes across precisions by default.",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "models": [
+    {
+      "provider": "openrouter",
+      "name": "frontier",
+      "model_id": "anthropic/claude-sonnet-5",
+      "temperature": null,
+      "provider_order": [
+        "Anthropic"
+      ],
+      "allow_fallbacks": false
+    },
+    {
+      "provider": "openrouter",
+      "name": "code-open",
+      "model_id": "qwen/qwen3-coder-next",
+      "temperature": 0.0,
+      "seed": 0,
+      "provider_order": [
+        "Parasail"
+      ],
+      "allow_fallbacks": false,
+      "require_quantization": "bf16"
+    },
+    {
+      "provider": "openrouter",
+      "name": "small-open",
+      "model_id": "openai/gpt-oss-120b",
+      "temperature": 0.0,
+      "seed": 0,
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "allow_fallbacks": false,
+      "require_quantization": "bf16"
+    }
+  ]
+}

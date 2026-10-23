@@ -1,0 +1,56 @@
+{
+  "arms": [
+    "N",
+    "EXEC-F",
+    "EXEC-G",
+    "ALL-F",
+    "ALL-G"
+  ],
+  "budget_tokens": 500000,
+  "dry_run": false,
+  "horizon": 5,
+  "models": [
+    {
+      "api_version": "2023-06-01",
+      "base_url": "https://api.anthropic.com/v1",
+      "class": "AnthropicModel",
+      "model_id": "claude-sonnet-5",
+      "name": "frontier",
+      "seed": null,
+      "temperature": null
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder-next",
+      "name": "code-open",
+      "provider_order": [
+        "Parasail"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "openai/gpt-oss-120b",
+      "name": "small-open",
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "run_id": "gatecheck",
+  "sample_seed": 20260817,
+  "started_at": "2026-08-17T23:26:33",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "task_limit": 8
+}

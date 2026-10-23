@@ -1,0 +1,6657 @@
+{
+  "across": {
+    "bigcodebench-hard~humanevalplus": {
+      "max_similarity": 0.118,
+      "n_flagged": 0
+    },
+    "bigcodebench-hard~mbppplus": {
+      "max_similarity": 0.092,
+      "n_flagged": 0
+    },
+    "humanevalplus~mbppplus": {
+      "max_similarity": 0.763,
+      "n_flagged": 2
+    }
+  },
+  "flagged_pairs": [
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/7",
+        "HumanEval/29"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.772
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/7",
+        "HumanEval/30"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/9",
+        "HumanEval/14"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/9",
+        "HumanEval/62"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/9",
+        "HumanEval/152"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/14",
+        "HumanEval/62"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/16",
+        "HumanEval/23"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.735
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/22",
+        "HumanEval/29"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/22",
+        "HumanEval/30"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.804
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/22",
+        "HumanEval/78"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/23",
+        "HumanEval/28"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.78
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/30",
+        "HumanEval/78"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.774
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/33",
+        "HumanEval/37"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.875
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/40",
+        "HumanEval/43"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.797
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/41",
+        "HumanEval/45"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.759
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/41",
+        "HumanEval/53"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/42",
+        "HumanEval/52"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.792
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/45",
+        "HumanEval/60"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/46",
+        "HumanEval/63"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.785
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/55",
+        "HumanEval/63"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.858
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "HumanEval/56",
+        "HumanEval/61"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.95
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/56",
+        "HumanEval/61"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.982
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/59",
+        "HumanEval/96"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/82",
+        "HumanEval/143"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.777
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/82",
+        "HumanEval/150"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.909
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/85",
+        "HumanEval/98"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.735
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/106",
+        "HumanEval/130"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.814
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/109",
+        "HumanEval/154"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/143",
+        "HumanEval/150"
+      ],
+      "scope": "within:humanevalplus",
+      "similarity": 0.779
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/261"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/273"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.771
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/429"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/560"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/560"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.86
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/579"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.8
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/2",
+        "Mbpp/579"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.893
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/77"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/260"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/605"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.842
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/3",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/6",
+        "Mbpp/58"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.74
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/6",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/6",
+        "Mbpp/760"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/7",
+        "Mbpp/563"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/8",
+        "Mbpp/447"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.836
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/8",
+        "Mbpp/447"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.878
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/8",
+        "Mbpp/623"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.811
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/96"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.767
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/14",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.779
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/17",
+        "Mbpp/171"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/17",
+        "Mbpp/234"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/68"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/92"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.793
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/281"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/455"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/598"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.761
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/605"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/744"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/771"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/20",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/56",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/57",
+        "Mbpp/95"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/57",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/57",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/58",
+        "Mbpp/68"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/58",
+        "Mbpp/92"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/58",
+        "Mbpp/472"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/58",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/58",
+        "Mbpp/605"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/80"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.802
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/86"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/86"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/89"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/103"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.847
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/260"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.819
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.899
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.872
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.805
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.92
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/59",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/61",
+        "Mbpp/224"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/61",
+        "Mbpp/238"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/89"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/436"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/755"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/62",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/63",
+        "Mbpp/120"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/63",
+        "Mbpp/145"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/63",
+        "Mbpp/611"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/105"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/126"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/168"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/253"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/296"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.751
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/412"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/412"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/436"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.786
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/556"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/633"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/792"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/66",
+        "Mbpp/801"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/67",
+        "Mbpp/80"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/67",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/67",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/67",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.749
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/67",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 1.0
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/79"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/92"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.751
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/138"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/281"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/455"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/472"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/598"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.783
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/68",
+        "Mbpp/751"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/69",
+        "Mbpp/567"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/69",
+        "Mbpp/576"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.791
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/69",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/70",
+        "Mbpp/744"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/70",
+        "Mbpp/751"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/70",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/71",
+        "Mbpp/141"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.874
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/71",
+        "Mbpp/282"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/72",
+        "Mbpp/138"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.781
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/72",
+        "Mbpp/598"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/72",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/72",
+        "Mbpp/803"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.747
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/96"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.768
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.824
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/77",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/79",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/79",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.803
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/79",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.74
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/79",
+        "Mbpp/741"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/86"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.792
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/86"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/89"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/103"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.811
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.804
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.774
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/287"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.787
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/80",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.772
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/85"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.815
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/85"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.842
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/124"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/139"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.74
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/139"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/276"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.84
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/82",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.82
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/84",
+        "Mbpp/89"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/84",
+        "Mbpp/103"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/85",
+        "Mbpp/139"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/85",
+        "Mbpp/139"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/85",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.772
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/85",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/85",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/89"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/103"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.853
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.778
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.758
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/583"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.747
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/86",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.776
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/103"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.787
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.767
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/89",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/90",
+        "Mbpp/120"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/90",
+        "Mbpp/253"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/90",
+        "Mbpp/290"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.735
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/90",
+        "Mbpp/409"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/90",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/455"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.748
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/598"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.819
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.805
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/759"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/803"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/92",
+        "Mbpp/804"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/93",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/95",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/95",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.829
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/95",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/95",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/126"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.829
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/238"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.792
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.774
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.794
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/556"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/566"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/764"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/781"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/801"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/96",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/98",
+        "Mbpp/471"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/102",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/135"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.747
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/260"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.75
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/103",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/104",
+        "Mbpp/569"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/104",
+        "Mbpp/749"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/104",
+        "Mbpp/792"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/105",
+        "Mbpp/172"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/105",
+        "Mbpp/242"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/105",
+        "Mbpp/296"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/106",
+        "Mbpp/750"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/106",
+        "Mbpp/750"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.82
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/106",
+        "Mbpp/788"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/106",
+        "Mbpp/791"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/113",
+        "Mbpp/771"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/116",
+        "Mbpp/439"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.783
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/116",
+        "Mbpp/439"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.828
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/118",
+        "Mbpp/477"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/118",
+        "Mbpp/557"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/119",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/119",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/120",
+        "Mbpp/409"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.871
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/120",
+        "Mbpp/409"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.904
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/124",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.759
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/235"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.78
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.788
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.745
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.802
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/633"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/801"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/126",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/130",
+        "Mbpp/299"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/260"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/267"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.793
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.851
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.756
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/583"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.775
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.86
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/135",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/138",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/139",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.751
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/139",
+        "Mbpp/233"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/139",
+        "Mbpp/276"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/139",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/139",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/145",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/145",
+        "Mbpp/588"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/145",
+        "Mbpp/588"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/145",
+        "Mbpp/763"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.89
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/145",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/166",
+        "Mbpp/556"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/167",
+        "Mbpp/244"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/167",
+        "Mbpp/388"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.873
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/168",
+        "Mbpp/172"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/168",
+        "Mbpp/250"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/168",
+        "Mbpp/801"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/172",
+        "Mbpp/242"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/222",
+        "Mbpp/744"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/222",
+        "Mbpp/751"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/222",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/224",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/224",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/227",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.75
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/227",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.783
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/227",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.791
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/227",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/227",
+        "Mbpp/432"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/230",
+        "Mbpp/474"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.794
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/230",
+        "Mbpp/628"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/233",
+        "Mbpp/276"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/233",
+        "Mbpp/276"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.838
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/233",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/233",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/233",
+        "Mbpp/731"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/234",
+        "Mbpp/266"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.819
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/234",
+        "Mbpp/266"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/234",
+        "Mbpp/441"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/234",
+        "Mbpp/441"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/235",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/237",
+        "Mbpp/446"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.749
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/238",
+        "Mbpp/764"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.749
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/240",
+        "Mbpp/610"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/242",
+        "Mbpp/437"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/242",
+        "Mbpp/557"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/242",
+        "Mbpp/764"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/244",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/244",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/244",
+        "Mbpp/581"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/244",
+        "Mbpp/589"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/253",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/253",
+        "Mbpp/792"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.773
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/257",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/257",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/259",
+        "Mbpp/261"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.749
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/259",
+        "Mbpp/273"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.784
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/259",
+        "Mbpp/429"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.768
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/259",
+        "Mbpp/809"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/260",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/260",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.735
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/260",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/260",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/273"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.829
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/429"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.813
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/470"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/560"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.775
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/616"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.809
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/726"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/261",
+        "Mbpp/809"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/266",
+        "Mbpp/441"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.833
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/266",
+        "Mbpp/441"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.847
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/266",
+        "Mbpp/731"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.827
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/268"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/271"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.76
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/287"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.927
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/287"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.766
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/267",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.823
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/279"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/309"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.867
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/432"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/605"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.798
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/268",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/269",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/269",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/271",
+        "Mbpp/287"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.763
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/272",
+        "Mbpp/413"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/272",
+        "Mbpp/424"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/272",
+        "Mbpp/456"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.756
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/272",
+        "Mbpp/460"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/272",
+        "Mbpp/611"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/429"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.889
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/470"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/560"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.777
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/616"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/726"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.79
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/273",
+        "Mbpp/809"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.844
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/276",
+        "Mbpp/312"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.868
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/277",
+        "Mbpp/465"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/389"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.821
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.77
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.889
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/279",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/281",
+        "Mbpp/394"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/281",
+        "Mbpp/472"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/281",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/281",
+        "Mbpp/750"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/281",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/282",
+        "Mbpp/618"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.753
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/282",
+        "Mbpp/728"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/284",
+        "Mbpp/413"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/285",
+        "Mbpp/643"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/285",
+        "Mbpp/787"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/285",
+        "Mbpp/787"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.904
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/285",
+        "Mbpp/794"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.802
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/287",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.787
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/287",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/287",
+        "Mbpp/422"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/287",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/290",
+        "Mbpp/792"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/294",
+        "Mbpp/410"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.963
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/294",
+        "Mbpp/410"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.913
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/296",
+        "Mbpp/436"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/296",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.75
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.746
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.925
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.866
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.745
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.77
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.751
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.769
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/309",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/397"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/389",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.784
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/394",
+        "Mbpp/744"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.747
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/394",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.802
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/395",
+        "Mbpp/602"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.91
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/395",
+        "Mbpp/602"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.773
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/397",
+        "Mbpp/404"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/397",
+        "Mbpp/432"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.778
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/397",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/398",
+        "Mbpp/566"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/398",
+        "Mbpp/784"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/406"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.74
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/420"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/432"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.788
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.778
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/457"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.79
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.789
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.736
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.761
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.8
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/404",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.783
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.795
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.786
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/406",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/426"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/436"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/436"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/572"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.774
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.765
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/632"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/775"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/790"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/801"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/412",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/413",
+        "Mbpp/460"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/414",
+        "Mbpp/576"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/418",
+        "Mbpp/457"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.776
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/418",
+        "Mbpp/457"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.886
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/418",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.882
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/418",
+        "Mbpp/805"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/422"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.814
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/435"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/448"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.796
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/599"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.727
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.777
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.833
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.768
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/420",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/422",
+        "Mbpp/599"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.78
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/422",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/422",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.779
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/424",
+        "Mbpp/744"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/425",
+        "Mbpp/792"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.79
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/426",
+        "Mbpp/447"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/426",
+        "Mbpp/572"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/426",
+        "Mbpp/623"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/445"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/470"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.78
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/560"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/579"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.735
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/579"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/616"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.75
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/726"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.759
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/791"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/429",
+        "Mbpp/809"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.869
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/430",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/432",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.738
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/453"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/476"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.941
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/566"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.87
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.75
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/435",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.773
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/436",
+        "Mbpp/572"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/436",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/436",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/436",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/436",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/437",
+        "Mbpp/474"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.781
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/437",
+        "Mbpp/478"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.749
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/437",
+        "Mbpp/557"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.796
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/437",
+        "Mbpp/604"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.739
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/437",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.726
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/441",
+        "Mbpp/458"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/441",
+        "Mbpp/581"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.744
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/441",
+        "Mbpp/581"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/447",
+        "Mbpp/572"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/451",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/451",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.835
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.746
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.781
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/592"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/453",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.784
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/454",
+        "Mbpp/643"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/454",
+        "Mbpp/643"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.731
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/472"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.73
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/598"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.793
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/762"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.843
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/803"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/455",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/457",
+        "Mbpp/479"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/457",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/457",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.8
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/457",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/459",
+        "Mbpp/478"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.746
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/460",
+        "Mbpp/562"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/463",
+        "Mbpp/559"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/470",
+        "Mbpp/726"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.804
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/471",
+        "Mbpp/573"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/472",
+        "Mbpp/576"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/472",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/472",
+        "Mbpp/751"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/472",
+        "Mbpp/760"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/472",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/474",
+        "Mbpp/557"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/559"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/588"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.842
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/588"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.905
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/633"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/763"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.752
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.787
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/476",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/477",
+        "Mbpp/557"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/477",
+        "Mbpp/624"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.82
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/477",
+        "Mbpp/624"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.86
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/478",
+        "Mbpp/593"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.756
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/478",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.745
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/558"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/566"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/577"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.827
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/602"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/739"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.717
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.754
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/479",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.829
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/556",
+        "Mbpp/564"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/556",
+        "Mbpp/633"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/557",
+        "Mbpp/624"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/558",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/560",
+        "Mbpp/579"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/562",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/562",
+        "Mbpp/805"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/563",
+        "Mbpp/725"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.886
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/564",
+        "Mbpp/633"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.774
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/567",
+        "Mbpp/576"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/567",
+        "Mbpp/728"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.783
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/572",
+        "Mbpp/629"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/576",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/577",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.705
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/583",
+        "Mbpp/608"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.701
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/586",
+        "Mbpp/743"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/588",
+        "Mbpp/594"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.718
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/588",
+        "Mbpp/763"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.74
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/588",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.716
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/588",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.724
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/592",
+        "Mbpp/734"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.706
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/594",
+        "Mbpp/784"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.885
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/594",
+        "Mbpp/784"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.96
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/598",
+        "Mbpp/600"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.784
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/598",
+        "Mbpp/605"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.766
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/598",
+        "Mbpp/803"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.755
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/599",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.721
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/741"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.748
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/760"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/781"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.732
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/790"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/803"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.775
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/600",
+        "Mbpp/804"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.757
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/602",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.728
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/604",
+        "Mbpp/800"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.714
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/605",
+        "Mbpp/759"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.712
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/605",
+        "Mbpp/771"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/608",
+        "Mbpp/641"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/608",
+        "Mbpp/770"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.709
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/608",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.76
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/629",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.734
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/629",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.791
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/633",
+        "Mbpp/734"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.71
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/633",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/633",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/720",
+        "Mbpp/750"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.764
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/726",
+        "Mbpp/809"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.702
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/730",
+        "Mbpp/778"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.809
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/736",
+        "Mbpp/786"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.949
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/736",
+        "Mbpp/786"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.903
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/739",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/744",
+        "Mbpp/751"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.742
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/744",
+        "Mbpp/771"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.737
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/744",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.857
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/744",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/750",
+        "Mbpp/788"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.809
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/751",
+        "Mbpp/771"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.741
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/751",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.795
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/760",
+        "Mbpp/804"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.711
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/763",
+        "Mbpp/777"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.762
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/770",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.729
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/770",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.719
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/770",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.72
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/771",
+        "Mbpp/808"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/775",
+        "Mbpp/790"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.856
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/775",
+        "Mbpp/790"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.713
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/777",
+        "Mbpp/782"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.733
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/777",
+        "Mbpp/796"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.7
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/777",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.743
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/777",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.87
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/777",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.723
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/782",
+        "Mbpp/797"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.708
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/782",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.826
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/782",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.707
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/784",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.725
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/787",
+        "Mbpp/794"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.824
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/787",
+        "Mbpp/794"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.878
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "Mbpp/796",
+        "Mbpp/798"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.704
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/798",
+        "Mbpp/807"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.715
+    },
+    {
+      "field": "prompt",
+      "pair": [
+        "Mbpp/803",
+        "Mbpp/804"
+      ],
+      "scope": "within:mbppplus",
+      "similarity": 0.722
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/22",
+        "Mbpp/554"
+      ],
+      "scope": "across:humanevalplus~mbppplus",
+      "similarity": 0.703
+    },
+    {
+      "field": "solution",
+      "pair": [
+        "HumanEval/30",
+        "Mbpp/554"
+      ],
+      "scope": "across:humanevalplus~mbppplus",
+      "similarity": 0.763
+    }
+  ],
+  "threshold": 0.7,
+  "within": {
+    "bigcodebench-hard": {
+      "max_similarity": 0.608,
+      "n_flagged": 0
+    },
+    "humanevalplus": {
+      "max_similarity": 0.982,
+      "n_flagged": 29
+    },
+    "mbppplus": {
+      "max_similarity": 1.0,
+      "n_flagged": 705
+    }
+  }
+}

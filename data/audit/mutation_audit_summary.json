@@ -1,0 +1,10 @@
+{
+  "bigcodebench-full": {
+    "mutants_generated": 3400,
+    "mutants_killed": 1517,
+    "mutation_score": 0.4462,
+    "tasks": 1100,
+    "tasks_with_surviving_mutants": 674,
+    "tasks_without_mutable_sites": 217
+  }
+}

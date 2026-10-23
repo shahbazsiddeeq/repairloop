@@ -1,0 +1,83 @@
+{
+  "run": "aligned-so",
+  "endpoint": "joint_all_passed",
+  "strata": "by-stratum",
+  "min_visible": 0,
+  "coverage": {
+    "code-open": {
+      "cells": 82,
+      "target": 421,
+      "fraction": 0.1948
+    },
+    "frontier": {
+      "cells": 69,
+      "target": 323,
+      "fraction": 0.2136
+    },
+    "small-open": {
+      "cells": 75,
+      "target": 466,
+      "fraction": 0.1609
+    },
+    "_complete": false
+  },
+  "inference": {
+    "p": "cluster sign-flip permutation, 20000 draws",
+    "ci": "paired cluster bootstrap, 10000 draws",
+    "cluster": [
+      "substrate",
+      "task_id"
+    ]
+  },
+  "n_trajectories": 452,
+  "contrasts": [
+    {
+      "stratum": "repairable",
+      "a": "EXEC-G",
+      "b": "EXEC-F",
+      "question": "What does gating add, execution feedback held constant?",
+      "holm": 1.0,
+      "min_attainable_p": 1.0,
+      "n_pairs": 1,
+      "n_clusters": 1,
+      "n_discordant": 0,
+      "n_dropped": 0,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    },
+    {
+      "stratum": "signal_only",
+      "a": "EXEC-G",
+      "b": "EXEC-F",
+      "question": "What does gating add, execution feedback held constant?",
+      "holm": 0.0008499575021248938,
+      "min_attainable_p": 1.862645149230957e-09,
+      "n_pairs": 223,
+      "n_clusters": 137,
+      "n_discordant": 30,
+      "n_dropped": 0,
+      "estimate": 0.08968609865470852,
+      "ci_low": 0.04031898041474655,
+      "ci_high": 0.1416782994923856,
+      "p": 0.0008499575021248938
+    },
+    {
+      "stratum": "silent_wrong",
+      "a": "EXEC-G",
+      "b": "EXEC-F",
+      "question": "What does gating add, execution feedback held constant?",
+      "holm": 1.0,
+      "min_attainable_p": 1.0,
+      "n_pairs": 1,
+      "n_clusters": 1,
+      "n_discordant": 0,
+      "n_dropped": 0,
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 1.0
+    }
+  ]
+}

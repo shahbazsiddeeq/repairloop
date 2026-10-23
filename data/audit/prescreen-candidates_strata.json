@@ -1,0 +1,2764 @@
+{
+  "cells": [
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/100::frontier",
+      "model": "frontier",
+      "split_fingerprint": "41ca895f8929d63c",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/100",
+      "tokens": 827,
+      "turn0_sha": "cf288a22cd73de4c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/100::code-open",
+      "model": "code-open",
+      "split_fingerprint": "41ca895f8929d63c",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/100",
+      "tokens": 889,
+      "turn0_sha": "336cf80e7926c745",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/100::small-open",
+      "model": "small-open",
+      "split_fingerprint": "41ca895f8929d63c",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/100",
+      "tokens": 960,
+      "turn0_sha": "56c1743ae6ea6f76",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1003::frontier",
+      "model": "frontier",
+      "split_fingerprint": "080bc616b238e4da",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1003",
+      "tokens": 993,
+      "turn0_sha": "36c53d9cade153a2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1003::code-open",
+      "model": "code-open",
+      "split_fingerprint": "080bc616b238e4da",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1003",
+      "tokens": 852,
+      "turn0_sha": "17057dd2df0684dd",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1003::small-open",
+      "model": "small-open",
+      "split_fingerprint": "080bc616b238e4da",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1003",
+      "tokens": 1352,
+      "turn0_sha": "e4d7bbbb985bc709",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1012::frontier",
+      "model": "frontier",
+      "split_fingerprint": "50a1901e710b930f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1012",
+      "tokens": 870,
+      "turn0_sha": "f625c10e68e3d4d8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1012::code-open",
+      "model": "code-open",
+      "split_fingerprint": "50a1901e710b930f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1012",
+      "tokens": 678,
+      "turn0_sha": "6c95bb72c302b0db",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1012::small-open",
+      "model": "small-open",
+      "split_fingerprint": "50a1901e710b930f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1012",
+      "tokens": 1102,
+      "turn0_sha": "887ff4fdea66906f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1085::frontier",
+      "model": "frontier",
+      "split_fingerprint": "adfb8d178cfa5b1a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1085",
+      "tokens": 817,
+      "turn0_sha": "3f1f2a435f158a17",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1085::code-open",
+      "model": "code-open",
+      "split_fingerprint": "adfb8d178cfa5b1a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1085",
+      "tokens": 713,
+      "turn0_sha": "fc9ec5cc3c0713da",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1085::small-open",
+      "model": "small-open",
+      "split_fingerprint": "adfb8d178cfa5b1a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1085",
+      "tokens": 1097,
+      "turn0_sha": "927b99c4d8bdda00",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1124::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7ccfc5ad2361e615",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1124",
+      "tokens": 971,
+      "turn0_sha": "ff7a6b5fade62cf4",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1124::code-open",
+      "model": "code-open",
+      "split_fingerprint": "7ccfc5ad2361e615",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1124",
+      "tokens": 839,
+      "turn0_sha": "a84bfbc04f795469",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1124::small-open",
+      "model": "small-open",
+      "split_fingerprint": "7ccfc5ad2361e615",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1124",
+      "tokens": 1010,
+      "turn0_sha": "d462eb2eaf345072",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/120::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d1e786ddcc91504a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/120",
+      "tokens": 1313,
+      "turn0_sha": "cc4a6f25569edc29",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/120::code-open",
+      "model": "code-open",
+      "split_fingerprint": "d1e786ddcc91504a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/120",
+      "tokens": 1289,
+      "turn0_sha": "7e474a0c4cb75ca5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/120::small-open",
+      "model": "small-open",
+      "split_fingerprint": "d1e786ddcc91504a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/120",
+      "tokens": 1395,
+      "turn0_sha": "9ad46f1e546e5e48",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/124::frontier",
+      "model": "frontier",
+      "split_fingerprint": "2356137c7f5388ef",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/124",
+      "tokens": 1446,
+      "turn0_sha": "715a179102807d4b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/124::code-open",
+      "model": "code-open",
+      "split_fingerprint": "2356137c7f5388ef",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/124",
+      "tokens": 1237,
+      "turn0_sha": "4e462ef306c0a9ae",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/124::small-open",
+      "model": "small-open",
+      "split_fingerprint": "2356137c7f5388ef",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/124",
+      "tokens": 1676,
+      "turn0_sha": "d51f41edd4712713",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/13::frontier",
+      "model": "frontier",
+      "split_fingerprint": "17dd684e320237ca",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/13",
+      "tokens": 1301,
+      "turn0_sha": "f0fc0067eda35dda",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/13::code-open",
+      "model": "code-open",
+      "split_fingerprint": "17dd684e320237ca",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/13",
+      "tokens": 1162,
+      "turn0_sha": "5c783c8ce2e12495",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/13::small-open",
+      "model": "small-open",
+      "split_fingerprint": "17dd684e320237ca",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/13",
+      "tokens": 1278,
+      "turn0_sha": "393e93a30fa42ee2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/15::frontier",
+      "model": "frontier",
+      "split_fingerprint": "174f60d6f9f5fe32",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/15",
+      "tokens": 1141,
+      "turn0_sha": "3164b8db076f28f6",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/15::code-open",
+      "model": "code-open",
+      "split_fingerprint": "174f60d6f9f5fe32",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/15",
+      "tokens": 997,
+      "turn0_sha": "69b02543ee21544f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/15::small-open",
+      "model": "small-open",
+      "split_fingerprint": "174f60d6f9f5fe32",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/15",
+      "tokens": 1218,
+      "turn0_sha": "596606a2c6906b6d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/162::frontier",
+      "model": "frontier",
+      "split_fingerprint": "64618212f39e9052",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/162",
+      "tokens": 763,
+      "turn0_sha": "9da91a5220e24377",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/162::code-open",
+      "model": "code-open",
+      "split_fingerprint": "64618212f39e9052",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/162",
+      "tokens": 661,
+      "turn0_sha": "dc3c5c34cea9dec7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/162::small-open",
+      "model": "small-open",
+      "split_fingerprint": "64618212f39e9052",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/162",
+      "tokens": 1062,
+      "turn0_sha": "2f20c0f930e5d1e4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/199::frontier",
+      "model": "frontier",
+      "split_fingerprint": "47f902a8ae75892f",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/199",
+      "tokens": 1862,
+      "turn0_sha": "a38b42196bd7f0da",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/199::code-open",
+      "model": "code-open",
+      "split_fingerprint": "47f902a8ae75892f",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/199",
+      "tokens": 1822,
+      "turn0_sha": "b6af12b6bbe75001",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/199::small-open",
+      "model": "small-open",
+      "split_fingerprint": "47f902a8ae75892f",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/199",
+      "tokens": 1815,
+      "turn0_sha": "12bde6d3060e0aad",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/241::frontier",
+      "model": "frontier",
+      "split_fingerprint": "eaa29da3b9e8d718",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/241",
+      "tokens": 762,
+      "turn0_sha": "2feba6a7ffc4c492",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/241::code-open",
+      "model": "code-open",
+      "split_fingerprint": "eaa29da3b9e8d718",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/241",
+      "tokens": 704,
+      "turn0_sha": "f786b4fa400f1255",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/241::small-open",
+      "model": "small-open",
+      "split_fingerprint": "eaa29da3b9e8d718",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/241",
+      "tokens": 1367,
+      "turn0_sha": "60f2708b972035ca",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/274::frontier",
+      "model": "frontier",
+      "split_fingerprint": "947152411843c893",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/274",
+      "tokens": 1658,
+      "turn0_sha": "97ee053ce9da5b14",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/274::code-open",
+      "model": "code-open",
+      "split_fingerprint": "947152411843c893",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/274",
+      "tokens": 1329,
+      "turn0_sha": "e0fef273052448b8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/274::small-open",
+      "model": "small-open",
+      "split_fingerprint": "947152411843c893",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/274",
+      "tokens": 1504,
+      "turn0_sha": "8cd57a137954826f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/313::frontier",
+      "model": "frontier",
+      "split_fingerprint": "dd467831f4e5360d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/313",
+      "tokens": 1266,
+      "turn0_sha": "61213f8159a6a0ce",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/313::code-open",
+      "model": "code-open",
+      "split_fingerprint": "dd467831f4e5360d",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/313",
+      "tokens": 791,
+      "turn0_sha": "19001c405d118d67",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/313::small-open",
+      "model": "small-open",
+      "split_fingerprint": "dd467831f4e5360d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/313",
+      "tokens": 1737,
+      "turn0_sha": "8790efe654a5f57f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/324::frontier",
+      "model": "frontier",
+      "split_fingerprint": "492128e707e7f865",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/324",
+      "tokens": 480,
+      "turn0_sha": "5f2f546ea3f86fa8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/324::code-open",
+      "model": "code-open",
+      "split_fingerprint": "492128e707e7f865",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/324",
+      "tokens": 358,
+      "turn0_sha": "84e2a79ba015d04e",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/324::small-open",
+      "model": "small-open",
+      "split_fingerprint": "492128e707e7f865",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/324",
+      "tokens": 820,
+      "turn0_sha": "1c3c973e6790cb0c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/326::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a35d8a66001e068c",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/326",
+      "tokens": 586,
+      "turn0_sha": "6fd7449c6c128e8e",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/326::code-open",
+      "model": "code-open",
+      "split_fingerprint": "a35d8a66001e068c",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/326",
+      "tokens": 543,
+      "turn0_sha": "a6b6a61425788cbc",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/326::small-open",
+      "model": "small-open",
+      "split_fingerprint": "a35d8a66001e068c",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/326",
+      "tokens": 907,
+      "turn0_sha": "3dc398edc5d42b8b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/346::frontier",
+      "model": "frontier",
+      "split_fingerprint": "2f1190877a5f393e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/346",
+      "tokens": 842,
+      "turn0_sha": "eb9585ee27a7674d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/346::code-open",
+      "model": "code-open",
+      "split_fingerprint": "2f1190877a5f393e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/346",
+      "tokens": 770,
+      "turn0_sha": "408f99da929f2748",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/346::small-open",
+      "model": "small-open",
+      "split_fingerprint": "2f1190877a5f393e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/346",
+      "tokens": 1318,
+      "turn0_sha": "a1b434824cb7bc9b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/367::frontier",
+      "model": "frontier",
+      "split_fingerprint": "1546bee554c5e0ea",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/367",
+      "tokens": 792,
+      "turn0_sha": "9e158033a1340b66",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/367::code-open",
+      "model": "code-open",
+      "split_fingerprint": "1546bee554c5e0ea",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/367",
+      "tokens": 674,
+      "turn0_sha": "a4de3891ec617f41",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/367::small-open",
+      "model": "small-open",
+      "split_fingerprint": "1546bee554c5e0ea",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/367",
+      "tokens": 1367,
+      "turn0_sha": "478bf5e8d8473504",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/37::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c9b60edd869715f4",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/37",
+      "tokens": 1080,
+      "turn0_sha": "21effeb269ecb72c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/37::code-open",
+      "model": "code-open",
+      "split_fingerprint": "c9b60edd869715f4",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/37",
+      "tokens": 954,
+      "turn0_sha": "4b6851c1d54b29b2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/37::small-open",
+      "model": "small-open",
+      "split_fingerprint": "c9b60edd869715f4",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/37",
+      "tokens": 1191,
+      "turn0_sha": "c4230a9b5bea9f7e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/458::frontier",
+      "model": "frontier",
+      "split_fingerprint": "91c995a5c262321b",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/458",
+      "tokens": 1367,
+      "turn0_sha": "75524d7086fe0ed5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/458::code-open",
+      "model": "code-open",
+      "split_fingerprint": "91c995a5c262321b",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/458",
+      "tokens": 1399,
+      "turn0_sha": "c35303c8291b06c0",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/458::small-open",
+      "model": "small-open",
+      "split_fingerprint": "91c995a5c262321b",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/458",
+      "tokens": 1587,
+      "turn0_sha": "4ed1f42046dabf77",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/461::frontier",
+      "model": "frontier",
+      "split_fingerprint": "416ebbb9eae244e8",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/461",
+      "tokens": 1180,
+      "turn0_sha": "4e74789a5d332eea",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/461::code-open",
+      "model": "code-open",
+      "split_fingerprint": "416ebbb9eae244e8",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/461",
+      "tokens": 1162,
+      "turn0_sha": "515d1091242bd0c5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 5,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/461::small-open",
+      "model": "small-open",
+      "split_fingerprint": "416ebbb9eae244e8",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/461",
+      "tokens": 1944,
+      "turn0_sha": "921ddfb01b237cde",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 5,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/486::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4ce55aa350039a6a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/486",
+      "tokens": 1491,
+      "turn0_sha": "c97a2eb295463f4d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/486::code-open",
+      "model": "code-open",
+      "split_fingerprint": "4ce55aa350039a6a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/486",
+      "tokens": 1517,
+      "turn0_sha": "ac40c2f4dba84401",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/486::small-open",
+      "model": "small-open",
+      "split_fingerprint": "4ce55aa350039a6a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/486",
+      "tokens": 1523,
+      "turn0_sha": "223a019005f48f1e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/501::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bb54806ac37f93dc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/501",
+      "tokens": 1064,
+      "turn0_sha": "57ad6db6ac5fc639",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/501::code-open",
+      "model": "code-open",
+      "split_fingerprint": "bb54806ac37f93dc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/501",
+      "tokens": 1020,
+      "turn0_sha": "21b8ec4c08e6e651",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/501::small-open",
+      "model": "small-open",
+      "split_fingerprint": "bb54806ac37f93dc",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/501",
+      "tokens": 1439,
+      "turn0_sha": "0fdf031ebf9d5c29",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/503::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f8cb4bcc6b7484cf",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/503",
+      "tokens": 1044,
+      "turn0_sha": "a13be382400888e8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/503::code-open",
+      "model": "code-open",
+      "split_fingerprint": "f8cb4bcc6b7484cf",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/503",
+      "tokens": 935,
+      "turn0_sha": "6be8e4c284de8aa9",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/503::small-open",
+      "model": "small-open",
+      "split_fingerprint": "f8cb4bcc6b7484cf",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/503",
+      "tokens": 1460,
+      "turn0_sha": "f64d1084e1d422fb",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/528::frontier",
+      "model": "frontier",
+      "split_fingerprint": "8217af4d0e81f39f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/528",
+      "tokens": 919,
+      "turn0_sha": "9ba8275e965107c8",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/528::code-open",
+      "model": "code-open",
+      "split_fingerprint": "8217af4d0e81f39f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/528",
+      "tokens": 832,
+      "turn0_sha": "e7d26084376cdb60",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/528::small-open",
+      "model": "small-open",
+      "split_fingerprint": "8217af4d0e81f39f",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/528",
+      "tokens": 1248,
+      "turn0_sha": "34b27c3b07ce7d86",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/530::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f7fc4bf0abaa73d0",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/530",
+      "tokens": 1284,
+      "turn0_sha": "214043a814cb8854",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/530::code-open",
+      "model": "code-open",
+      "split_fingerprint": "f7fc4bf0abaa73d0",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/530",
+      "tokens": 1213,
+      "turn0_sha": "cbfd786b6ef6d119",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/530::small-open",
+      "model": "small-open",
+      "split_fingerprint": "f7fc4bf0abaa73d0",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/530",
+      "tokens": 1836,
+      "turn0_sha": "4a05f51bb5677c1c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/583::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bd139b1f3f05e7f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/583",
+      "tokens": 1290,
+      "turn0_sha": "87502154060512a6",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/583::code-open",
+      "model": "code-open",
+      "split_fingerprint": "bd139b1f3f05e7f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/583",
+      "tokens": 879,
+      "turn0_sha": "cfea2595f6d95c16",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/583::small-open",
+      "model": "small-open",
+      "split_fingerprint": "bd139b1f3f05e7f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/583",
+      "tokens": 1211,
+      "turn0_sha": "50489c29f6ec7469",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/592::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3467d32d75df693b",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/592",
+      "tokens": 852,
+      "turn0_sha": "65183562a0cfe1a1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/592::code-open",
+      "model": "code-open",
+      "split_fingerprint": "3467d32d75df693b",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/592",
+      "tokens": 847,
+      "turn0_sha": "d4e02354ade8d2d2",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/592::small-open",
+      "model": "small-open",
+      "split_fingerprint": "3467d32d75df693b",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/592",
+      "tokens": 1185,
+      "turn0_sha": "4f04036edb40b337",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/593::frontier",
+      "model": "frontier",
+      "split_fingerprint": "493a519140a5addb",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/593",
+      "tokens": 1121,
+      "turn0_sha": "5c7f978206a72343",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/593::code-open",
+      "model": "code-open",
+      "split_fingerprint": "493a519140a5addb",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/593",
+      "tokens": 887,
+      "turn0_sha": "b76fcd8dcd6aedc8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/593::small-open",
+      "model": "small-open",
+      "split_fingerprint": "493a519140a5addb",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/593",
+      "tokens": 1333,
+      "turn0_sha": "a44443c5a9329a4b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/636::frontier",
+      "model": "frontier",
+      "split_fingerprint": "730725cc2e4430db",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/636",
+      "tokens": 710,
+      "turn0_sha": "51ac64923d3c727f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/636::code-open",
+      "model": "code-open",
+      "split_fingerprint": "730725cc2e4430db",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/636",
+      "tokens": 593,
+      "turn0_sha": "dc452d803c0aa43b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/636::small-open",
+      "model": "small-open",
+      "split_fingerprint": "730725cc2e4430db",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/636",
+      "tokens": 879,
+      "turn0_sha": "9731d511bb00315a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/655::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4dad4cacbcd9070f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/655",
+      "tokens": 1273,
+      "turn0_sha": "875c7f6a095fd895",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/655::code-open",
+      "model": "code-open",
+      "split_fingerprint": "4dad4cacbcd9070f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/655",
+      "tokens": 1063,
+      "turn0_sha": "226e97b136b7bcb5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/655::small-open",
+      "model": "small-open",
+      "split_fingerprint": "4dad4cacbcd9070f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/655",
+      "tokens": 1246,
+      "turn0_sha": "7656622f0a06b8a7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/657::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d4bf9a98299e3efd",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/657",
+      "tokens": 739,
+      "turn0_sha": "04246d7edb46a58c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/657::code-open",
+      "model": "code-open",
+      "split_fingerprint": "d4bf9a98299e3efd",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/657",
+      "tokens": 688,
+      "turn0_sha": "e9e7d34ed7223a46",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/657::small-open",
+      "model": "small-open",
+      "split_fingerprint": "d4bf9a98299e3efd",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/657",
+      "tokens": 1357,
+      "turn0_sha": "ed74e960c1fdcc3f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/771::frontier",
+      "model": "frontier",
+      "split_fingerprint": "882e8c2ece939a63",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/771",
+      "tokens": 758,
+      "turn0_sha": "4ced2f4a5794ca02",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/771::code-open",
+      "model": "code-open",
+      "split_fingerprint": "882e8c2ece939a63",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/771",
+      "tokens": 740,
+      "turn0_sha": "d4b16497e352d008",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/771::small-open",
+      "model": "small-open",
+      "split_fingerprint": "882e8c2ece939a63",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/771",
+      "tokens": 1261,
+      "turn0_sha": "7450dfd35682b259",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/82::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6fd5daa16f78593d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/82",
+      "tokens": 1337,
+      "turn0_sha": "b8d03f7bd5a0073c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/82::code-open",
+      "model": "code-open",
+      "split_fingerprint": "6fd5daa16f78593d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/82",
+      "tokens": 1094,
+      "turn0_sha": "d7b89c8d36978a37",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/82::small-open",
+      "model": "small-open",
+      "split_fingerprint": "6fd5daa16f78593d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/82",
+      "tokens": 1606,
+      "turn0_sha": "db45fd89624704fd",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/870::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d9b078afdc554afc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/870",
+      "tokens": 1273,
+      "turn0_sha": "a96357347ac7feb7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/870::code-open",
+      "model": "code-open",
+      "split_fingerprint": "d9b078afdc554afc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/870",
+      "tokens": 1219,
+      "turn0_sha": "24d9f002ebed7a0f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/870::small-open",
+      "model": "small-open",
+      "split_fingerprint": "d9b078afdc554afc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/870",
+      "tokens": 1769,
+      "turn0_sha": "6415ce43597714ea",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/906::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7c268dc7dc55fc71",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/906",
+      "tokens": 759,
+      "turn0_sha": "bd1c012f4cf7fbbb",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/906::code-open",
+      "model": "code-open",
+      "split_fingerprint": "7c268dc7dc55fc71",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/906",
+      "tokens": 614,
+      "turn0_sha": "d5b5fc4a319c6025",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/906::small-open",
+      "model": "small-open",
+      "split_fingerprint": "7c268dc7dc55fc71",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/906",
+      "tokens": 982,
+      "turn0_sha": "aecd2f9e457d9f93",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/915::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6fb53c242123c2f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/915",
+      "tokens": 1302,
+      "turn0_sha": "10f99a8b8408bb49",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/915::code-open",
+      "model": "code-open",
+      "split_fingerprint": "6fb53c242123c2f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/915",
+      "tokens": 965,
+      "turn0_sha": "d394e1c55cb8af8d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/915::small-open",
+      "model": "small-open",
+      "split_fingerprint": "6fb53c242123c2f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/915",
+      "tokens": 1338,
+      "turn0_sha": "e2b9e11929af001b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/945::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d4357da8f45ba00b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/945",
+      "tokens": 1315,
+      "turn0_sha": "63e7f4066e09a7cc",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/945::code-open",
+      "model": "code-open",
+      "split_fingerprint": "d4357da8f45ba00b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/945",
+      "tokens": 1403,
+      "turn0_sha": "fbbc682342eb9654",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/945::small-open",
+      "model": "small-open",
+      "split_fingerprint": "d4357da8f45ba00b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/945",
+      "tokens": 2101,
+      "turn0_sha": "801df8eee47bfba8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/988::frontier",
+      "model": "frontier",
+      "split_fingerprint": "933961c0a842e71d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/988",
+      "tokens": 1448,
+      "turn0_sha": "a5345408f7efe2d8",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/988::code-open",
+      "model": "code-open",
+      "split_fingerprint": "933961c0a842e71d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/988",
+      "tokens": 1212,
+      "turn0_sha": "a17a040034f7bc5a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/988::small-open",
+      "model": "small-open",
+      "split_fingerprint": "933961c0a842e71d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/988",
+      "tokens": 1317,
+      "turn0_sha": "521d041b362749c9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "end_turn",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/998::frontier",
+      "model": "frontier",
+      "split_fingerprint": "0760a50a9f888d1d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/998",
+      "tokens": 832,
+      "turn0_sha": "23e7e4a743e1a721",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/998::code-open",
+      "model": "code-open",
+      "split_fingerprint": "0760a50a9f888d1d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/998",
+      "tokens": 724,
+      "turn0_sha": "ec71ae1e35d3aaa0",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/998::small-open",
+      "model": "small-open",
+      "split_fingerprint": "0760a50a9f888d1d",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/998",
+      "tokens": 1255,
+      "turn0_sha": "c5b12c0540392ae8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    }
+  ]
+}

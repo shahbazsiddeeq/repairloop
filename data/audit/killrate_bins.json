@@ -1,0 +1,1125 @@
+{
+ "cells_total": 1210,
+ "cells_without_kill_rate": 226,
+ "endpoint": "hidden_all_passed",
+ "inference": {
+  "ci": "paired cluster bootstrap, 10000 draws",
+  "cluster": [
+   "substrate",
+   "task_id"
+  ],
+  "p": "cluster sign-flip permutation, 20000 draws, nominal (no Holm)"
+ },
+ "kill_rate_source": "data/audit/mutation-bigcodebench-full.jsonl, killed / n_mutants, hidden side",
+ "method": "Main-run contrasts within hidden-suite strength bins (exploratory).\n\nJoins the per-task hidden-suite mutant kill rate (killed / n_mutants from\ndata/audit/mutation-bigcodebench-full.jsonl; tasks with no mutants have no\nkill rate) to the main run's cells and recomputes the four registered\ncontrasts on hidden_all_passed within kill-rate bins, for the repairable,\nsilent_wrong and signal_only strata. Two binnings: terciles of the cell-level\nkill-rate distribution within each stratum (pandas qcut over the distinct\ncells carrying that stratum label; kill rates are discrete, so the bins are\nnot equal in size and the cut points are reported), and a two-bin split at\nkill < 0.5 versus kill >= 0.5. Pairing, the task-clustered percentile\nbootstrap (10,000 draws) and the cluster sign-flip permutation p (20,000\ndraws) are analyse.py's own functions; p-values are nominal, with no\nmultiplicity correction. Exploratory, post hoc, not pre-registered. Output:\ndata/audit/killrate_bins.json.",
+ "note": "exploratory, post hoc, not pre-registered",
+ "run": "main",
+ "strata": {
+  "repairable": {
+   "cells_with_kill_rate": 508,
+   "cells_with_stratum_label": 633,
+   "cells_without_kill_rate": 125,
+   "halves": {
+    "kill<0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.31512605042016806,
+       "ci_low": 0.1844238687013674,
+       "estimate": 0.2489451476793249,
+       "mean_a": 0.3333,
+       "mean_b": 0.0844,
+       "n_clusters": 133,
+       "n_discordant": 67,
+       "n_dropped": 1,
+       "n_pairs": 237,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.012552301255230125,
+       "ci_low": -0.08928761398176292,
+       "estimate": -0.0379746835443038,
+       "mean_a": 0.2954,
+       "mean_b": 0.3333,
+       "n_clusters": 133,
+       "n_discordant": 37,
+       "n_dropped": 1,
+       "n_pairs": 237,
+       "p": 0.18999050047497626,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.11382113821138211,
+       "ci_low": 0.03138663116591928,
+       "estimate": 0.07172995780590717,
+       "mean_a": 0.4051,
+       "mean_b": 0.3333,
+       "n_clusters": 133,
+       "n_discordant": 25,
+       "n_dropped": 1,
+       "n_pairs": 237,
+       "p": 0.0008499575021248938,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.03070175438596491,
+       "ci_low": -0.030303030303030304,
+       "estimate": 0.0,
+       "mean_a": 0.2941,
+       "mean_b": 0.2954,
+       "n_clusters": 133,
+       "n_discordant": 18,
+       "n_dropped": 1,
+       "n_pairs": 237,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.4286
+     ],
+     "n_cells": 238,
+     "n_tasks": 133
+    },
+    "kill>=0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.29436537072700997,
+       "ci_low": 0.17153284671532848,
+       "estimate": 0.23048327137546468,
+       "mean_a": 0.3532,
+       "mean_b": 0.1222,
+       "n_clusters": 152,
+       "n_discordant": 76,
+       "n_dropped": 1,
+       "n_pairs": 269,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.0,
+       "ci_low": -0.0959409594095941,
+       "estimate": -0.048327137546468404,
+       "mean_a": 0.3048,
+       "mean_b": 0.3532,
+       "n_clusters": 152,
+       "n_discordant": 41,
+       "n_dropped": 1,
+       "n_pairs": 269,
+       "p": 0.060646967651617416,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.04382705663831159,
+       "ci_low": -0.042802946081156194,
+       "estimate": 0.0,
+       "mean_a": 0.3556,
+       "mean_b": 0.3532,
+       "n_clusters": 152,
+       "n_discordant": 32,
+       "n_dropped": 1,
+       "n_pairs": 269,
+       "p": 1.0,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.015151515151515152,
+       "ci_low": -0.04633204633204633,
+       "estimate": -0.01486988847583643,
+       "mean_a": 0.29,
+       "mean_b": 0.3048,
+       "n_clusters": 152,
+       "n_discordant": 18,
+       "n_dropped": 1,
+       "n_pairs": 269,
+       "p": 0.4783260836958152,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.5,
+      1.0
+     ],
+     "n_cells": 270,
+     "n_tasks": 152
+    }
+   },
+   "kill_rate_mean": 0.4926,
+   "kill_rate_median": 0.5,
+   "tercile_edges": [
+    0.0,
+    0.2857,
+    0.7143,
+    1.0
+   ],
+   "tercile_note": "qcut over cells; (edge_i, edge_i+1], first bin closed at the minimum",
+   "terciles": {
+    "T1_low": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.34545454545454546,
+       "ci_low": 0.18823529411764706,
+       "estimate": 0.26627218934911245,
+       "mean_a": 0.3669,
+       "mean_b": 0.1006,
+       "n_clusters": 94,
+       "n_discordant": 49,
+       "n_dropped": 1,
+       "n_pairs": 169,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.0111731843575419,
+       "ci_low": -0.11585365853658537,
+       "estimate": -0.05325443786982249,
+       "mean_a": 0.3136,
+       "mean_b": 0.3669,
+       "n_clusters": 94,
+       "n_discordant": 29,
+       "n_dropped": 1,
+       "n_pairs": 169,
+       "p": 0.1529423528823559,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.1165644171779141,
+       "ci_low": 0.017341040462427744,
+       "estimate": 0.0650887573964497,
+       "mean_a": 0.432,
+       "mean_b": 0.3669,
+       "n_clusters": 94,
+       "n_discordant": 19,
+       "n_dropped": 1,
+       "n_pairs": 169,
+       "p": 0.025748712564371782,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.035933554577591724,
+       "ci_low": -0.036585365853658534,
+       "estimate": 0.0,
+       "mean_a": 0.3118,
+       "mean_b": 0.3136,
+       "n_clusters": 94,
+       "n_discordant": 14,
+       "n_dropped": 1,
+       "n_pairs": 169,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.2857
+     ],
+     "n_cells": 170,
+     "n_tasks": 94
+    },
+    "T2_mid": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.27109530838586116,
+       "ci_low": 0.12290502793296089,
+       "estimate": 0.1952662721893491,
+       "mean_a": 0.3077,
+       "mean_b": 0.1124,
+       "n_clusters": 100,
+       "n_discordant": 43,
+       "n_dropped": 0,
+       "n_pairs": 169,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.01197785152586391,
+       "ci_low": -0.09615384615384616,
+       "estimate": -0.04142011834319527,
+       "mean_a": 0.2663,
+       "mean_b": 0.3077,
+       "n_clusters": 100,
+       "n_discordant": 23,
+       "n_dropped": 0,
+       "n_pairs": 169,
+       "p": 0.1887905604719764,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.08571428571428572,
+       "ci_low": -0.005435525065336184,
+       "estimate": 0.04142011834319527,
+       "mean_a": 0.3491,
+       "mean_b": 0.3077,
+       "n_clusters": 100,
+       "n_discordant": 15,
+       "n_dropped": 0,
+       "n_pairs": 169,
+       "p": 0.11774411279436028,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.011764705882352941,
+       "ci_low": -0.06179775280898876,
+       "estimate": -0.023668639053254437,
+       "mean_a": 0.2426,
+       "mean_b": 0.2663,
+       "n_clusters": 100,
+       "n_discordant": 10,
+       "n_dropped": 0,
+       "n_pairs": 169,
+       "p": 0.344132793360332,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.3333,
+      0.7143
+     ],
+     "n_cells": 169,
+     "n_tasks": 100
+    },
+    "T3_high": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.3375796178343949,
+       "ci_low": 0.17901234567901234,
+       "estimate": 0.25595238095238093,
+       "mean_a": 0.3571,
+       "mean_b": 0.1006,
+       "n_clusters": 91,
+       "n_discordant": 51,
+       "n_dropped": 1,
+       "n_pairs": 168,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.02235268124861904,
+       "ci_low": -0.09868421052631579,
+       "estimate": -0.03571428571428571,
+       "mean_a": 0.3214,
+       "mean_b": 0.3571,
+       "n_clusters": 91,
+       "n_discordant": 26,
+       "n_dropped": 1,
+       "n_pairs": 168,
+       "p": 0.32763361831908405,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.051615684093437114,
+       "ci_low": -0.0639572152653548,
+       "estimate": -0.005952380952380952,
+       "mean_a": 0.355,
+       "mean_b": 0.3571,
+       "n_clusters": 91,
+       "n_discordant": 23,
+       "n_dropped": 1,
+       "n_pairs": 168,
+       "p": 1.0,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.040697674418604654,
+       "ci_low": -0.04142011834319527,
+       "estimate": 0.0,
+       "mean_a": 0.3214,
+       "mean_b": 0.3214,
+       "n_clusters": 91,
+       "n_discordant": 12,
+       "n_dropped": 1,
+       "n_pairs": 168,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.75,
+      1.0
+     ],
+     "n_cells": 169,
+     "n_tasks": 91
+    }
+   }
+  },
+  "signal_only": {
+   "cells_with_kill_rate": 175,
+   "cells_with_stratum_label": 224,
+   "cells_without_kill_rate": 49,
+   "halves": {
+    "kill<0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.4369083737864075,
+       "ci_low": 0.24324324324324326,
+       "estimate": 0.33980582524271846,
+       "mean_a": 0.9126,
+       "mean_b": 0.5728,
+       "n_clusters": 62,
+       "n_discordant": 39,
+       "n_dropped": 0,
+       "n_pairs": 103,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.05555555555555555,
+       "ci_low": -0.09782608695652174,
+       "estimate": -0.019417475728155338,
+       "mean_a": 0.8932,
+       "mean_b": 0.9126,
+       "n_clusters": 62,
+       "n_discordant": 16,
+       "n_dropped": 0,
+       "n_pairs": 103,
+       "p": 0.8057097145142743,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.10679611650485436,
+       "ci_low": 0.018691588785046728,
+       "estimate": 0.05825242718446602,
+       "mean_a": 0.9709,
+       "mean_b": 0.9126,
+       "n_clusters": 62,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 103,
+       "p": 0.03249837508124594,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.10752688172043011,
+       "ci_low": -0.008849557522123894,
+       "estimate": 0.04854368932038835,
+       "mean_a": 0.9417,
+       "mean_b": 0.8932,
+       "n_clusters": 62,
+       "n_discordant": 9,
+       "n_dropped": 0,
+       "n_pairs": 103,
+       "p": 0.1808909554522274,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.4
+     ],
+     "n_cells": 103,
+     "n_tasks": 62
+    },
+    "kill>=0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.46875964506172824,
+       "ci_low": 0.24285714285714285,
+       "estimate": 0.352112676056338,
+       "mean_a": 0.8889,
+       "mean_b": 0.5493,
+       "n_clusters": 43,
+       "n_discordant": 27,
+       "n_dropped": 1,
+       "n_pairs": 71,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.07575757575757576,
+       "ci_low": -0.04285714285714286,
+       "estimate": 0.013888888888888888,
+       "mean_a": 0.9028,
+       "mean_b": 0.8889,
+       "n_clusters": 44,
+       "n_discordant": 5,
+       "n_dropped": 0,
+       "n_pairs": 72,
+       "p": 1.0,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.16216216216216217,
+       "ci_low": 0.02531645569620253,
+       "estimate": 0.08450704225352113,
+       "mean_a": 0.9859,
+       "mean_b": 0.8889,
+       "n_clusters": 43,
+       "n_discordant": 6,
+       "n_dropped": 1,
+       "n_pairs": 71,
+       "p": 0.06609669516524173,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.1095890410958904,
+       "ci_low": -0.028985507246376812,
+       "estimate": 0.041666666666666664,
+       "mean_a": 0.9444,
+       "mean_b": 0.9028,
+       "n_clusters": 44,
+       "n_discordant": 9,
+       "n_dropped": 0,
+       "n_pairs": 72,
+       "p": 0.4551272436378181,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.5,
+      1.0
+     ],
+     "n_cells": 72,
+     "n_tasks": 44
+    }
+   },
+   "kill_rate_mean": 0.3847,
+   "kill_rate_median": 0.3333,
+   "tercile_edges": [
+    0.0,
+    0.125,
+    0.5,
+    1.0
+   ],
+   "tercile_note": "qcut over cells; (edge_i, edge_i+1], first bin closed at the minimum",
+   "terciles": {
+    "T1_low": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.47540983606557374,
+       "ci_low": 0.2222222222222222,
+       "estimate": 0.3492063492063492,
+       "mean_a": 0.9206,
+       "mean_b": 0.5714,
+       "n_clusters": 39,
+       "n_discordant": 24,
+       "n_dropped": 0,
+       "n_pairs": 63,
+       "p": 4.999750012499375e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.08695652173913043,
+       "ci_low": -0.08929237739872067,
+       "estimate": 0.0,
+       "mean_a": 0.9206,
+       "mean_b": 0.9206,
+       "n_clusters": 39,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 63,
+       "p": 1.0,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.08196721311475409,
+       "ci_low": 0.0,
+       "estimate": 0.031746031746031744,
+       "mean_a": 0.9524,
+       "mean_b": 0.9206,
+       "n_clusters": 39,
+       "n_discordant": 4,
+       "n_dropped": 0,
+       "n_pairs": 63,
+       "p": 0.49947502624868756,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.0967741935483871,
+       "ci_low": -0.029411764705882353,
+       "estimate": 0.031746031746031744,
+       "mean_a": 0.9524,
+       "mean_b": 0.9206,
+       "n_clusters": 39,
+       "n_discordant": 4,
+       "n_dropped": 0,
+       "n_pairs": 63,
+       "p": 0.6269686515674217,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.125
+     ],
+     "n_cells": 63,
+     "n_tasks": 39
+    },
+    "T2_mid": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.5151515151515151,
+       "ci_low": 0.25925925925925924,
+       "estimate": 0.38596491228070173,
+       "mean_a": 0.9298,
+       "mean_b": 0.5439,
+       "n_clusters": 34,
+       "n_discordant": 24,
+       "n_dropped": 0,
+       "n_pairs": 57,
+       "p": 9.99950002499875e-05,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.05263157894736842,
+       "ci_low": -0.15254237288135594,
+       "estimate": -0.05263157894736842,
+       "mean_a": 0.8772,
+       "mean_b": 0.9298,
+       "n_clusters": 34,
+       "n_discordant": 9,
+       "n_dropped": 0,
+       "n_pairs": 57,
+       "p": 0.5038748062596871,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.14583333333333334,
+       "ci_low": 0.01639344262295082,
+       "estimate": 0.07017543859649122,
+       "mean_a": 1.0,
+       "mean_b": 0.9298,
+       "n_clusters": 34,
+       "n_discordant": 4,
+       "n_dropped": 0,
+       "n_pairs": 57,
+       "p": 0.12989350532473376,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.15384615384615385,
+       "ci_low": -0.015384615384615385,
+       "estimate": 0.07017543859649122,
+       "mean_a": 0.9474,
+       "mean_b": 0.8772,
+       "n_clusters": 34,
+       "n_discordant": 6,
+       "n_dropped": 0,
+       "n_pairs": 57,
+       "p": 0.21548922553872307,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.1667,
+      0.5
+     ],
+     "n_cells": 57,
+     "n_tasks": 34
+    },
+    "T3_high": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.4222222222222222,
+       "ci_low": 0.18181818181818182,
+       "estimate": 0.2962962962962963,
+       "mean_a": 0.8545,
+       "mean_b": 0.5741,
+       "n_clusters": 32,
+       "n_discordant": 18,
+       "n_dropped": 1,
+       "n_pairs": 54,
+       "p": 0.00014999250037498125,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": 0.10909090909090909,
+       "ci_low": -0.03333333333333333,
+       "estimate": 0.03636363636363636,
+       "mean_a": 0.8909,
+       "mean_b": 0.8545,
+       "n_clusters": 33,
+       "n_discordant": 4,
+       "n_dropped": 0,
+       "n_pairs": 55,
+       "p": 0.6291185440727963,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.2127659574468085,
+       "ci_low": 0.03389830508474576,
+       "estimate": 0.1111111111111111,
+       "mean_a": 0.9815,
+       "mean_b": 0.8545,
+       "n_clusters": 32,
+       "n_discordant": 6,
+       "n_dropped": 1,
+       "n_pairs": 54,
+       "p": 0.06224688765561722,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.12244897959183673,
+       "ci_low": -0.05172413793103448,
+       "estimate": 0.03636363636363636,
+       "mean_a": 0.9273,
+       "mean_b": 0.8909,
+       "n_clusters": 33,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 55,
+       "p": 0.6827658617069147,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.6,
+      1.0
+     ],
+     "n_cells": 55,
+     "n_tasks": 33
+    }
+   }
+  },
+  "silent_wrong": {
+   "cells_with_kill_rate": 301,
+   "cells_with_stratum_label": 353,
+   "cells_without_kill_rate": 52,
+   "halves": {
+    "kill<0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": -0.008849557522123894,
+       "ci_low": -0.1440677966101695,
+       "estimate": -0.07563025210084033,
+       "mean_a": 0.0672,
+       "mean_b": 0.1429,
+       "n_clusters": 71,
+       "n_discordant": 19,
+       "n_dropped": 0,
+       "n_pairs": 119,
+       "p": 0.04599770011499425,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": -0.02564102564102564,
+       "ci_low": -0.11505275697753573,
+       "estimate": -0.06722689075630252,
+       "mean_a": 0.0,
+       "mean_b": 0.0672,
+       "n_clusters": 71,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 119,
+       "p": 0.007999600019999,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.0,
+       "ci_low": -0.042735042735042736,
+       "estimate": -0.01680672268907563,
+       "mean_a": 0.0504,
+       "mean_b": 0.0672,
+       "n_clusters": 71,
+       "n_discordant": 2,
+       "n_dropped": 0,
+       "n_pairs": 119,
+       "p": 0.49897505124743763,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.0,
+       "ci_low": 0.0,
+       "estimate": 0.0,
+       "mean_a": 0.0,
+       "mean_b": 0.0,
+       "n_clusters": 71,
+       "n_discordant": 0,
+       "n_dropped": 1,
+       "n_pairs": 118,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.4286
+     ],
+     "n_cells": 119,
+     "n_tasks": 71
+    },
+    "kill>=0.5": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": -0.01562297603626946,
+       "ci_low": -0.12048495489495671,
+       "estimate": -0.06593406593406594,
+       "mean_a": 0.0604,
+       "mean_b": 0.1264,
+       "n_clusters": 104,
+       "n_discordant": 26,
+       "n_dropped": 0,
+       "n_pairs": 182,
+       "p": 0.028998550072496375,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": -0.028089887640449437,
+       "ci_low": -0.09714285714285714,
+       "estimate": -0.06043956043956044,
+       "mean_a": 0.0,
+       "mean_b": 0.0604,
+       "n_clusters": 104,
+       "n_discordant": 11,
+       "n_dropped": 0,
+       "n_pairs": 182,
+       "p": 0.000999950002499875,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.029244066047471557,
+       "ci_low": -0.030679580398394298,
+       "estimate": 0.0,
+       "mean_a": 0.0604,
+       "mean_b": 0.0604,
+       "n_clusters": 104,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 182,
+       "p": 1.0,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.017045454545454544,
+       "ci_low": 0.0,
+       "estimate": 0.005494505494505495,
+       "mean_a": 0.0055,
+       "mean_b": 0.0,
+       "n_clusters": 104,
+       "n_discordant": 1,
+       "n_dropped": 0,
+       "n_pairs": 182,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.5,
+      1.0
+     ],
+     "n_cells": 182,
+     "n_tasks": 104
+    }
+   },
+   "kill_rate_mean": 0.5352,
+   "kill_rate_median": 0.5,
+   "tercile_edges": [
+    0.0,
+    0.375,
+    0.75,
+    1.0
+   ],
+   "tercile_note": "qcut over cells; (edge_i, edge_i+1], first bin closed at the minimum",
+   "terciles": {
+    "T1_low": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": -0.007738095238098125,
+       "ci_low": -0.14736842105263157,
+       "estimate": -0.07476635514018691,
+       "mean_a": 0.0748,
+       "mean_b": 0.1495,
+       "n_clusters": 65,
+       "n_discordant": 18,
+       "n_dropped": 0,
+       "n_pairs": 107,
+       "p": 0.07384630768461577,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": -0.028846153846153848,
+       "ci_low": -0.12871287128712872,
+       "estimate": -0.07476635514018691,
+       "mean_a": 0.0,
+       "mean_b": 0.0748,
+       "n_clusters": 65,
+       "n_discordant": 8,
+       "n_dropped": 0,
+       "n_pairs": 107,
+       "p": 0.007549622518874056,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.0,
+       "ci_low": -0.04672897196261682,
+       "estimate": -0.018691588785046728,
+       "mean_a": 0.0561,
+       "mean_b": 0.0748,
+       "n_clusters": 65,
+       "n_discordant": 2,
+       "n_dropped": 0,
+       "n_pairs": 107,
+       "p": 0.49877506124693766,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.0,
+       "ci_low": 0.0,
+       "estimate": 0.0,
+       "mean_a": 0.0,
+       "mean_b": 0.0,
+       "n_clusters": 65,
+       "n_discordant": 0,
+       "n_dropped": 1,
+       "n_pairs": 106,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.0,
+      0.375
+     ],
+     "n_cells": 107,
+     "n_tasks": 65
+    },
+    "T2_mid": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": 0.00980392156862745,
+       "ci_low": -0.10435817805383021,
+       "estimate": -0.04504504504504504,
+       "mean_a": 0.0631,
+       "mean_b": 0.1081,
+       "n_clusters": 60,
+       "n_discordant": 13,
+       "n_dropped": 0,
+       "n_pairs": 111,
+       "p": 0.2279886005699715,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": -0.024793388429752067,
+       "ci_low": -0.11320754716981132,
+       "estimate": -0.06306306306306306,
+       "mean_a": 0.0,
+       "mean_b": 0.0631,
+       "n_clusters": 60,
+       "n_discordant": 7,
+       "n_dropped": 0,
+       "n_pairs": 111,
+       "p": 0.01609919504024799,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.038461538461538464,
+       "ci_low": -0.0196078431372549,
+       "estimate": 0.009009009009009009,
+       "mean_a": 0.0721,
+       "mean_b": 0.0631,
+       "n_clusters": 60,
+       "n_discordant": 3,
+       "n_dropped": 0,
+       "n_pairs": 111,
+       "p": 1.0,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.028037383177570093,
+       "ci_low": 0.0,
+       "estimate": 0.009009009009009009,
+       "mean_a": 0.009,
+       "mean_b": 0.0,
+       "n_clusters": 60,
+       "n_discordant": 1,
+       "n_dropped": 0,
+       "n_pairs": 111,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.4,
+      0.75
+     ],
+     "n_cells": 111,
+     "n_tasks": 60
+    },
+    "T3_high": {
+     "contrasts": [
+      {
+       "a": "EXEC-F",
+       "b": "N",
+       "ci_high": -0.011235955056179775,
+       "ci_low": -0.1927710843373494,
+       "estimate": -0.0963855421686747,
+       "mean_a": 0.0482,
+       "mean_b": 0.1446,
+       "n_clusters": 50,
+       "n_discordant": 14,
+       "n_dropped": 0,
+       "n_pairs": 83,
+       "p": 0.07569621518924054,
+       "question": "Does execution feedback help at all?"
+      },
+      {
+       "a": "ALL-F",
+       "b": "EXEC-F",
+       "ci_high": -0.011494252873563218,
+       "ci_low": -0.09876543209876543,
+       "estimate": -0.04819277108433735,
+       "mean_a": 0.0,
+       "mean_b": 0.0482,
+       "n_clusters": 50,
+       "n_discordant": 4,
+       "n_dropped": 0,
+       "n_pairs": 83,
+       "p": 0.12419379031048447,
+       "question": "Does adding static-analysis feedback help beyond execution?"
+      },
+      {
+       "a": "EXEC-G",
+       "b": "EXEC-F",
+       "ci_high": 0.038461538461538464,
+       "ci_low": -0.06666666666666667,
+       "estimate": -0.012048192771084338,
+       "mean_a": 0.0361,
+       "mean_b": 0.0482,
+       "n_clusters": 50,
+       "n_discordant": 5,
+       "n_dropped": 0,
+       "n_pairs": 83,
+       "p": 1.0,
+       "question": "What does gating add, execution feedback held constant?"
+      },
+      {
+       "a": "ALL-G",
+       "b": "ALL-F",
+       "ci_high": 0.0,
+       "ci_low": 0.0,
+       "estimate": 0.0,
+       "mean_a": 0.0,
+       "mean_b": 0.0,
+       "n_clusters": 50,
+       "n_discordant": 0,
+       "n_dropped": 0,
+       "n_pairs": 83,
+       "p": 1.0,
+       "question": "What does gating add, full feedback held constant?"
+      }
+     ],
+     "kill_rate_range": [
+      0.8,
+      1.0
+     ],
+     "n_cells": 83,
+     "n_tasks": 50
+    }
+   }
+  }
+ },
+ "tasks_with_kill_rate": 883,
+ "tasks_without_kill_rate": 118
+}

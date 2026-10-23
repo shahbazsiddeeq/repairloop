@@ -1,0 +1,9 @@
+{
+  "full_suite_killed": 318,
+  "full_suite_score": 0.5417,
+  "hidden_side_killed": 238,
+  "hidden_side_score": 0.4055,
+  "mutants_generated": 587,
+  "note": "full-suite kill = killed by hidden side OR visible side; equivalent mutants not identified, so both scores are lower bounds",
+  "survivors_killed_by_visible_side": 80
+}

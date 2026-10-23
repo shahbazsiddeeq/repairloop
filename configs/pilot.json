@@ -1,0 +1,23 @@
+{
+  "run_id": "pilot",
+  "_comment": "W2 pilot: 20 tasks x 2 models x 5 arms on both substrate families. Feeds the Aug 30 go/no-go. Model ids are placeholders until the frontier/mid-tier/open-weight choices are confirmed; the open-weight arm needs a base_url and key env for its host.",
+  "substrates": ["bigcodebench-hard", "humanevalplus"],
+  "models": [
+    {
+      "name": "mid-tier",
+      "model_id": "gpt-4o-mini",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0.0,
+      "seed": 0
+    },
+    {
+      "name": "frontier",
+      "model_id": "gpt-4o",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0.0,
+      "seed": 0
+    }
+  ]
+}

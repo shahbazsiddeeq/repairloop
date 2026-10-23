@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "N",
+    "EXEC-F",
+    "EXEC-G",
+    "ALL-F",
+    "ALL-G"
+  ],
+  "budget_tokens": 4000000,
+  "dry_run": false,
+  "horizon": 5,
+  "models": [
+    {
+      "base_url": "https://api.openai.com/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "gpt-4o-mini",
+      "name": "mid-tier",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "base_url": "https://api.openai.com/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "gpt-4o",
+      "name": "frontier",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "run_id": "pilot",
+  "started_at": "2026-08-17T11:37:26",
+  "substrates": [
+    "bigcodebench-hard",
+    "humanevalplus"
+  ],
+  "task_limit": 20
+}

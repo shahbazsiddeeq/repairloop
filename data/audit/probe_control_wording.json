@@ -1,0 +1,62 @@
+{
+ "baseline_run": "main",
+ "missing": [],
+ "stratum": "silent_wrong",
+ "substrate": "bigcodebench-full",
+ "wordings": {
+  "v2": {
+   "run": "control-v2",
+   "vs_main_EXEC_F": {
+    "ci95": [
+     0.04,
+     0.1092
+    ],
+    "d": 0.0741,
+    "k_discordant": 42,
+    "mean_a": 0.1396,
+    "mean_b": 0.0655,
+    "n_pairs": 351,
+    "p": 0.0001
+   },
+   "vs_main_N": {
+    "ci95": [
+     -0.0437,
+     0.0336
+    ],
+    "d": -0.0057,
+    "k_discordant": 48,
+    "mean_a": 0.1396,
+    "mean_b": 0.1453,
+    "n_pairs": 351,
+    "p": 0.886
+   }
+  },
+  "v3": {
+   "run": "control-v3",
+   "vs_main_EXEC_F": {
+    "ci95": [
+     -0.0577,
+     -0.0057
+    ],
+    "d": -0.0313,
+    "k_discordant": 23,
+    "mean_a": 0.0342,
+    "mean_b": 0.0655,
+    "n_pairs": 351,
+    "p": 0.0326
+   },
+   "vs_main_N": {
+    "ci95": [
+     -0.1488,
+     -0.0751
+    ],
+    "d": -0.1111,
+    "k_discordant": 45,
+    "mean_a": 0.0342,
+    "mean_b": 0.1453,
+    "n_pairs": 351,
+    "p": 0.0
+   }
+  }
+ }
+}

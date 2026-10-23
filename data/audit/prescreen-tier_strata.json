@@ -1,0 +1,6904 @@
+{
+  "cells": [
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/100::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "41ca895f8929d63c",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/100",
+      "tokens": 713,
+      "turn0_sha": "6f549a1ae54f545d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/100::frontier",
+      "model": "frontier",
+      "split_fingerprint": "41ca895f8929d63c",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/100",
+      "tokens": 774,
+      "turn0_sha": "46cc4eb95457a3e9",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1003::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "080bc616b238e4da",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1003",
+      "tokens": 797,
+      "turn0_sha": "6735bcd83c5fddc9",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1003::frontier",
+      "model": "frontier",
+      "split_fingerprint": "080bc616b238e4da",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1003",
+      "tokens": 756,
+      "turn0_sha": "c4b5cdf182b6f540",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1012::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "50a1901e710b930f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1012",
+      "tokens": 702,
+      "turn0_sha": "8a57826e714a9aee",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1012::frontier",
+      "model": "frontier",
+      "split_fingerprint": "50a1901e710b930f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1012",
+      "tokens": 742,
+      "turn0_sha": "8683ad9b2c932c01",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1053::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "3907e111b1a17560",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1053",
+      "tokens": 1436,
+      "turn0_sha": "0f022dcac9519f73",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1053::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3907e111b1a17560",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1053",
+      "tokens": 1437,
+      "turn0_sha": "93f929c03958e2a8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1085::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "adfb8d178cfa5b1a",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1085",
+      "tokens": 558,
+      "turn0_sha": "ba3c484d892e1234",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1085::frontier",
+      "model": "frontier",
+      "split_fingerprint": "adfb8d178cfa5b1a",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1085",
+      "tokens": 725,
+      "turn0_sha": "3a81753b1bfa72a2",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1124::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7ccfc5ad2361e615",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1124",
+      "tokens": 635,
+      "turn0_sha": "aa68f7adf4fedd3b",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/1124::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7ccfc5ad2361e615",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/1124",
+      "tokens": 760,
+      "turn0_sha": "8934814d29c695cb",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/120::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d1e786ddcc91504a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/120",
+      "tokens": 745,
+      "turn0_sha": "a5467a2cf26b4880",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/120::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d1e786ddcc91504a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/120",
+      "tokens": 1162,
+      "turn0_sha": "1f09cf0e7971c6c1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/124::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "2356137c7f5388ef",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/124",
+      "tokens": 1159,
+      "turn0_sha": "9f4bf5c736b0bbe9",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/124::frontier",
+      "model": "frontier",
+      "split_fingerprint": "2356137c7f5388ef",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/124",
+      "tokens": 1158,
+      "turn0_sha": "c0753dd67c2da584",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/13::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "17dd684e320237ca",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/13",
+      "tokens": 903,
+      "turn0_sha": "e9b8f587f290c1a9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/13::frontier",
+      "model": "frontier",
+      "split_fingerprint": "17dd684e320237ca",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/13",
+      "tokens": 1026,
+      "turn0_sha": "03d5eda7df59f284",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/15::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "174f60d6f9f5fe32",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/15",
+      "tokens": 845,
+      "turn0_sha": "4197d43c8a41071f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/15::frontier",
+      "model": "frontier",
+      "split_fingerprint": "174f60d6f9f5fe32",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/15",
+      "tokens": 787,
+      "turn0_sha": "7a2c102f3517db12",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/161::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "b5faf2f58c3abb9a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/161",
+      "tokens": 677,
+      "turn0_sha": "309e715ef67cd459",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/161::frontier",
+      "model": "frontier",
+      "split_fingerprint": "b5faf2f58c3abb9a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/161",
+      "tokens": 721,
+      "turn0_sha": "b101998ee46eddd4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/162::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "64618212f39e9052",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/162",
+      "tokens": 649,
+      "turn0_sha": "0cced7ad32ebda39",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/162::frontier",
+      "model": "frontier",
+      "split_fingerprint": "64618212f39e9052",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/162",
+      "tokens": 640,
+      "turn0_sha": "8209a2b8e782bc4e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/199::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "47f902a8ae75892f",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/199",
+      "tokens": 1153,
+      "turn0_sha": "e3fe9f0ec419c56d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/199::frontier",
+      "model": "frontier",
+      "split_fingerprint": "47f902a8ae75892f",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/199",
+      "tokens": 1328,
+      "turn0_sha": "3781d8ce190830da",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/214::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4b5aeb89f5d5d589",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/214",
+      "tokens": 623,
+      "turn0_sha": "598a696e1798ccb0",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/214::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4b5aeb89f5d5d589",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/214",
+      "tokens": 687,
+      "turn0_sha": "d5877500899ad09c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/227::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "27d1afa731c6069a",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/227",
+      "tokens": 1040,
+      "turn0_sha": "6cd63f755bb776f8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/227::frontier",
+      "model": "frontier",
+      "split_fingerprint": "27d1afa731c6069a",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/227",
+      "tokens": 1039,
+      "turn0_sha": "f0012b6c2d85bf4f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/241::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "eaa29da3b9e8d718",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/241",
+      "tokens": 654,
+      "turn0_sha": "820335a90f1d2115",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/241::frontier",
+      "model": "frontier",
+      "split_fingerprint": "eaa29da3b9e8d718",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/241",
+      "tokens": 730,
+      "turn0_sha": "1c30207fe482c82c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/274::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "947152411843c893",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/274",
+      "tokens": 788,
+      "turn0_sha": "7c6c6007c0e396cd",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/274::frontier",
+      "model": "frontier",
+      "split_fingerprint": "947152411843c893",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/274",
+      "tokens": 840,
+      "turn0_sha": "67d8f9f87e8173f2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/287::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7562b4e52ef969c0",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/287",
+      "tokens": 424,
+      "turn0_sha": "d1132ccdb03212a1",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/287::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7562b4e52ef969c0",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/287",
+      "tokens": 564,
+      "turn0_sha": "18419e426a5d0be5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/313::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "dd467831f4e5360d",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/313",
+      "tokens": 642,
+      "turn0_sha": "fe3ea2fdb459f3af",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/313::frontier",
+      "model": "frontier",
+      "split_fingerprint": "dd467831f4e5360d",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/313",
+      "tokens": 813,
+      "turn0_sha": "e16fff178405ed90",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/324::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "492128e707e7f865",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/324",
+      "tokens": 338,
+      "turn0_sha": "0c59c1f8786dd2ae",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/324::frontier",
+      "model": "frontier",
+      "split_fingerprint": "492128e707e7f865",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/324",
+      "tokens": 381,
+      "turn0_sha": "4cfda54ec8d8fba6",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/326::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a35d8a66001e068c",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/326",
+      "tokens": 467,
+      "turn0_sha": "af77811bfe3f1b9a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/326::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a35d8a66001e068c",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/326",
+      "tokens": 497,
+      "turn0_sha": "43d099b99156818a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/346::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "2f1190877a5f393e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/346",
+      "tokens": 702,
+      "turn0_sha": "73dc67b80c3abd46",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/346::frontier",
+      "model": "frontier",
+      "split_fingerprint": "2f1190877a5f393e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/346",
+      "tokens": 721,
+      "turn0_sha": "ae3970b4eac8d0ba",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/367::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "1546bee554c5e0ea",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/367",
+      "tokens": 644,
+      "turn0_sha": "d637ea72b59bcd47",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/367::frontier",
+      "model": "frontier",
+      "split_fingerprint": "1546bee554c5e0ea",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/367",
+      "tokens": 668,
+      "turn0_sha": "085222a5449ad041",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/37::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c9b60edd869715f4",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/37",
+      "tokens": 814,
+      "turn0_sha": "57c5c9cdb5a545b8",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/37::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c9b60edd869715f4",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/37",
+      "tokens": 893,
+      "turn0_sha": "c0a9743a5100e89a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/374::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c97f773d74a86a76",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/374",
+      "tokens": 554,
+      "turn0_sha": "d565db6b9c4fa987",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/374::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c97f773d74a86a76",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/374",
+      "tokens": 584,
+      "turn0_sha": "4e8d57864b6c3257",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/454::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c4baa5fe83973480",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/454",
+      "tokens": 919,
+      "turn0_sha": "593acf937212e1e2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/454::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c4baa5fe83973480",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/454",
+      "tokens": 834,
+      "turn0_sha": "32487bdbd84290e1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/458::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "91c995a5c262321b",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/458",
+      "tokens": 959,
+      "turn0_sha": "99fe9f0d266289c2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/458::frontier",
+      "model": "frontier",
+      "split_fingerprint": "91c995a5c262321b",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/458",
+      "tokens": 1010,
+      "turn0_sha": "fecd0ef2e1c0db2d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/461::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "416ebbb9eae244e8",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/461",
+      "tokens": 884,
+      "turn0_sha": "451f24513ced4851",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/461::frontier",
+      "model": "frontier",
+      "split_fingerprint": "416ebbb9eae244e8",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/461",
+      "tokens": 920,
+      "turn0_sha": "a2c8ec8ef02aa330",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/486::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4ce55aa350039a6a",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/486",
+      "tokens": 1024,
+      "turn0_sha": "f2bf29c12318c0bd",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/486::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4ce55aa350039a6a",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/486",
+      "tokens": 1024,
+      "turn0_sha": "4a097e6464c94d2c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/501::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "bb54806ac37f93dc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/501",
+      "tokens": 926,
+      "turn0_sha": "239a4d09ff448e7f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/501::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bb54806ac37f93dc",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/501",
+      "tokens": 855,
+      "turn0_sha": "2d1ed341549a1c15",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/503::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f8cb4bcc6b7484cf",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/503",
+      "tokens": 849,
+      "turn0_sha": "b86a7caae635318f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/503::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f8cb4bcc6b7484cf",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/503",
+      "tokens": 904,
+      "turn0_sha": "dada2467b64b414f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/528::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "8217af4d0e81f39f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/528",
+      "tokens": 705,
+      "turn0_sha": "0e6a3de6f4dc85c3",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/528::frontier",
+      "model": "frontier",
+      "split_fingerprint": "8217af4d0e81f39f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/528",
+      "tokens": 723,
+      "turn0_sha": "f54a6ef8a81fa928",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/530::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f7fc4bf0abaa73d0",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/530",
+      "tokens": 749,
+      "turn0_sha": "516a1856fc33aeb8",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/530::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f7fc4bf0abaa73d0",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/530",
+      "tokens": 1128,
+      "turn0_sha": "2264f5d3d42af795",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/583::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "bd139b1f3f05e7f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/583",
+      "tokens": 704,
+      "turn0_sha": "09e5014777430767",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/583::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bd139b1f3f05e7f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/583",
+      "tokens": 650,
+      "turn0_sha": "131bd31f92bdbbd1",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/592::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "3467d32d75df693b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/592",
+      "tokens": 632,
+      "turn0_sha": "d0e50461187045eb",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/592::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3467d32d75df693b",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/592",
+      "tokens": 717,
+      "turn0_sha": "371e40cdccd86335",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/593::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "493a519140a5addb",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/593",
+      "tokens": 754,
+      "turn0_sha": "eaf959bbdea40815",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/593::frontier",
+      "model": "frontier",
+      "split_fingerprint": "493a519140a5addb",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/593",
+      "tokens": 923,
+      "turn0_sha": "260a4e61e3ebadc4",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/636::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "730725cc2e4430db",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/636",
+      "tokens": 605,
+      "turn0_sha": "64607839441d82d6",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/636::frontier",
+      "model": "frontier",
+      "split_fingerprint": "730725cc2e4430db",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/636",
+      "tokens": 623,
+      "turn0_sha": "e32168eeca585276",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/637::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "1f8463c985614bde",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/637",
+      "tokens": 507,
+      "turn0_sha": "9854d0d32c31f49b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/637::frontier",
+      "model": "frontier",
+      "split_fingerprint": "1f8463c985614bde",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/637",
+      "tokens": 639,
+      "turn0_sha": "0908517cc30bc55c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/655::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4dad4cacbcd9070f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/655",
+      "tokens": 922,
+      "turn0_sha": "36a7f408eb02230e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/655::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4dad4cacbcd9070f",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/655",
+      "tokens": 1033,
+      "turn0_sha": "a7b759dee4a39b92",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/657::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d4bf9a98299e3efd",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/657",
+      "tokens": 577,
+      "turn0_sha": "201bba6cf867507c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/657::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d4bf9a98299e3efd",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/657",
+      "tokens": 668,
+      "turn0_sha": "12c56d4b52de58e7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/771::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "882e8c2ece939a63",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/771",
+      "tokens": 443,
+      "turn0_sha": "3c65014195882326",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/771::frontier",
+      "model": "frontier",
+      "split_fingerprint": "882e8c2ece939a63",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/771",
+      "tokens": 562,
+      "turn0_sha": "321c3d2c548d9320",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/800::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9241628049afc6b3",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/800",
+      "tokens": 904,
+      "turn0_sha": "7504220eadf492ba",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/800::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9241628049afc6b3",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/800",
+      "tokens": 1065,
+      "turn0_sha": "e2786e35ff8c4eb0",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/82::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6fd5daa16f78593d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/82",
+      "tokens": 801,
+      "turn0_sha": "271061e7891dc9ba",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/82::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6fd5daa16f78593d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/82",
+      "tokens": 855,
+      "turn0_sha": "d6962c92f5c03e46",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/870::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d9b078afdc554afc",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/870",
+      "tokens": 1084,
+      "turn0_sha": "0d713e8b042bd7ec",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/870::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d9b078afdc554afc",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/870",
+      "tokens": 840,
+      "turn0_sha": "6cd204fdfcae6528",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/906::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7c268dc7dc55fc71",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/906",
+      "tokens": 548,
+      "turn0_sha": "a49b6feff7fdda6c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/906::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7c268dc7dc55fc71",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/906",
+      "tokens": 618,
+      "turn0_sha": "212d1aad7fd4db54",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/915::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6fb53c242123c2f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/915",
+      "tokens": 944,
+      "turn0_sha": "aa735e1750b4cbf5",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/915::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6fb53c242123c2f9",
+      "stratum": "repairable",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/915",
+      "tokens": 880,
+      "turn0_sha": "d620db8fd8473131",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/942::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "e99f4eb4cd52247e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/942",
+      "tokens": 1096,
+      "turn0_sha": "1d5cb7e9154b565d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 2,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/942::frontier",
+      "model": "frontier",
+      "split_fingerprint": "e99f4eb4cd52247e",
+      "stratum": "silent_wrong",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/942",
+      "tokens": 1081,
+      "turn0_sha": "de0c14d0fdd13dfb",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/945::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d4357da8f45ba00b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/945",
+      "tokens": 1021,
+      "turn0_sha": "f12f57766687ecff",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/945::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d4357da8f45ba00b",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/945",
+      "tokens": 1222,
+      "turn0_sha": "555b612e838db7ed",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/988::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "933961c0a842e71d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/988",
+      "tokens": 1086,
+      "turn0_sha": "09414b1532f4ab01",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/988::frontier",
+      "model": "frontier",
+      "split_fingerprint": "933961c0a842e71d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/988",
+      "tokens": 1129,
+      "turn0_sha": "0e9655d1e24f10bd",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/998::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "0760a50a9f888d1d",
+      "stratum": "signal_only",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/998",
+      "tokens": 702,
+      "turn0_sha": "96082f7d36984e98",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      },
+      "key": "bigcodebench-hard::BigCodeBench/998::frontier",
+      "model": "frontier",
+      "split_fingerprint": "0760a50a9f888d1d",
+      "stratum": "saturated",
+      "substrate": "bigcodebench-hard",
+      "task_id": "BigCodeBench/998",
+      "tokens": 650,
+      "turn0_sha": "5f196a2c018be7f7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/101::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "907e5418d1379151",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/101",
+      "tokens": 363,
+      "turn0_sha": "11d69b590a20e9ec",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/101::frontier",
+      "model": "frontier",
+      "split_fingerprint": "907e5418d1379151",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/101",
+      "tokens": 374,
+      "turn0_sha": "b36bacd6e9f833e5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 944,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/102::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a74b8d6f853ec1c7",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/102",
+      "tokens": 272,
+      "turn0_sha": "db205e3ba8395a62",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 944,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/102::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a74b8d6f853ec1c7",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/102",
+      "tokens": 321,
+      "turn0_sha": "ff45d47730864b58",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/106::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "772738276cc02852",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/106",
+      "tokens": 389,
+      "turn0_sha": "ad245c5d3e844de0",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/106::frontier",
+      "model": "frontier",
+      "split_fingerprint": "772738276cc02852",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/106",
+      "tokens": 420,
+      "turn0_sha": "98fbed0bf9ed4954",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/108::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d61cbe2fbfc07e19",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/108",
+      "tokens": 402,
+      "turn0_sha": "29a3beead97324cd",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/108::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d61cbe2fbfc07e19",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/108",
+      "tokens": 460,
+      "turn0_sha": "551a4783af829940",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 953,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/109::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a1d1583c69208040",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/109",
+      "tokens": 699,
+      "turn0_sha": "287e5ce5ee21bd14",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 953,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/109::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a1d1583c69208040",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/109",
+      "tokens": 733,
+      "turn0_sha": "294bef83f4e1cf16",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 405,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/11::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6f8f8b880852bbed",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/11",
+      "tokens": 252,
+      "turn0_sha": "4e90a78d03430ff2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 405,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/11::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6f8f8b880852bbed",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/11",
+      "tokens": 257,
+      "turn0_sha": "f33d7c6c91a6695e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 933,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/12::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9ba0af3e3320b696",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/12",
+      "tokens": 317,
+      "turn0_sha": "bfffe93d051e0fd1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 933,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/12::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9ba0af3e3320b696",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/12",
+      "tokens": 326,
+      "turn0_sha": "12b334c9f26b285a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/120::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "331d18aa5046cdcb",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/120",
+      "tokens": 618,
+      "turn0_sha": "bae3f157fe90c227",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 11,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/120::frontier",
+      "model": "frontier",
+      "split_fingerprint": "331d18aa5046cdcb",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/120",
+      "tokens": 588,
+      "turn0_sha": "e13d615dca47af20",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 11,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/122::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "095ff6819668540f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/122",
+      "tokens": 370,
+      "turn0_sha": "a00e2ab0c9c17337",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/122::frontier",
+      "model": "frontier",
+      "split_fingerprint": "095ff6819668540f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/122",
+      "tokens": 370,
+      "turn0_sha": "d09d10cf8b79971c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 139,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/123::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f62903a00ca604eb",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/123",
+      "tokens": 604,
+      "turn0_sha": "c681b319abf13768",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 139,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/123::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f62903a00ca604eb",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/123",
+      "tokens": 619,
+      "turn0_sha": "05a927e4d105f2f2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 985,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/124::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "5b9f34d268ab8b9f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/124",
+      "tokens": 739,
+      "turn0_sha": "548878cd376a3f0e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 16,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 985,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/124::frontier",
+      "model": "frontier",
+      "split_fingerprint": "5b9f34d268ab8b9f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/124",
+      "tokens": 826,
+      "turn0_sha": "ce6537da6a18acb1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 16,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 580,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/127::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "8fc80c1be8ae8a97",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/127",
+      "tokens": 530,
+      "turn0_sha": "919558cf444ee1d9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 580,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/127::frontier",
+      "model": "frontier",
+      "split_fingerprint": "8fc80c1be8ae8a97",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/127",
+      "tokens": 613,
+      "turn0_sha": "9b262131e50e13d6",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 189,
+        "n_passed": 0,
+        "status": "timeout"
+      },
+      "key": "humanevalplus::HumanEval/129::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a80fd3e22f2d3d3b",
+      "stratum": "repairable",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/129",
+      "tokens": 654,
+      "turn0_sha": "750751461e7715ea",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 9,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 189,
+        "n_passed": 0,
+        "status": "timeout"
+      },
+      "key": "humanevalplus::HumanEval/129::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a80fd3e22f2d3d3b",
+      "stratum": "repairable",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/129",
+      "tokens": 792,
+      "turn0_sha": "d7aa0fc3a18ef01f",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 9,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/130::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "63ffe3c168587bba",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/130",
+      "tokens": 635,
+      "turn0_sha": "39d749b3bd01f0de",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 10,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/130::frontier",
+      "model": "frontier",
+      "split_fingerprint": "63ffe3c168587bba",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/130",
+      "tokens": 629,
+      "turn0_sha": "d0eb125ce1359dd5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 991,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/134::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "b700d50933cf0862",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/134",
+      "tokens": 446,
+      "turn0_sha": "59f2bdb979235883",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 991,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/134::frontier",
+      "model": "frontier",
+      "split_fingerprint": "b700d50933cf0862",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/134",
+      "tokens": 446,
+      "turn0_sha": "31fbf1ee1ffb55df",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 903,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/14::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "b92b603980c52cd0",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/14",
+      "tokens": 200,
+      "turn0_sha": "3d866b612cf338fc",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 903,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/14::frontier",
+      "model": "frontier",
+      "split_fingerprint": "b92b603980c52cd0",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/14",
+      "tokens": 213,
+      "turn0_sha": "a9ed9fb1a0c2627d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/147::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "e84d113e815532be",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/147",
+      "tokens": 482,
+      "turn0_sha": "b9f0618831ed4dff",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/147::frontier",
+      "model": "frontier",
+      "split_fingerprint": "e84d113e815532be",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/147",
+      "tokens": 502,
+      "turn0_sha": "7f6b4a7599c5383a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 998,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/150::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4ee8e32c7d470461",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/150",
+      "tokens": 276,
+      "turn0_sha": "421f3c2f537f9081",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 998,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/150::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4ee8e32c7d470461",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/150",
+      "tokens": 384,
+      "turn0_sha": "7de188e565abc26b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 249,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/155::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c2fc604a6ce37c4a",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/155",
+      "tokens": 242,
+      "turn0_sha": "cf0d35db41990f76",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 249,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/155::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c2fc604a6ce37c4a",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/155",
+      "tokens": 296,
+      "turn0_sha": "21238729e365807f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/162::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "5b991c4757d6a05a",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/162",
+      "tokens": 225,
+      "turn0_sha": "7de07ddcde9782c4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/162::frontier",
+      "model": "frontier",
+      "split_fingerprint": "5b991c4757d6a05a",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/162",
+      "tokens": 224,
+      "turn0_sha": "d780e3a3ea76ec28",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 982,
+        "n_passed": 0,
+        "status": "timeout"
+      },
+      "key": "humanevalplus::HumanEval/163::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "75103ad1b462a280",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/163",
+      "tokens": 378,
+      "turn0_sha": "8a9ee0f8a6bdcf6c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 982,
+        "n_passed": 0,
+        "status": "timeout"
+      },
+      "key": "humanevalplus::HumanEval/163::frontier",
+      "model": "frontier",
+      "split_fingerprint": "75103ad1b462a280",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/163",
+      "tokens": 394,
+      "turn0_sha": "b738a76130fa6898",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/18::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7ab1271c4543247f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/18",
+      "tokens": 279,
+      "turn0_sha": "6f54eae04f304872",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/18::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7ab1271c4543247f",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/18",
+      "tokens": 297,
+      "turn0_sha": "ffa1679b9d68857c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 953,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/22::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "78ef718484556ef3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/22",
+      "tokens": 243,
+      "turn0_sha": "19ad98b6b4575e79",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 953,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/22::frontier",
+      "model": "frontier",
+      "split_fingerprint": "78ef718484556ef3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/22",
+      "tokens": 313,
+      "turn0_sha": "2c320857788bb43b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 964,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/23::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9ec6f392ac41a97c",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/23",
+      "tokens": 151,
+      "turn0_sha": "ed2d2c367757f343",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 964,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/23::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9ec6f392ac41a97c",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/23",
+      "tokens": 155,
+      "turn0_sha": "c1d2c876a30ead64",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 168,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/24::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d6a5cfdae3606ce7",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/24",
+      "tokens": 178,
+      "turn0_sha": "f17903d250a1cbe4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 168,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/24::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d6a5cfdae3606ce7",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/24",
+      "tokens": 202,
+      "turn0_sha": "b6225b373d4e5414",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 15,
+        "n_passed": 123,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/25::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d47d3697616d3723",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/25",
+      "tokens": 340,
+      "turn0_sha": "dcd2d254b18f79ea",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 138,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/25::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d47d3697616d3723",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/25",
+      "tokens": 451,
+      "turn0_sha": "9c49dd298a732f67",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 8,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 996,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/29::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "975122bbf5dc077d",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/29",
+      "tokens": 230,
+      "turn0_sha": "107a6b490f81b0f9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 996,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/29::frontier",
+      "model": "frontier",
+      "split_fingerprint": "975122bbf5dc077d",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/29",
+      "tokens": 253,
+      "turn0_sha": "d43239a5864b221a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 2,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 898,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/3::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "3bd016db5bd18e8d",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/3",
+      "tokens": 308,
+      "turn0_sha": "ab89823807dd7350",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 898,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/3::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3bd016db5bd18e8d",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/3",
+      "tokens": 308,
+      "turn0_sha": "ab89823807dd7350",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 788,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "humanevalplus::HumanEval/32::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "beb89b55a471858a",
+      "stratum": "repairable",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/32",
+      "tokens": 685,
+      "turn0_sha": "e410a2d15847f3cb",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 100,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 71,
+        "n_passed": 717,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/32::frontier",
+      "model": "frontier",
+      "split_fingerprint": "beb89b55a471858a",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/32",
+      "tokens": 732,
+      "turn0_sha": "ebc8892357930e47",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 100,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 903,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/34::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "05cf33197be96c26",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/34",
+      "tokens": 235,
+      "turn0_sha": "c867d8fba6ef8c2e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 903,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/34::frontier",
+      "model": "frontier",
+      "split_fingerprint": "05cf33197be96c26",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/34",
+      "tokens": 235,
+      "turn0_sha": "c867d8fba6ef8c2e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/39::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "5a6a977c54d73a33",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/39",
+      "tokens": 391,
+      "turn0_sha": "5e346f5cc0629d17",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 1,
+        "n_passed": 1,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/39::frontier",
+      "model": "frontier",
+      "split_fingerprint": "5a6a977c54d73a33",
+      "stratum": "silent_wrong",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/39",
+      "tokens": 422,
+      "turn0_sha": "ce73b77f024c95da",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 785,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/4::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6d275366b59a1af6",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/4",
+      "tokens": 321,
+      "turn0_sha": "61f3cc0609f0c904",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 785,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/4::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6d275366b59a1af6",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/4",
+      "tokens": 329,
+      "turn0_sha": "2f03e99032c9e880",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 78,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/41::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "88049560331073a3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/41",
+      "tokens": 344,
+      "turn0_sha": "4ffb4146ee5334b2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 78,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/41::frontier",
+      "model": "frontier",
+      "split_fingerprint": "88049560331073a3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/41",
+      "tokens": 423,
+      "turn0_sha": "8a7901c4b88bfd87",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 995,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/47::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "850d59e13d20cd97",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/47",
+      "tokens": 267,
+      "turn0_sha": "793f8e8989f49d4a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 995,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/47::frontier",
+      "model": "frontier",
+      "split_fingerprint": "850d59e13d20cd97",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/47",
+      "tokens": 275,
+      "turn0_sha": "9f73db6254dd1cfb",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 983,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/49::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "97c8609793e79512",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/49",
+      "tokens": 285,
+      "turn0_sha": "d0fcd4d512ab76d6",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 983,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/49::frontier",
+      "model": "frontier",
+      "split_fingerprint": "97c8609793e79512",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/49",
+      "tokens": 285,
+      "turn0_sha": "d0fcd4d512ab76d6",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/50::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "ea5be2f7f4209f8b",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/50",
+      "tokens": 255,
+      "turn0_sha": "4b70e5a937ad77a5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 100,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/50::frontier",
+      "model": "frontier",
+      "split_fingerprint": "ea5be2f7f4209f8b",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/50",
+      "tokens": 298,
+      "turn0_sha": "46c8792cdddd061a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 100,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 997,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/51::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4eb7d790df2c8371",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/51",
+      "tokens": 317,
+      "turn0_sha": "76967d051d2fc01a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 997,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "humanevalplus::HumanEval/51::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4eb7d790df2c8371",
+      "stratum": "repairable",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/51",
+      "tokens": 315,
+      "turn0_sha": "3765c50e83890fb0",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 7,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/56::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "bca4fa5c2bb1b956",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/56",
+      "tokens": 284,
+      "turn0_sha": "d987c612a1f40d94",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 12,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/56::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bca4fa5c2bb1b956",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/56",
+      "tokens": 284,
+      "turn0_sha": "d987c612a1f40d94",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 12,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 174,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/59::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7a575448b4f1f316",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/59",
+      "tokens": 241,
+      "turn0_sha": "6b228d4337863192",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 174,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/59::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7a575448b4f1f316",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/59",
+      "tokens": 391,
+      "turn0_sha": "020004fba6ca1fe9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 66,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/6::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "15043c9f39a10727",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/6",
+      "tokens": 358,
+      "turn0_sha": "77aff0356143fdff",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 66,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/6::frontier",
+      "model": "frontier",
+      "split_fingerprint": "15043c9f39a10727",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/6",
+      "tokens": 358,
+      "turn0_sha": "98b0826c0ab4689d",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 159,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/60::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "e451154bb2f5c298",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/60",
+      "tokens": 265,
+      "turn0_sha": "a63c19575facf68e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 159,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/60::frontier",
+      "model": "frontier",
+      "split_fingerprint": "e451154bb2f5c298",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/60",
+      "tokens": 269,
+      "turn0_sha": "82410763daa553aa",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 63,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/63::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "620b731d46011ff5",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/63",
+      "tokens": 450,
+      "turn0_sha": "3f01da1861315213",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 63,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/63::frontier",
+      "model": "frontier",
+      "split_fingerprint": "620b731d46011ff5",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/63",
+      "tokens": 420,
+      "turn0_sha": "033889c9ec73d7ca",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 897,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/76::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6a5c0296ebe18fb3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/76",
+      "tokens": 475,
+      "turn0_sha": "7cf7fd959bfceef5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 897,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/76::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6a5c0296ebe18fb3",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/76",
+      "tokens": 458,
+      "turn0_sha": "34b07b1ce4e17a61",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 10,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/83::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f07a8dd4e82bdfac",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/83",
+      "tokens": 291,
+      "turn0_sha": "8ebebb00dd8b24e3",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/83::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f07a8dd4e82bdfac",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/83",
+      "tokens": 374,
+      "turn0_sha": "a5bfe551c9ca6d1c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 5,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 207,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/87::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9cb534093714a3e8",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/87",
+      "tokens": 537,
+      "turn0_sha": "7f11946524707c57",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 207,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/87::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9cb534093714a3e8",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/87",
+      "tokens": 783,
+      "turn0_sha": "b23e09c164bfd2e6",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 6,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/88::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c8070e62fae28fd8",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/88",
+      "tokens": 509,
+      "turn0_sha": "f4c37b163fba7b88",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/88::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c8070e62fae28fd8",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/88",
+      "tokens": 610,
+      "turn0_sha": "8082a3c0c9f12327",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 7,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 959,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/9::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6475e6841be38fb4",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/9",
+      "tokens": 299,
+      "turn0_sha": "49de2cd45cee499c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 959,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/9::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6475e6841be38fb4",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/9",
+      "tokens": 341,
+      "turn0_sha": "dc4fad7d1554402f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/94::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "b22bb46936a2425b",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/94",
+      "tokens": 719,
+      "turn0_sha": "3142edfda15c3096",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 9,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 1000,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/94::frontier",
+      "model": "frontier",
+      "split_fingerprint": "b22bb46936a2425b",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/94",
+      "tokens": 848,
+      "turn0_sha": "69f96bb26d2cfefc",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 9,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 510,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/95::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "3b750de27088f47e",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/95",
+      "tokens": 441,
+      "turn0_sha": "f65677a378f9f4d0",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 14,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 510,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/95::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3b750de27088f47e",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/95",
+      "tokens": 458,
+      "turn0_sha": "45e8b9ecf6be0579",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 14,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 969,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/97::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "08c3f55d6c4367b6",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/97",
+      "tokens": 340,
+      "turn0_sha": "b2fd4c54da9d770e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 16,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 969,
+        "status": "ok"
+      },
+      "key": "humanevalplus::HumanEval/97::frontier",
+      "model": "frontier",
+      "split_fingerprint": "08c3f55d6c4367b6",
+      "stratum": "saturated",
+      "substrate": "humanevalplus",
+      "task_id": "HumanEval/97",
+      "tokens": 360,
+      "turn0_sha": "904df090020445d2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 16,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/106::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "83cc283278002a29",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/106",
+      "tokens": 149,
+      "turn0_sha": "c2528612ba03ba87",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/106::frontier",
+      "model": "frontier",
+      "split_fingerprint": "83cc283278002a29",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/106",
+      "tokens": 154,
+      "turn0_sha": "ced15375117eab04",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/111::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "c303479b77ada9f4",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/111",
+      "tokens": 254,
+      "turn0_sha": "9836caa5d67eca92",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/111::frontier",
+      "model": "frontier",
+      "split_fingerprint": "c303479b77ada9f4",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/111",
+      "tokens": 286,
+      "turn0_sha": "fe70851e201cbad2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 111,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/137::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a89520210a3f02d6",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/137",
+      "tokens": 266,
+      "turn0_sha": "40ee3888796cb801",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 111,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/137::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a89520210a3f02d6",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/137",
+      "tokens": 267,
+      "turn0_sha": "1e8db091e9a37532",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/166::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "01dffd21c33ef824",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/166",
+      "tokens": 185,
+      "turn0_sha": "6bb5003e5c71ec06",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/166::frontier",
+      "model": "frontier",
+      "split_fingerprint": "01dffd21c33ef824",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/166",
+      "tokens": 190,
+      "turn0_sha": "c05d0b6c3871e25c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/18::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "dfb83b58998823da",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/18",
+      "tokens": 133,
+      "turn0_sha": "019a2d056b77adfd",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/18::frontier",
+      "model": "frontier",
+      "split_fingerprint": "dfb83b58998823da",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/18",
+      "tokens": 187,
+      "turn0_sha": "208b7289540982da",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/20::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "2bcc793c59a8664c",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/20",
+      "tokens": 165,
+      "turn0_sha": "f2b7b2f2ad918d02",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/20::frontier",
+      "model": "frontier",
+      "split_fingerprint": "2bcc793c59a8664c",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/20",
+      "tokens": 194,
+      "turn0_sha": "34e2f5f5e406b4cb",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/233::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6db09d1bb95afe3b",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/233",
+      "tokens": 158,
+      "turn0_sha": "04a0cd2267c1fb14",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/233::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6db09d1bb95afe3b",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/233",
+      "tokens": 161,
+      "turn0_sha": "d71d130cf975671e",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/240::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4b03dcdb1acf860c",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/240",
+      "tokens": 232,
+      "turn0_sha": "25db908def4545af",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/240::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4b03dcdb1acf860c",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/240",
+      "tokens": 236,
+      "turn0_sha": "4408433e0432803f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 104,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/247::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9178c73e5dd5c67b",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/247",
+      "tokens": 259,
+      "turn0_sha": "65a6a65c5de9e98a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/247::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9178c73e5dd5c67b",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/247",
+      "tokens": 345,
+      "turn0_sha": "43f718560dcf6ea1",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/259::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "117584ce4f37d97a",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/259",
+      "tokens": 248,
+      "turn0_sha": "26f42b3b7d516ab9",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/259::frontier",
+      "model": "frontier",
+      "split_fingerprint": "117584ce4f37d97a",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/259",
+      "tokens": 246,
+      "turn0_sha": "7583eb43e7172697",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/272::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "3b053f8c0618880f",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/272",
+      "tokens": 180,
+      "turn0_sha": "447bafdbe825a1d2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 115,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/272::frontier",
+      "model": "frontier",
+      "split_fingerprint": "3b053f8c0618880f",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/272",
+      "tokens": 186,
+      "turn0_sha": "941532035e744c4e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 121,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/278::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "66ede1d570838e87",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/278",
+      "tokens": 196,
+      "turn0_sha": "65850a124036e601",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 121,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/278::frontier",
+      "model": "frontier",
+      "split_fingerprint": "66ede1d570838e87",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/278",
+      "tokens": 171,
+      "turn0_sha": "ed01ee869d850422",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/285::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "0bcd5abb64f1ffa6",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/285",
+      "tokens": 132,
+      "turn0_sha": "7c0558cd442c305f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/285::frontier",
+      "model": "frontier",
+      "split_fingerprint": "0bcd5abb64f1ffa6",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/285",
+      "tokens": 242,
+      "turn0_sha": "f5ce0e9a65fdc0b7",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/287::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "b8809a7f1686299d",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/287",
+      "tokens": 127,
+      "turn0_sha": "5ecdedc1826013f3",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/287::frontier",
+      "model": "frontier",
+      "split_fingerprint": "b8809a7f1686299d",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/287",
+      "tokens": 159,
+      "turn0_sha": "cf9ed10c5974cfab",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 108,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/294::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "93d8bacd1ecae6be",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/294",
+      "tokens": 171,
+      "turn0_sha": "ed377c3408c76464",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 108,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/294::frontier",
+      "model": "frontier",
+      "split_fingerprint": "93d8bacd1ecae6be",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/294",
+      "tokens": 175,
+      "turn0_sha": "d2dcb9409eba4e12",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 117,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/297::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "ba0d69dd34360ebe",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/297",
+      "tokens": 278,
+      "turn0_sha": "029a537b377c3ef7",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 117,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/297::frontier",
+      "model": "frontier",
+      "split_fingerprint": "ba0d69dd34360ebe",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/297",
+      "tokens": 283,
+      "turn0_sha": "523d3750849c128f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 12,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/300::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "54b9fc56e276c24e",
+      "stratum": "silent_wrong",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/300",
+      "tokens": 163,
+      "turn0_sha": "4e3aa1699b3d21ab",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 12,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/300::frontier",
+      "model": "frontier",
+      "split_fingerprint": "54b9fc56e276c24e",
+      "stratum": "silent_wrong",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/300",
+      "tokens": 283,
+      "turn0_sha": "d72555770a53405c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/306::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "27781093487e9e04",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/306",
+      "tokens": 262,
+      "turn0_sha": "00c87a7a2840dce5",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 101,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/306::frontier",
+      "model": "frontier",
+      "split_fingerprint": "27781093487e9e04",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/306",
+      "tokens": 355,
+      "turn0_sha": "5ef5d37fdb7ec5e0",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/397::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "9ea91677ace7b0b0",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/397",
+      "tokens": 118,
+      "turn0_sha": "a7812fc7169006e9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/397::frontier",
+      "model": "frontier",
+      "split_fingerprint": "9ea91677ace7b0b0",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/397",
+      "tokens": 131,
+      "turn0_sha": "7856fb2a724ec0b8",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/413::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "5920314a233a0a06",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/413",
+      "tokens": 247,
+      "turn0_sha": "04a3cee582e469c3",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/413::frontier",
+      "model": "frontier",
+      "split_fingerprint": "5920314a233a0a06",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/413",
+      "tokens": 252,
+      "turn0_sha": "67ee67860639bea5",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/418::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f05feba1d7110081",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/418",
+      "tokens": 143,
+      "turn0_sha": "63b4e20d1d53137c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/418::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f05feba1d7110081",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/418",
+      "tokens": 195,
+      "turn0_sha": "1cfba58211b734c2",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/426::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "a89f77d5f377faf4",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/426",
+      "tokens": 184,
+      "turn0_sha": "a5a8108484ceff4b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/426::frontier",
+      "model": "frontier",
+      "split_fingerprint": "a89f77d5f377faf4",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/426",
+      "tokens": 189,
+      "turn0_sha": "d34d4a2fe5f8d118",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 109,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/451::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "57a1fd99da1c73e6",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/451",
+      "tokens": 111,
+      "turn0_sha": "121110a5243e5f3a",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 109,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/451::frontier",
+      "model": "frontier",
+      "split_fingerprint": "57a1fd99da1c73e6",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/451",
+      "tokens": 121,
+      "turn0_sha": "341677d5c4f2980e",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 110,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/468::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "1ff2fc479b84f9f8",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/468",
+      "tokens": 260,
+      "turn0_sha": "13e9d192b063867d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 110,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/468::frontier",
+      "model": "frontier",
+      "split_fingerprint": "1ff2fc479b84f9f8",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/468",
+      "tokens": 298,
+      "turn0_sha": "63b72d54813e9e3a",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 111,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/475::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4ea3c3f1fa3dc377",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/475",
+      "tokens": 170,
+      "turn0_sha": "a09b95d020617b7b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 111,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/475::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4ea3c3f1fa3dc377",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/475",
+      "tokens": 173,
+      "turn0_sha": "1e29bc9dd3c5d605",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/476::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "795cf82c9aab9dfa",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/476",
+      "tokens": 117,
+      "turn0_sha": "fad4262795ea8fc9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/476::frontier",
+      "model": "frontier",
+      "split_fingerprint": "795cf82c9aab9dfa",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/476",
+      "tokens": 203,
+      "turn0_sha": "651ef5d7ce9f0995",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 143,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/558::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d4577d23b43ff2d2",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/558",
+      "tokens": 245,
+      "turn0_sha": "0c6555093344938f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 143,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/558::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d4577d23b43ff2d2",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/558",
+      "tokens": 310,
+      "turn0_sha": "5bd333bfea406217",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/563::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "cf52d9313017faa2",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/563",
+      "tokens": 133,
+      "turn0_sha": "1320c4bec33015e4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 106,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/563::frontier",
+      "model": "frontier",
+      "split_fingerprint": "cf52d9313017faa2",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/563",
+      "tokens": 137,
+      "turn0_sha": "0c3ef1ff3b742349",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 9,
+        "n_passed": 95,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/580::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "d5a2b8a079aba2ad",
+      "stratum": "silent_wrong",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/580",
+      "tokens": 227,
+      "turn0_sha": "36a96da199d3fa99",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/580::frontier",
+      "model": "frontier",
+      "split_fingerprint": "d5a2b8a079aba2ad",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/580",
+      "tokens": 291,
+      "turn0_sha": "87387967790af9db",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/585::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "6e33f8a5a1033d3d",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/585",
+      "tokens": 210,
+      "turn0_sha": "029f8e1dd5fd5901",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/585::frontier",
+      "model": "frontier",
+      "split_fingerprint": "6e33f8a5a1033d3d",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/585",
+      "tokens": 236,
+      "turn0_sha": "ad1f19fd3a32ef5f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 113,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/587::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "35f4c60a44f06cfc",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/587",
+      "tokens": 154,
+      "turn0_sha": "8a2fb6178bc9fac9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 113,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/587::frontier",
+      "model": "frontier",
+      "split_fingerprint": "35f4c60a44f06cfc",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/587",
+      "tokens": 159,
+      "turn0_sha": "d70b227a314d3d12",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 103,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/603::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "e72f530f767439e8",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/603",
+      "tokens": 240,
+      "turn0_sha": "58b910995bb10589",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 103,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/603::frontier",
+      "model": "frontier",
+      "split_fingerprint": "e72f530f767439e8",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/603",
+      "tokens": 237,
+      "turn0_sha": "eed5222168c62384",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/611::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "fb4edd88222d7d06",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/611",
+      "tokens": 174,
+      "turn0_sha": "8eab45c8cb635ac9",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 101,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/611::frontier",
+      "model": "frontier",
+      "split_fingerprint": "fb4edd88222d7d06",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/611",
+      "tokens": 179,
+      "turn0_sha": "b5af08d02c9b73aa",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 147,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/615::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "63ea4554390b12ca",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/615",
+      "tokens": 240,
+      "turn0_sha": "9ea4275a88250eba",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 2,
+        "n_passed": 145,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/615::frontier",
+      "model": "frontier",
+      "split_fingerprint": "63ea4554390b12ca",
+      "stratum": "silent_wrong",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/615",
+      "tokens": 249,
+      "turn0_sha": "a5d60b79f82b6e35",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/618::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "dc893e4ccc9ec24e",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/618",
+      "tokens": 160,
+      "turn0_sha": "8af8ac0ac5b7896f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/618::frontier",
+      "model": "frontier",
+      "split_fingerprint": "dc893e4ccc9ec24e",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/618",
+      "tokens": 189,
+      "turn0_sha": "fd6dd7372508a491",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 107,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/623::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "bb51092c712c373a",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/623",
+      "tokens": 220,
+      "turn0_sha": "58d1175b63f54287",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 107,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/623::frontier",
+      "model": "frontier",
+      "split_fingerprint": "bb51092c712c373a",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/623",
+      "tokens": 225,
+      "turn0_sha": "44a6881486e08d97",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 104,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/742::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "632fa398ef99512b",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/742",
+      "tokens": 128,
+      "turn0_sha": "77793d306a522e77",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 104,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/742::frontier",
+      "model": "frontier",
+      "split_fingerprint": "632fa398ef99512b",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/742",
+      "tokens": 226,
+      "turn0_sha": "4db940c26f595a8b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/748::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "8483b7bfbcd4431d",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/748",
+      "tokens": 136,
+      "turn0_sha": "60e9e87a4feee50b",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 110,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/748::frontier",
+      "model": "frontier",
+      "split_fingerprint": "8483b7bfbcd4431d",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/748",
+      "tokens": 196,
+      "turn0_sha": "9c1f94b571ae336c",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/751::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "83568044e46c5ee3",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/751",
+      "tokens": 202,
+      "turn0_sha": "47ddc24c5d0ead56",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/751::frontier",
+      "model": "frontier",
+      "split_fingerprint": "83568044e46c5ee3",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/751",
+      "tokens": 331,
+      "turn0_sha": "42cfb772f691afdf",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/757::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "4c2ca245d390aad5",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/757",
+      "tokens": 185,
+      "turn0_sha": "6959b5020ae6c65f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 110,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/757::frontier",
+      "model": "frontier",
+      "split_fingerprint": "4c2ca245d390aad5",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/757",
+      "tokens": 186,
+      "turn0_sha": "b57d7134ca042160",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/767::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7e4e541cfd3099b2",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/767",
+      "tokens": 217,
+      "turn0_sha": "fcb2b68ef5288166",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 103,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/767::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7e4e541cfd3099b2",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/767",
+      "tokens": 210,
+      "turn0_sha": "26ccf7d5aad57d71",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 4,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 102,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/775::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "11f89e193a450065",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/775",
+      "tokens": 164,
+      "turn0_sha": "f9a38990de9d605c",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 102,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/775::frontier",
+      "model": "frontier",
+      "split_fingerprint": "11f89e193a450065",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/775",
+      "tokens": 241,
+      "turn0_sha": "ac8c1139b4b02bb6",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 110,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/777::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "ee29b8d37a721b5e",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/777",
+      "tokens": 164,
+      "turn0_sha": "9fdd6ba2b038a5ad",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 110,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/777::frontier",
+      "model": "frontier",
+      "split_fingerprint": "ee29b8d37a721b5e",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/777",
+      "tokens": 229,
+      "turn0_sha": "3cd3d8d7b60fe58d",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 3,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 107,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/778::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "98cc47da5576aea0",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/778",
+      "tokens": 361,
+      "turn0_sha": "feadbc8176feac13",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 107,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/778::frontier",
+      "model": "frontier",
+      "split_fingerprint": "98cc47da5576aea0",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/778",
+      "tokens": 376,
+      "turn0_sha": "326db5560458de78",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 119,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/780::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "cac2345eb0422bd1",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/780",
+      "tokens": 284,
+      "turn0_sha": "b2c51b42818445b2",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 4,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": false,
+        "n_failed": 119,
+        "n_passed": 0,
+        "status": "setup_error"
+      },
+      "key": "mbppplus::Mbpp/780::frontier",
+      "model": "frontier",
+      "split_fingerprint": "cac2345eb0422bd1",
+      "stratum": "repairable",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/780",
+      "tokens": 271,
+      "turn0_sha": "a15b495b919258d8",
+      "visible": {
+        "all_passed": false,
+        "n_failed": 4,
+        "n_passed": 0,
+        "status": "setup_error"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 125,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/805::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "7c6bc2eebda56796",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/805",
+      "tokens": 182,
+      "turn0_sha": "90cbb4e763eda175",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 125,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/805::frontier",
+      "model": "frontier",
+      "split_fingerprint": "7c6bc2eebda56796",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/805",
+      "tokens": 189,
+      "turn0_sha": "0fbf4608d6b6aebd",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 121,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/808::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "905a525f627f196e",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/808",
+      "tokens": 136,
+      "turn0_sha": "cfded28cdc352516",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 121,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/808::frontier",
+      "model": "frontier",
+      "split_fingerprint": "905a525f627f196e",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/808",
+      "tokens": 183,
+      "turn0_sha": "38f272a1671aee09",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/82::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "303e8b92cb83c9d5",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/82",
+      "tokens": 143,
+      "turn0_sha": "68865b3045e17e15",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/82::frontier",
+      "model": "frontier",
+      "split_fingerprint": "303e8b92cb83c9d5",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/82",
+      "tokens": 146,
+      "turn0_sha": "5d5871e47ef8dd53",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/85::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "30899a4ba10598ae",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/85",
+      "tokens": 145,
+      "turn0_sha": "b2a56ac3da2ca827",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 105,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/85::frontier",
+      "model": "frontier",
+      "split_fingerprint": "30899a4ba10598ae",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/85",
+      "tokens": 150,
+      "turn0_sha": "87120f8be2ba538f",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 102,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/89::mid-tier",
+      "model": "mid-tier",
+      "split_fingerprint": "f4180a21228d63ca",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/89",
+      "tokens": 98,
+      "turn0_sha": "25d6cb59f1682a42",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    },
+    {
+      "finish_reason": "stop",
+      "hidden": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 102,
+        "status": "ok"
+      },
+      "key": "mbppplus::Mbpp/89::frontier",
+      "model": "frontier",
+      "split_fingerprint": "f4180a21228d63ca",
+      "stratum": "saturated",
+      "substrate": "mbppplus",
+      "task_id": "Mbpp/89",
+      "tokens": 139,
+      "turn0_sha": "0c9d2fa1fd1bc8f4",
+      "visible": {
+        "all_passed": true,
+        "n_failed": 0,
+        "n_passed": 3,
+        "status": "ok"
+      }
+    }
+  ]
+}

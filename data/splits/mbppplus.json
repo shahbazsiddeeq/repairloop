@@ -1,0 +1,2288 @@
+{
+  "exclusions": [
+    {
+      "detail": "duplicate of Mbpp/67 (Bell numbers; solutions identical except entry-point capitalisation bell_number/bell_Number)",
+      "reason": "duplicate_task",
+      "task_id": "Mbpp/608"
+    },
+    {
+      "detail": "base_input=3, plus_input=0",
+      "reason": "empty_side",
+      "task_id": "Mbpp/793"
+    }
+  ],
+  "license": "Apache-2.0",
+  "split_rule": "Upstream distributes each task's inputs in two fields: 'base_input', the original benchmark test inputs, and 'plus_input', the inputs EvalPlus generated to expose plausible-but-wrong solutions. We use the original inputs as the visible set and the generated inputs as the hidden set. No test is written, moved, or modified by us; the partition is upstream's own distinction between the original suite and its strengthened extension. Each input case is one test unit, identified by its index within its field. Tasks with an empty side are excluded.",
+  "stats": {
+    "hidden_median": 105,
+    "hidden_min": 13,
+    "hidden_total": 39736,
+    "tasks": 376,
+    "tasks_hidden_smaller_than_visible": 0,
+    "visible_median": 3,
+    "visible_min": 3,
+    "visible_total": 1168
+  },
+  "substrate": "mbppplus",
+  "tasks": [
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "40091183697ea748",
+      "task_id": "Mbpp/100"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "893f544a05909319",
+      "task_id": "Mbpp/101"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "b8ae43e7e201005c",
+      "task_id": "Mbpp/102"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "91ab75ff9e1b7fed",
+      "task_id": "Mbpp/103"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "67ff281e3275b577",
+      "task_id": "Mbpp/104"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "decc5b1fa6bae730",
+      "task_id": "Mbpp/105"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "83cc283278002a29",
+      "task_id": "Mbpp/106"
+    },
+    {
+      "n_hidden": 118,
+      "n_visible": 3,
+      "split_fingerprint": "67cde0f9bc7dec90",
+      "task_id": "Mbpp/108"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "6e0a7a925c5396e9",
+      "task_id": "Mbpp/109"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "baec0458c7bd2e3b",
+      "task_id": "Mbpp/11"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "c303479b77ada9f4",
+      "task_id": "Mbpp/111"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "3c2ec2432d4a7c08",
+      "task_id": "Mbpp/113"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "37b152ce5b86f869",
+      "task_id": "Mbpp/116"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "c8fa1a6ea3fb13e5",
+      "task_id": "Mbpp/118"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "6eb68d493102e2a8",
+      "task_id": "Mbpp/119"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "c27374c3844f4e82",
+      "task_id": "Mbpp/12"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "bc4e8d1a87efc1a6",
+      "task_id": "Mbpp/120"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "496336e31489b04d",
+      "task_id": "Mbpp/123"
+    },
+    {
+      "n_hidden": 116,
+      "n_visible": 3,
+      "split_fingerprint": "429b89643e54b2dc",
+      "task_id": "Mbpp/124"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "9464404cc4af65fe",
+      "task_id": "Mbpp/125"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "376898bbe95f0bda",
+      "task_id": "Mbpp/126"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "adb6ac8e81fec7b5",
+      "task_id": "Mbpp/127"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "2686e25302578942",
+      "task_id": "Mbpp/128"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "27871b0a0142319b",
+      "task_id": "Mbpp/129"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "e1c1013ff2b40012",
+      "task_id": "Mbpp/130"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "ce95675a2a260d55",
+      "task_id": "Mbpp/131"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "a18b0a35121b3eca",
+      "task_id": "Mbpp/132"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "d04592924cf370a2",
+      "task_id": "Mbpp/133"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "d21b84c091bcf95d",
+      "task_id": "Mbpp/135"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "a89520210a3f02d6",
+      "task_id": "Mbpp/137"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "c4b0541cb3a74061",
+      "task_id": "Mbpp/138"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "dcc6333a401d193b",
+      "task_id": "Mbpp/139"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "946915a98ad4dd3f",
+      "task_id": "Mbpp/14"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "15caa00af4ae9634",
+      "task_id": "Mbpp/140"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "23a585739c260910",
+      "task_id": "Mbpp/141"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "0846cef2ddf61333",
+      "task_id": "Mbpp/142"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "c9bb44e2dc6c34c7",
+      "task_id": "Mbpp/145"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "1761a3bc7118864e",
+      "task_id": "Mbpp/16"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "d57ba2b8fe547189",
+      "task_id": "Mbpp/160"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "2573be799f6b42f9",
+      "task_id": "Mbpp/161"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 4,
+      "split_fingerprint": "6414f1268fb21358",
+      "task_id": "Mbpp/162"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "bf8627868172a651",
+      "task_id": "Mbpp/165"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "01dffd21c33ef824",
+      "task_id": "Mbpp/166"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "2eb2643dbdcc830b",
+      "task_id": "Mbpp/167"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "b76f566ab639f8c3",
+      "task_id": "Mbpp/168"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "a99c78b932f68fef",
+      "task_id": "Mbpp/17"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "8540cb2e57c3d648",
+      "task_id": "Mbpp/170"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "e476bd7b970548e1",
+      "task_id": "Mbpp/171"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 5,
+      "split_fingerprint": "41b2306a094917bd",
+      "task_id": "Mbpp/172"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "dfb83b58998823da",
+      "task_id": "Mbpp/18"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "bcf8987a53649abd",
+      "task_id": "Mbpp/19"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "d3f3f001ba8c8399",
+      "task_id": "Mbpp/2"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "2bcc793c59a8664c",
+      "task_id": "Mbpp/20"
+    },
+    {
+      "n_hidden": 128,
+      "n_visible": 3,
+      "split_fingerprint": "ac2f21916de85407",
+      "task_id": "Mbpp/222"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "0896b27e5b070bcf",
+      "task_id": "Mbpp/223"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "043da1197e8f6fad",
+      "task_id": "Mbpp/224"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 4,
+      "split_fingerprint": "5920f58138202464",
+      "task_id": "Mbpp/226"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "42e917c085544df7",
+      "task_id": "Mbpp/227"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "eb26fe9525971881",
+      "task_id": "Mbpp/230"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "5da1574ac4bbd3dc",
+      "task_id": "Mbpp/232"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "6db09d1bb95afe3b",
+      "task_id": "Mbpp/233"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "1dcec86367468902",
+      "task_id": "Mbpp/234"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "11f2599760df40b4",
+      "task_id": "Mbpp/235"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "9cf6a9455841657c",
+      "task_id": "Mbpp/237"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "45a5ac4fb085d515",
+      "task_id": "Mbpp/238"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "34ac9bef42886c3b",
+      "task_id": "Mbpp/239"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "4b03dcdb1acf860c",
+      "task_id": "Mbpp/240"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "780a1e9ec7adee41",
+      "task_id": "Mbpp/242"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "8d4bcaed58b44431",
+      "task_id": "Mbpp/244"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "d0c89e304beb9dfb",
+      "task_id": "Mbpp/245"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "9178c73e5dd5c67b",
+      "task_id": "Mbpp/247"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "5c1a7fffa47647ca",
+      "task_id": "Mbpp/250"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "59e83f6b746734a9",
+      "task_id": "Mbpp/251"
+    },
+    {
+      "n_hidden": 122,
+      "n_visible": 3,
+      "split_fingerprint": "bfaaccf0bc317f30",
+      "task_id": "Mbpp/252"
+    },
+    {
+      "n_hidden": 114,
+      "n_visible": 3,
+      "split_fingerprint": "66c8140d1e1b04da",
+      "task_id": "Mbpp/253"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "e4b70fdf07aecef8",
+      "task_id": "Mbpp/255"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "9f93830aaadc895e",
+      "task_id": "Mbpp/256"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "15d5884c78b33b6f",
+      "task_id": "Mbpp/257"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "117584ce4f37d97a",
+      "task_id": "Mbpp/259"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "b732b82a0495b14c",
+      "task_id": "Mbpp/260"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "9e6bda7a34f5436f",
+      "task_id": "Mbpp/261"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "e5d64e13b4bfe14f",
+      "task_id": "Mbpp/262"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "b8fcf578482318f5",
+      "task_id": "Mbpp/264"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "ebad0d528501998e",
+      "task_id": "Mbpp/265"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "8d1fa0020fdfc500",
+      "task_id": "Mbpp/266"
+    },
+    {
+      "n_hidden": 119,
+      "n_visible": 3,
+      "split_fingerprint": "4ed2e6795230bb78",
+      "task_id": "Mbpp/267"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "cedb323115a28ea2",
+      "task_id": "Mbpp/268"
+    },
+    {
+      "n_hidden": 82,
+      "n_visible": 3,
+      "split_fingerprint": "c6f903e7cb75b5b4",
+      "task_id": "Mbpp/269"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "01096f4d936c1763",
+      "task_id": "Mbpp/270"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "06262c129534be72",
+      "task_id": "Mbpp/271"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "3b053f8c0618880f",
+      "task_id": "Mbpp/272"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "bc38f6f77fb6b0cb",
+      "task_id": "Mbpp/273"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "a0b5631c650b78ea",
+      "task_id": "Mbpp/274"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "12e1edcaac4ff661",
+      "task_id": "Mbpp/276"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "206b8d12ebdd0d7c",
+      "task_id": "Mbpp/277"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "66ede1d570838e87",
+      "task_id": "Mbpp/278"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "d47ec63886b1f065",
+      "task_id": "Mbpp/279"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "4971fc1bccd6aaad",
+      "task_id": "Mbpp/280"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "5cad348e2445b926",
+      "task_id": "Mbpp/281"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "776200e3c6efa4d8",
+      "task_id": "Mbpp/282"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "8cc78505b63eeb29",
+      "task_id": "Mbpp/283"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "7b8a1eb2fe9e6709",
+      "task_id": "Mbpp/284"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "0bcd5abb64f1ffa6",
+      "task_id": "Mbpp/285"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "5699715ef18f9559",
+      "task_id": "Mbpp/286"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "b8809a7f1686299d",
+      "task_id": "Mbpp/287"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "72607c4f0b105eaf",
+      "task_id": "Mbpp/290"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "988daed4176f94ec",
+      "task_id": "Mbpp/292"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "e0b65c8e4e282cdf",
+      "task_id": "Mbpp/293"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "93d8bacd1ecae6be",
+      "task_id": "Mbpp/294"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "36c309303ff301a8",
+      "task_id": "Mbpp/296"
+    },
+    {
+      "n_hidden": 117,
+      "n_visible": 3,
+      "split_fingerprint": "ba0d69dd34360ebe",
+      "task_id": "Mbpp/297"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "9b38293b049d59f2",
+      "task_id": "Mbpp/299"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 5,
+      "split_fingerprint": "71ee27a6ff6f67b2",
+      "task_id": "Mbpp/3"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "54b9fc56e276c24e",
+      "task_id": "Mbpp/300"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "791d1ae60474adfd",
+      "task_id": "Mbpp/301"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "b88fa886d5adf021",
+      "task_id": "Mbpp/305"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "27781093487e9e04",
+      "task_id": "Mbpp/306"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "536ee9a428a90530",
+      "task_id": "Mbpp/308"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "c92229b689ea87f8",
+      "task_id": "Mbpp/309"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "6a927c462f766df4",
+      "task_id": "Mbpp/310"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "9bc28dc1d22c9365",
+      "task_id": "Mbpp/311"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "fc5ff3b7d64d5da4",
+      "task_id": "Mbpp/312"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "e8f5b2196e68a9dd",
+      "task_id": "Mbpp/388"
+    },
+    {
+      "n_hidden": 36,
+      "n_visible": 3,
+      "split_fingerprint": "a235920e52d96046",
+      "task_id": "Mbpp/389"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "6cdf3f27c122be98",
+      "task_id": "Mbpp/390"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "dce750f3b8fc665e",
+      "task_id": "Mbpp/391"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "dd928f8115449463",
+      "task_id": "Mbpp/392"
+    },
+    {
+      "n_hidden": 49,
+      "n_visible": 3,
+      "split_fingerprint": "9bbedf9a43f4799e",
+      "task_id": "Mbpp/394"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "c82663c08addd75e",
+      "task_id": "Mbpp/395"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "9ea91677ace7b0b0",
+      "task_id": "Mbpp/397"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "d650f3fd780bc1bd",
+      "task_id": "Mbpp/398"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "caa38823e1c35b3b",
+      "task_id": "Mbpp/4"
+    },
+    {
+      "n_hidden": 123,
+      "n_visible": 3,
+      "split_fingerprint": "fe363db7329b121f",
+      "task_id": "Mbpp/404"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "70982f9cfcb6dbc0",
+      "task_id": "Mbpp/405"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "c3602464f7398b05",
+      "task_id": "Mbpp/406"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "31ca4f8d34a6f7eb",
+      "task_id": "Mbpp/409"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "c506d34100617d69",
+      "task_id": "Mbpp/410"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "0d716a6f27db96bb",
+      "task_id": "Mbpp/412"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "5920314a233a0a06",
+      "task_id": "Mbpp/413"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "d0f3140814e92671",
+      "task_id": "Mbpp/414"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "00d139370f1c7745",
+      "task_id": "Mbpp/415"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "f05feba1d7110081",
+      "task_id": "Mbpp/418"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "a51471c61e2ef191",
+      "task_id": "Mbpp/419"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "baa3dcbf2fe746dc",
+      "task_id": "Mbpp/420"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "1deafab5f36a6269",
+      "task_id": "Mbpp/421"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "cc6ed892ee061047",
+      "task_id": "Mbpp/422"
+    },
+    {
+      "n_hidden": 120,
+      "n_visible": 3,
+      "split_fingerprint": "38973d9f2566ec4f",
+      "task_id": "Mbpp/424"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "b1000257fb7f68dd",
+      "task_id": "Mbpp/425"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "a89f77d5f377faf4",
+      "task_id": "Mbpp/426"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "8b44bf509417d48a",
+      "task_id": "Mbpp/427"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "7dab42fb342546e0",
+      "task_id": "Mbpp/428"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "f0f85b9a845a72a7",
+      "task_id": "Mbpp/429"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "c34fb684fb8f0521",
+      "task_id": "Mbpp/430"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "8a3e4a0e41411f1e",
+      "task_id": "Mbpp/432"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "f0bbb86fd09ad02b",
+      "task_id": "Mbpp/433"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "1a0dd56e33855fb2",
+      "task_id": "Mbpp/435"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "ae7f01fe0038699e",
+      "task_id": "Mbpp/436"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "21ab55a242908176",
+      "task_id": "Mbpp/437"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "3b22a7f3ba8a0037",
+      "task_id": "Mbpp/439"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "0db3ff7a30e04d32",
+      "task_id": "Mbpp/440"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "7d05318b81df0cfc",
+      "task_id": "Mbpp/441"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "b3458317e6bf637a",
+      "task_id": "Mbpp/445"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "d92993387aacb1b6",
+      "task_id": "Mbpp/446"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "2ddab3f853517aac",
+      "task_id": "Mbpp/447"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "1876a591d057c695",
+      "task_id": "Mbpp/448"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "86eeef560ab43e4f",
+      "task_id": "Mbpp/450"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "57a1fd99da1c73e6",
+      "task_id": "Mbpp/451"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "68c3c80fce97db5b",
+      "task_id": "Mbpp/453"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "7023afb87049d017",
+      "task_id": "Mbpp/454"
+    },
+    {
+      "n_hidden": 13,
+      "n_visible": 3,
+      "split_fingerprint": "ff02b6ca3745b98d",
+      "task_id": "Mbpp/455"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "1234b59fd126d528",
+      "task_id": "Mbpp/456"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "39b4c48a5c2957bf",
+      "task_id": "Mbpp/457"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "eaf79074d039887c",
+      "task_id": "Mbpp/458"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "43b69363a05ef178",
+      "task_id": "Mbpp/459"
+    },
+    {
+      "n_hidden": 120,
+      "n_visible": 3,
+      "split_fingerprint": "9ed7316606d6ffd7",
+      "task_id": "Mbpp/460"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "f154e64cade6b091",
+      "task_id": "Mbpp/462"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "f5d1cc2794614579",
+      "task_id": "Mbpp/463"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "70b9f96522a7c04e",
+      "task_id": "Mbpp/465"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "1ff2fc479b84f9f8",
+      "task_id": "Mbpp/468"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "6f4636d96a3771cc",
+      "task_id": "Mbpp/470"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "3619b667ea537e78",
+      "task_id": "Mbpp/471"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "185c2e81c8050c6a",
+      "task_id": "Mbpp/472"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "dc3a22bc46420bca",
+      "task_id": "Mbpp/473"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "b2b8412135b0e29e",
+      "task_id": "Mbpp/474"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "4ea3c3f1fa3dc377",
+      "task_id": "Mbpp/475"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "795cf82c9aab9dfa",
+      "task_id": "Mbpp/476"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "4febe66391391c71",
+      "task_id": "Mbpp/477"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "eab27a2c5c619281",
+      "task_id": "Mbpp/478"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "67fb5e009d9642a5",
+      "task_id": "Mbpp/479"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "ddb02abf490f233f",
+      "task_id": "Mbpp/554"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "370a008dd64c94ff",
+      "task_id": "Mbpp/555"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "72dd81902907254d",
+      "task_id": "Mbpp/556"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "f7b2f10083655b2a",
+      "task_id": "Mbpp/557"
+    },
+    {
+      "n_hidden": 143,
+      "n_visible": 3,
+      "split_fingerprint": "d4577d23b43ff2d2",
+      "task_id": "Mbpp/558"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "778eb531ebcb3cfb",
+      "task_id": "Mbpp/559"
+    },
+    {
+      "n_hidden": 125,
+      "n_visible": 3,
+      "split_fingerprint": "d297782a08cbfd94",
+      "task_id": "Mbpp/56"
+    },
+    {
+      "n_hidden": 129,
+      "n_visible": 3,
+      "split_fingerprint": "44ffaf798bc71e30",
+      "task_id": "Mbpp/560"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "730d09a3ba94012a",
+      "task_id": "Mbpp/562"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "cf52d9313017faa2",
+      "task_id": "Mbpp/563"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "f157f184ba238baa",
+      "task_id": "Mbpp/564"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "dda864c032603acd",
+      "task_id": "Mbpp/565"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "8bcd8b3af4537be5",
+      "task_id": "Mbpp/566"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "830bd95d059cb8d9",
+      "task_id": "Mbpp/567"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "adab3077a162de19",
+      "task_id": "Mbpp/568"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "cf4114f7121ed671",
+      "task_id": "Mbpp/569"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "bbc71f239e1823e8",
+      "task_id": "Mbpp/57"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "318b255a57a20751",
+      "task_id": "Mbpp/572"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "2611b0bc6ed9d636",
+      "task_id": "Mbpp/573"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "25bc707306b7b933",
+      "task_id": "Mbpp/576"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "5107ed6879b55c4b",
+      "task_id": "Mbpp/577"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "846617d82f432bdf",
+      "task_id": "Mbpp/578"
+    },
+    {
+      "n_hidden": 129,
+      "n_visible": 3,
+      "split_fingerprint": "b730de23387374c8",
+      "task_id": "Mbpp/579"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 4,
+      "split_fingerprint": "163755018b287afa",
+      "task_id": "Mbpp/58"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "d5a2b8a079aba2ad",
+      "task_id": "Mbpp/580"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "09445b8af5daf1b2",
+      "task_id": "Mbpp/581"
+    },
+    {
+      "n_hidden": 18,
+      "n_visible": 3,
+      "split_fingerprint": "84cf189f8d8d7332",
+      "task_id": "Mbpp/583"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "6e33f8a5a1033d3d",
+      "task_id": "Mbpp/585"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "4e28c2c96ce9712f",
+      "task_id": "Mbpp/586"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "35f4c60a44f06cfc",
+      "task_id": "Mbpp/587"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "56e2f16a661db15b",
+      "task_id": "Mbpp/588"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "8ef0471fc41fb94c",
+      "task_id": "Mbpp/589"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "5664234b195b0957",
+      "task_id": "Mbpp/59"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "de6d6a4afa2bfa27",
+      "task_id": "Mbpp/590"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "5a82c02561407c5e",
+      "task_id": "Mbpp/591"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "b6ddf08b62655e92",
+      "task_id": "Mbpp/592"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "a9722a525ef50e18",
+      "task_id": "Mbpp/593"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "603b89c405bc4a51",
+      "task_id": "Mbpp/594"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "e4800b36ea05608b",
+      "task_id": "Mbpp/596"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "9513cfb949725acb",
+      "task_id": "Mbpp/597"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "33bcc99a99b00b16",
+      "task_id": "Mbpp/598"
+    },
+    {
+      "n_hidden": 88,
+      "n_visible": 3,
+      "split_fingerprint": "ecc3f778fc2535ff",
+      "task_id": "Mbpp/599"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 6,
+      "split_fingerprint": "89b1756e3ebadbe2",
+      "task_id": "Mbpp/6"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "e093f4ca3fb47ad7",
+      "task_id": "Mbpp/600"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "2559ea567a85535f",
+      "task_id": "Mbpp/602"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "e72f530f767439e8",
+      "task_id": "Mbpp/603"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "2233265af4d95a5f",
+      "task_id": "Mbpp/604"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "47778c4aeb990a47",
+      "task_id": "Mbpp/605"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "199bdedd189d0fd1",
+      "task_id": "Mbpp/606"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "65778e1f2063306a",
+      "task_id": "Mbpp/607"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "edbdcca0e0614ac0",
+      "task_id": "Mbpp/61"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "2ede0f08683c30e6",
+      "task_id": "Mbpp/610"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "fb4edd88222d7d06",
+      "task_id": "Mbpp/611"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "a607e8568ceaf874",
+      "task_id": "Mbpp/612"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "d0fa78e35bcea1bc",
+      "task_id": "Mbpp/614"
+    },
+    {
+      "n_hidden": 147,
+      "n_visible": 3,
+      "split_fingerprint": "63ea4554390b12ca",
+      "task_id": "Mbpp/615"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "f261a11f516675ee",
+      "task_id": "Mbpp/616"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "dc893e4ccc9ec24e",
+      "task_id": "Mbpp/618"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "e493e3485007f139",
+      "task_id": "Mbpp/619"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "7984605eca43adb3",
+      "task_id": "Mbpp/62"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "86102415cdc7c025",
+      "task_id": "Mbpp/620"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "3174ac45890865e9",
+      "task_id": "Mbpp/622"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "bb51092c712c373a",
+      "task_id": "Mbpp/623"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "e1ec2570d66ee7a7",
+      "task_id": "Mbpp/624"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "f7df8fc882e9ad42",
+      "task_id": "Mbpp/626"
+    },
+    {
+      "n_hidden": 117,
+      "n_visible": 3,
+      "split_fingerprint": "37724ee71346e333",
+      "task_id": "Mbpp/628"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "b37fb1bb6423133f",
+      "task_id": "Mbpp/629"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "75d1a4e2ee3c85e5",
+      "task_id": "Mbpp/63"
+    },
+    {
+      "n_hidden": 120,
+      "n_visible": 3,
+      "split_fingerprint": "96a32f5dc0849c82",
+      "task_id": "Mbpp/630"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "09b25e07ce3322a8",
+      "task_id": "Mbpp/631"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "4419223800e16d3c",
+      "task_id": "Mbpp/632"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "816df796c101d428",
+      "task_id": "Mbpp/633"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "a46f4f99ea02248a",
+      "task_id": "Mbpp/635"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "057ee6025f38a57a",
+      "task_id": "Mbpp/637"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "8a62f15ef91ee67e",
+      "task_id": "Mbpp/638"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "899ac0da20c611e1",
+      "task_id": "Mbpp/639"
+    },
+    {
+      "n_hidden": 117,
+      "n_visible": 3,
+      "split_fingerprint": "424c0d9909e6931a",
+      "task_id": "Mbpp/64"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "5252963bb0117a9b",
+      "task_id": "Mbpp/641"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "044938ad81d7d466",
+      "task_id": "Mbpp/643"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "e54b1a20146e14ee",
+      "task_id": "Mbpp/644"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "eda463e7236b5a17",
+      "task_id": "Mbpp/65"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "cedfc88ef0b42174",
+      "task_id": "Mbpp/66"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "2d0f8a943d7426b8",
+      "task_id": "Mbpp/67"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "318cc098f4238a57",
+      "task_id": "Mbpp/68"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "0d1ababe83843307",
+      "task_id": "Mbpp/69"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "6eb82a02ecccec9d",
+      "task_id": "Mbpp/7"
+    },
+    {
+      "n_hidden": 118,
+      "n_visible": 3,
+      "split_fingerprint": "6ad8d822e9af401e",
+      "task_id": "Mbpp/70"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "33c2672032b4cc65",
+      "task_id": "Mbpp/71"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "ea02efd7c33ab857",
+      "task_id": "Mbpp/72"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "2fe9d6caef01e25d",
+      "task_id": "Mbpp/720"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 4,
+      "split_fingerprint": "bcd8d480204e565f",
+      "task_id": "Mbpp/721"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "595882cb007587c3",
+      "task_id": "Mbpp/722"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 4,
+      "split_fingerprint": "a4a32d5459b5799e",
+      "task_id": "Mbpp/723"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 4,
+      "split_fingerprint": "5036bba0e5e432b1",
+      "task_id": "Mbpp/724"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 4,
+      "split_fingerprint": "ace52e89b85f4f28",
+      "task_id": "Mbpp/725"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 4,
+      "split_fingerprint": "2999d6db24b38d7b",
+      "task_id": "Mbpp/726"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "5ae88780b1d1d585",
+      "task_id": "Mbpp/728"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 4,
+      "split_fingerprint": "987dca1d2167d823",
+      "task_id": "Mbpp/730"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "bdebd4f99dde1c9a",
+      "task_id": "Mbpp/731"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 3,
+      "split_fingerprint": "f8a23ab92f51f42d",
+      "task_id": "Mbpp/732"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "3d46d64918838b5b",
+      "task_id": "Mbpp/733"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "bd974ab6d4fadb0b",
+      "task_id": "Mbpp/734"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 5,
+      "split_fingerprint": "a051b7385096c8b3",
+      "task_id": "Mbpp/735"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "b21d07d990b0e454",
+      "task_id": "Mbpp/736"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "102d7eee05bdfc5d",
+      "task_id": "Mbpp/737"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "e4e46ebb35a836d6",
+      "task_id": "Mbpp/739"
+    },
+    {
+      "n_hidden": 117,
+      "n_visible": 3,
+      "split_fingerprint": "caa047f4377aa54c",
+      "task_id": "Mbpp/74"
+    },
+    {
+      "n_hidden": 66,
+      "n_visible": 3,
+      "split_fingerprint": "b79c2cea4fa1c01c",
+      "task_id": "Mbpp/740"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "97bded3f0d92031d",
+      "task_id": "Mbpp/741"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "632fa398ef99512b",
+      "task_id": "Mbpp/742"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "3094b0277c6b1ea7",
+      "task_id": "Mbpp/743"
+    },
+    {
+      "n_hidden": 128,
+      "n_visible": 3,
+      "split_fingerprint": "b08c244fffe675a1",
+      "task_id": "Mbpp/744"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "acf8c0b9942bb704",
+      "task_id": "Mbpp/745"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "8483b7bfbcd4431d",
+      "task_id": "Mbpp/748"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "e35f0cc5f2303b7d",
+      "task_id": "Mbpp/749"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "8d6281d520c94973",
+      "task_id": "Mbpp/75"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "3628c318998ba5cf",
+      "task_id": "Mbpp/750"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "83568044e46c5ee3",
+      "task_id": "Mbpp/751"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 4,
+      "split_fingerprint": "03e3e3fab2809da5",
+      "task_id": "Mbpp/752"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "a710097c37e0a466",
+      "task_id": "Mbpp/753"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 4,
+      "split_fingerprint": "641612dbbb86ff23",
+      "task_id": "Mbpp/754"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 4,
+      "split_fingerprint": "7a27dd19694af928",
+      "task_id": "Mbpp/755"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "4c2ca245d390aad5",
+      "task_id": "Mbpp/757"
+    },
+    {
+      "n_hidden": 112,
+      "n_visible": 4,
+      "split_fingerprint": "fe0d0b84a26789a7",
+      "task_id": "Mbpp/758"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 5,
+      "split_fingerprint": "66c037f845d71bce",
+      "task_id": "Mbpp/759"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "b7849bb3856a4796",
+      "task_id": "Mbpp/760"
+    },
+    {
+      "n_hidden": 13,
+      "n_visible": 3,
+      "split_fingerprint": "4f5159be3ebf8116",
+      "task_id": "Mbpp/762"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "ada3c6a3d9182b44",
+      "task_id": "Mbpp/763"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 4,
+      "split_fingerprint": "700062bfdb77bf23",
+      "task_id": "Mbpp/764"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "0c655cd96294995d",
+      "task_id": "Mbpp/765"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 4,
+      "split_fingerprint": "a50808336d491f36",
+      "task_id": "Mbpp/766"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 4,
+      "split_fingerprint": "7e4e541cfd3099b2",
+      "task_id": "Mbpp/767"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "be060cac138964cd",
+      "task_id": "Mbpp/769"
+    },
+    {
+      "n_hidden": 116,
+      "n_visible": 3,
+      "split_fingerprint": "f9729d4cd6de3f86",
+      "task_id": "Mbpp/77"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "17504284cace8d46",
+      "task_id": "Mbpp/770"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "7d03b6b4da8e50a9",
+      "task_id": "Mbpp/771"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "d5c142fbb0c87097",
+      "task_id": "Mbpp/772"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 4,
+      "split_fingerprint": "48932736f9acb4ca",
+      "task_id": "Mbpp/773"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "11f89e193a450065",
+      "task_id": "Mbpp/775"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "ee29b8d37a721b5e",
+      "task_id": "Mbpp/777"
+    },
+    {
+      "n_hidden": 107,
+      "n_visible": 3,
+      "split_fingerprint": "98cc47da5576aea0",
+      "task_id": "Mbpp/778"
+    },
+    {
+      "n_hidden": 119,
+      "n_visible": 4,
+      "split_fingerprint": "cac2345eb0422bd1",
+      "task_id": "Mbpp/780"
+    },
+    {
+      "n_hidden": 113,
+      "n_visible": 3,
+      "split_fingerprint": "0126e504ac5fdd5d",
+      "task_id": "Mbpp/781"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "446ff107bc56eb8c",
+      "task_id": "Mbpp/782"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "f164e584110995b5",
+      "task_id": "Mbpp/784"
+    },
+    {
+      "n_hidden": 117,
+      "n_visible": 4,
+      "split_fingerprint": "d445841b8bd255bf",
+      "task_id": "Mbpp/785"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "4e37a7c345d3cdbd",
+      "task_id": "Mbpp/786"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 4,
+      "split_fingerprint": "9b212711b8d70da4",
+      "task_id": "Mbpp/787"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "6f9338090f7c4457",
+      "task_id": "Mbpp/788"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "4c3318d7a1022b58",
+      "task_id": "Mbpp/79"
+    },
+    {
+      "n_hidden": 111,
+      "n_visible": 3,
+      "split_fingerprint": "7475d82b333340a0",
+      "task_id": "Mbpp/790"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 4,
+      "split_fingerprint": "9c09ec914cb25c5f",
+      "task_id": "Mbpp/791"
+    },
+    {
+      "n_hidden": 115,
+      "n_visible": 3,
+      "split_fingerprint": "3b5e29508db7a6d4",
+      "task_id": "Mbpp/792"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "fbdc356966d3297d",
+      "task_id": "Mbpp/794"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "ed3ce53599ff56d2",
+      "task_id": "Mbpp/796"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "94ce0aa52164a538",
+      "task_id": "Mbpp/797"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "d5114f13cb3166f1",
+      "task_id": "Mbpp/798"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 7,
+      "split_fingerprint": "b2bd6649d82c0472",
+      "task_id": "Mbpp/799"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "f9ebe054f3da9fe6",
+      "task_id": "Mbpp/8"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "fc46b504a8ea1d12",
+      "task_id": "Mbpp/80"
+    },
+    {
+      "n_hidden": 120,
+      "n_visible": 4,
+      "split_fingerprint": "bebb72246f7e8827",
+      "task_id": "Mbpp/800"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "bea2ebf1a647a0a0",
+      "task_id": "Mbpp/801"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 6,
+      "split_fingerprint": "151626136f19f199",
+      "task_id": "Mbpp/803"
+    },
+    {
+      "n_hidden": 109,
+      "n_visible": 3,
+      "split_fingerprint": "8ffb789480f83b8a",
+      "task_id": "Mbpp/804"
+    },
+    {
+      "n_hidden": 125,
+      "n_visible": 3,
+      "split_fingerprint": "7c6bc2eebda56796",
+      "task_id": "Mbpp/805"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "9cf024c0047f1b80",
+      "task_id": "Mbpp/806"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "8d20ce6b06159ac5",
+      "task_id": "Mbpp/807"
+    },
+    {
+      "n_hidden": 121,
+      "n_visible": 3,
+      "split_fingerprint": "905a525f627f196e",
+      "task_id": "Mbpp/808"
+    },
+    {
+      "n_hidden": 122,
+      "n_visible": 3,
+      "split_fingerprint": "73552047a43be5d8",
+      "task_id": "Mbpp/809"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "303e8b92cb83c9d5",
+      "task_id": "Mbpp/82"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "8e192439a76246e0",
+      "task_id": "Mbpp/84"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "30899a4ba10598ae",
+      "task_id": "Mbpp/85"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "d1cd59e5a6cb4af5",
+      "task_id": "Mbpp/86"
+    },
+    {
+      "n_hidden": 108,
+      "n_visible": 3,
+      "split_fingerprint": "6b9bfb65299248ed",
+      "task_id": "Mbpp/87"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "424cfb2b7e63355c",
+      "task_id": "Mbpp/88"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "f4180a21228d63ca",
+      "task_id": "Mbpp/89"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "8b56c92b6eb37200",
+      "task_id": "Mbpp/9"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "2d39b9db16f8d68d",
+      "task_id": "Mbpp/90"
+    },
+    {
+      "n_hidden": 102,
+      "n_visible": 3,
+      "split_fingerprint": "dc3ca148b9445bdb",
+      "task_id": "Mbpp/91"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "5fd4168e2b0f6190",
+      "task_id": "Mbpp/92"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "f93d12ca693aa50a",
+      "task_id": "Mbpp/93"
+    },
+    {
+      "n_hidden": 106,
+      "n_visible": 3,
+      "split_fingerprint": "d45087c7b67c96ed",
+      "task_id": "Mbpp/94"
+    },
+    {
+      "n_hidden": 105,
+      "n_visible": 3,
+      "split_fingerprint": "32177d3099c3f494",
+      "task_id": "Mbpp/95"
+    },
+    {
+      "n_hidden": 101,
+      "n_visible": 3,
+      "split_fingerprint": "74dc5a172351462d",
+      "task_id": "Mbpp/96"
+    },
+    {
+      "n_hidden": 103,
+      "n_visible": 3,
+      "split_fingerprint": "09328517801e22cb",
+      "task_id": "Mbpp/97"
+    },
+    {
+      "n_hidden": 110,
+      "n_visible": 3,
+      "split_fingerprint": "3b0312e5e133d9b2",
+      "task_id": "Mbpp/98"
+    },
+    {
+      "n_hidden": 104,
+      "n_visible": 3,
+      "split_fingerprint": "8ed9a3b618637556",
+      "task_id": "Mbpp/99"
+    }
+  ],
+  "uids_enumerated": false,
+  "uids_note": "Per-test ids are omitted: the rule is positional, so the per-side counts below determine the assignment exactly. The split_fingerprint is computed over the full id set regardless, so any upstream change is still detected.",
+  "upstream_url": "https://github.com/evalplus/mbppplus_release"
+}

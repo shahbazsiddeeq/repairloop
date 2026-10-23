@@ -1,0 +1,99 @@
+{
+  "run": "main",
+  "endpoint": "hidden_all_passed",
+  "strata": "repairable",
+  "min_visible": 0,
+  "coverage": {
+    "code-open": {
+      "cells": 421,
+      "target": 421,
+      "fraction": 1.0
+    },
+    "frontier": {
+      "cells": 323,
+      "target": 323,
+      "fraction": 1.0
+    },
+    "small-open": {
+      "cells": 466,
+      "target": 466,
+      "fraction": 1.0
+    },
+    "_complete": true
+  },
+  "inference": {
+    "p": "cluster sign-flip permutation, 20000 draws",
+    "ci": "paired cluster bootstrap, 10000 draws",
+    "cluster": [
+      "substrate",
+      "task_id"
+    ]
+  },
+  "n_trajectories": 6050,
+  "contrasts": [
+    {
+      "stratum": "repairable",
+      "a": "EXEC-F",
+      "b": "N",
+      "question": "Does execution feedback help at all?",
+      "holm": 0.000199990000499975,
+      "min_attainable_p": 1.5930919111324523e-58,
+      "n_pairs": 631,
+      "n_clusters": 361,
+      "n_discordant": 193,
+      "n_dropped": 2,
+      "estimate": 0.2519809825673534,
+      "ci_low": 0.21044303797468356,
+      "ci_high": 0.29468902483431647,
+      "p": 4.999750012499375e-05
+    },
+    {
+      "stratum": "repairable",
+      "a": "ALL-F",
+      "b": "EXEC-F",
+      "question": "Does adding static-analysis feedback help beyond execution?",
+      "holm": 0.0448477576121194,
+      "min_attainable_p": 9.860761315262648e-32,
+      "n_pairs": 631,
+      "n_clusters": 361,
+      "n_discordant": 104,
+      "n_dropped": 2,
+      "estimate": -0.04120443740095087,
+      "ci_low": -0.07383765982177451,
+      "ci_high": -0.00944844748180063,
+      "p": 0.014949252537373132
+    },
+    {
+      "stratum": "repairable",
+      "a": "EXEC-G",
+      "b": "EXEC-F",
+      "question": "What does gating add, execution feedback held constant?",
+      "holm": 0.200089995500225,
+      "min_attainable_p": 2.6469779601696886e-23,
+      "n_pairs": 631,
+      "n_clusters": 361,
+      "n_discordant": 76,
+      "n_dropped": 2,
+      "estimate": 0.025356576862123614,
+      "ci_low": -0.0030866586400642125,
+      "ci_high": 0.052795031055900624,
+      "p": 0.1000449977501125
+    },
+    {
+      "stratum": "repairable",
+      "a": "ALL-G",
+      "b": "ALL-F",
+      "question": "What does gating add, full feedback held constant?",
+      "holm": 0.7544122793860307,
+      "min_attainable_p": 5.684341886080802e-14,
+      "n_pairs": 631,
+      "n_clusters": 361,
+      "n_discordant": 45,
+      "n_dropped": 2,
+      "estimate": -0.004754358161648178,
+      "ci_low": -0.024465956107213527,
+      "ci_high": 0.015552099533437015,
+      "p": 0.7544122793860307
+    }
+  ]
+}

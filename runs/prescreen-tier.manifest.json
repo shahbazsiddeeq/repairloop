@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "base_url": "https://api.openai.com/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "gpt-4o-mini",
+      "name": "mid-tier",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "base_url": "https://api.openai.com/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "gpt-4o",
+      "name": "frontier",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "purpose": "turn-0 prescreen; no repair turns are run",
+  "run_id": "prescreen-tier",
+  "sample_seed": 20260817,
+  "screen_definition": "analysable = visible failure OR hidden headroom",
+  "started_at": "2026-08-17T14:50:10",
+  "substrates": [
+    "bigcodebench-hard",
+    "humanevalplus",
+    "mbppplus"
+  ],
+  "task_limit": 50
+}

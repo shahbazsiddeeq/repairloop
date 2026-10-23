@@ -1,0 +1,15 @@
+{
+  "reviewed": "2026-08-16",
+  "method": "All 736 flagged pairs grouped by scope and field; every pair at similarity >= 0.95 inspected individually; remainder sampled. Threshold 0.70 was prespecified.",
+  "disposition": {
+    "within_mbppplus_prompt_542": "MBPP house style: short formulaic prompts ('Write a function to ...') score high on character similarity while describing distinct problems (e.g. Mbpp/294 max vs Mbpp/410 min of a heterogeneous list). Reviewed as DISTINCT.",
+    "within_mbppplus_solution_163": "Trivial one-line or template bodies coincide across distinct problems. One genuine duplicate found: Mbpp/67 ~ Mbpp/608 at 1.000 -- the same Bell-number task shipped twice, solutions identical except entry-point capitalisation. Mbpp/608 EXCLUDED from the substrate (lower id kept).",
+    "within_humanevalplus_29": "Known HumanEval sibling tasks (e.g. HumanEval/56 '<>' vs HumanEval/61 '()' bracketing). Distinct problems by construction. Reviewed as DISTINCT.",
+    "across_humanevalplus_mbppplus_2": "HumanEval/22 and HumanEval/30 vs Mbpp/554: similar one-line filter solutions for different specifications. Reviewed as DISTINCT.",
+    "across_bigcodebench_anything": "No pair reached threshold (max 0.118). No action."
+  },
+  "actions": [
+    "Mbpp/608 excluded as duplicate_task in the mbppplus adapter; splits regenerated (377 -> 376 tasks)."
+  ],
+  "limitation": "Character-level similarity detects surface duplication only; it cannot establish absence from any model's training data. Training-data contamination is addressed as a threat to validity in the paper, not by this scan."
+}

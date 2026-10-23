@@ -1,0 +1,30 @@
+{
+  "HumanEvalPlus-v0.1.10.jsonl.gz": {
+    "bytes": 925932,
+    "cite": "Liu et al., EvalPlus, NeurIPS 2023",
+    "licence": "Apache-2.0 (+ MIT upstream, OpenAI HumanEval)",
+    "sha256": "272720b90ac375502c8ed23cd791c2a93dfb22a911641a494da74a426c09f101",
+    "url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus.jsonl.gz"
+  },
+  "MbppPlus-v0.2.0.jsonl.gz": {
+    "bytes": 336032,
+    "cite": "Austin et al., MBPP, arXiv:2108.07732",
+    "licence": "Apache-2.0 (+ CC-BY-4.0 upstream, MBPP)",
+    "sha256": "af43697e8791c4c149bdfd6b489d8b5412507551ac20e28a439f650b8225db63",
+    "url": "https://github.com/evalplus/mbppplus_release/releases/download/v0.2.0/MbppPlus.jsonl.gz"
+  },
+  "bigcodebench-full-v0.1.4.parquet": {
+    "bytes": 2362110,
+    "cite": "Zhuo et al., BigCodeBench, arXiv:2406.15877",
+    "licence": "Apache-2.0",
+    "sha256": "d9a4965821c9507ebdfb551c288656b2d5fe553234f5183044333ca8a4018267",
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench/resolve/main/data/v0.1.4-00000-of-00001.parquet"
+  },
+  "bigcodebench-hard-v0.1.4.parquet": {
+    "bytes": 551905,
+    "cite": "Zhuo et al., BigCodeBench, arXiv:2406.15877",
+    "licence": "Apache-2.0",
+    "sha256": "73a4270b43feb81abefad7bb1b592937c768ea45c3263bedc1cabd30a9a6ce79",
+    "url": "https://huggingface.co/datasets/bigcode/bigcodebench-hard/resolve/main/data/v0.1.4-00000-of-00001.parquet"
+  }
+}

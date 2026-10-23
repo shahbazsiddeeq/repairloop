@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "api_version": "2023-06-01",
+      "base_url": "https://api.anthropic.com/v1",
+      "class": "AnthropicModel",
+      "model_id": "claude-sonnet-5",
+      "name": "frontier",
+      "seed": null,
+      "temperature": null
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder-next",
+      "name": "code-open",
+      "provider_order": [
+        "Parasail"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "openai/gpt-oss-120b",
+      "name": "small-open",
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "purpose": "turn-0 prescreen; no repair turns are run",
+  "run_id": "prescreen-final",
+  "sample_seed": 20260817,
+  "screen_definition": "analysable = visible failure OR hidden headroom",
+  "started_at": "2026-08-18T11:42:51",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "task_limit": null
+}

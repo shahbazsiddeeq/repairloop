@@ -1,0 +1,68 @@
+{
+  "models": [
+    {
+      "api_version": "2023-06-01",
+      "base_url": "https://api.anthropic.com/v1",
+      "class": "AnthropicModel",
+      "model_id": "claude-sonnet-5",
+      "name": "frontier",
+      "seed": null,
+      "temperature": null
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder-next",
+      "name": "qwen-next",
+      "provider_order": [
+        "Parasail"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder",
+      "name": "qwen-480b",
+      "provider_order": [
+        "Venice"
+      ],
+      "require_quantization": "fp8",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+      "name": "qwen-30b",
+      "provider_order": [
+        "Novita"
+      ],
+      "require_quantization": "fp8",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "openai/gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "purpose": "format/output-envelope gate",
+  "substrate": "bigcodebench-full",
+  "tasks": 40
+}

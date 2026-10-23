@@ -1,0 +1,42 @@
+# The driver/analysis environment. The GRADING environment is separate and
+# pinned in constraints-grade.txt -- it is the one whose versions decide
+# pass/fail, and it deliberately holds 2024-era libraries because the benchmark
+# reference solutions were written against those.
+#
+# Every run records the resolved versions of both environments in its manifest
+# (see src/repairloop/util/provenance.py), so a result can always be traced to
+# the environment that produced it.
+pytest>=8.0
+
+# Static analysis. PINNED EXACTLY, and this matters more than it looks: these
+# tools produce the feedback the ALL-* arms are shown, so their findings are an
+# experimental stimulus, not a convenience. A minor-version bump that adds one
+# check silently changes what the model was told, and the arm is no longer
+# comparable with runs made before the bump.
+#
+# flake8 is pinned WITH its plugins. Flake8 contributes almost no checks of its
+# own -- pycodestyle, pyflakes and mccabe do -- so pinning `flake8` alone leaves
+# the actual rule set floating.
+flake8==7.3.0
+pycodestyle==2.14.0
+pyflakes==3.4.0
+mccabe==0.7.0
+radon==6.0.1
+bandit==1.9.4
+
+# NOT semgrep. It was evaluated (see LICENSING.md) and deliberately left out:
+# the CE engine is fine, but the Registry rule packs are proprietary and cannot
+# be redistributed, which would make the static-analysis channel unreproducible
+# from the artifact alone. Bandit (Apache-2.0) supplies the security findings.
+#
+# NOT mutmut. Hidden-suite mutation validation needs mutants of the REFERENCE
+# solution graded through our own two-sided runner, which is what
+# scripts/audit_mutation.py does; a general-purpose mutation tester does not
+# express that. mutmut is listed in LICENSING.md as evaluated, not as used.
+
+# Analysis
+pandas>=2.2
+numpy>=1.26
+statsmodels>=0.14
+scipy>=1.12
+matplotlib>=3.8

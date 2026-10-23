@@ -1,0 +1,102 @@
+{
+  "arms": [
+    "N",
+    "EXEC-F",
+    "EXEC-G",
+    "ALL-F",
+    "ALL-G"
+  ],
+  "budget_tokens": 2500000,
+  "dry_run": false,
+  "environment": {
+    "code": {
+      "branch": "main",
+      "code_tree_clean": false,
+      "commit": "4c26c2381eaba71c6d5b1fb2dd88f7b748fe7da6",
+      "n_generated_files_changed": 31,
+      "uncommitted_code": [
+        "scripts/build_splits.py",
+        "scripts/run_experiment.py",
+        "src/repairloop/loop/driver.py",
+        "src/repairloop/substrates/base.py",
+        "tests/test_driver.py",
+        "scripts/audit_prompts.py"
+      ]
+    },
+    "driver_env": {
+      "analysers": {
+        "bandit": "1.9.4",
+        "flake8": "7.3.0",
+        "mccabe": "0.7.0",
+        "pycodestyle": "2.14.0",
+        "pyflakes": "3.4.0",
+        "radon": "6.0.1"
+      },
+      "machine": "arm64",
+      "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+      "python": "3.13.7"
+    },
+    "grading_env": {
+      "machine": "arm64",
+      "packages": {
+        "Pillow": "12.3.0",
+        "matplotlib": "3.8.4",
+        "numpy": "1.26.4",
+        "pandas": "2.2.2",
+        "requests": "2.34.2",
+        "scikit-learn": "1.4.2",
+        "scipy": "1.13.1",
+        "statsmodels": "0.14.2"
+      },
+      "python": "3.12.14"
+    },
+    "splits": {
+      "bigcodebench-full": "8c8e4058f8d771ef"
+    }
+  },
+  "horizon": 5,
+  "models": [
+    {
+      "api_version": "2023-06-01",
+      "base_url": "https://api.anthropic.com/v1",
+      "class": "AnthropicModel",
+      "model_id": "claude-sonnet-5",
+      "name": "frontier",
+      "seed": null,
+      "temperature": null
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "qwen/qwen3-coder-next",
+      "name": "code-open",
+      "provider_order": [
+        "Parasail"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    {
+      "allow_fallbacks": false,
+      "base_url": "https://openrouter.ai/api/v1",
+      "class": "OpenAICompatibleModel",
+      "model_id": "openai/gpt-oss-120b",
+      "name": "small-open",
+      "provider_order": [
+        "DeepInfra"
+      ],
+      "require_quantization": "bf16",
+      "seed": 0,
+      "temperature": 0.0
+    }
+  ],
+  "run_id": "gatecheck2",
+  "sample_seed": 20260817,
+  "started_at": "2026-08-18T11:01:11",
+  "substrates": [
+    "bigcodebench-full"
+  ],
+  "task_limit": null
+}
