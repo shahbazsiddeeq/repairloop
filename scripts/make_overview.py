@@ -128,9 +128,9 @@ def main():
     ax.add_patch(FancyBboxPatch((0, 0.04), W, 0.34, boxstyle="round,pad=0,rounding_size=0.05", fc="white", ec=GRID, lw=0.6, zorder=1))
     t1 = "Probes and reruns on the same cells: "
     ax.text(0.1, 0.285, t1, ha="left", va="center", fontsize=FS, color=INK, weight="bold", zorder=4)
-    ax.text(0.1 + tw(t1, FS, "bold"), 0.285, "saturated cells (118), control wording, post-green wording A / B / C, randomized A/B rerun, corrected harness",
+    ax.text(0.1 + tw(t1, FS, "bold"), 0.285, "saturated cells (118), control wording, post-green wording A / B / C, randomized A/B rerun, corrected harness, five-arm corrected reruns",
             ha="left", va="center", fontsize=FS, color=INK, zorder=4)
-    ax.text(0.1, 0.13, "Whole study: 13,831 trajectories, 69,155 recorded prompts audited for hidden-side content (0 leaks), serving provider verified on every call.",
+    ax.text(0.1, 0.13, "Whole study: 15,871 trajectories, 79,355 recorded prompts audited for hidden-side content (0 leaks), serving provider verified on every call.",
             ha="left", va="center", fontsize=FS, color=MUTED, zorder=4)
 
     args.out.mkdir(parents=True, exist_ok=True)

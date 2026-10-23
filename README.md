@@ -15,7 +15,8 @@ horizon of K=5 turns from one shared turn-0 program per (task, model) cell,
 and graded against a hidden half of each task's test suite that the model never
 sees. The package also holds the six corrected-harness rerun stores (decisions
 D36 to D38) that re-test the static-feedback and gate contrasts after two
-harness defects found in review were fixed; the original stores are the
+harness defects found in review were fixed, and the two later five-arm
+corrected reruns `corrected-sat` and `corrected-ep` (D44, no freeze record); the original stores are the
 implemented-pipeline result and the reruns are the reference for the corrected
 pipeline (Section 9).
 
@@ -34,7 +35,7 @@ pipeline (Section 9).
 | `runs/serving-path-check/` | The 570 frontier-model trajectories served through a second vendor. Kept apart so they can never be pooled with the main run; used only for the serving-path check. |
 | `prereg/` | The pre-registration rows of the project decision log, extracted verbatim by row id (D3, D21, D24, D29, D32, D36, D37), with dates. |
 | `LICENSE`, `LICENSES/`, `LICENSING.md`, `NOTICE.md` | Apache-2.0 for the harness; the upstream licence texts; the per-source licence audit; the attribution notices required for derived material. |
-| `docs/study_overview.png` | The study overview figure with the final counts (13,831 trajectories over the main run, the replication, the three probes and the six reruns; 69,155 audited prompts). |
+| `docs/study_overview.png` | The study overview figure with the final counts (15,871 trajectories over the main run, the replication, the three probes, the randomized A/B rerun, the six reruns and the two five-arm corrected reruns; 79,355 audited prompts). |
 | `MANIFEST.json` | SHA-256 and size of every file; per-store trajectory counts, arm and model composition; the copy-time redactions applied when the package was assembled. |
 
 If the stores are shipped compressed (`runs/**/*.jsonl.gz`, done when a
@@ -216,8 +217,10 @@ clean. Non-zero exit on any leak. Needs the upstream data (Section 3).
 ```
 
 Every store's audit as published found 0 leaks and 0 missing prompts:
-69,155 feedback turns across the main run, the replication, the three probes
-and the six corrected-harness reruns (13,400 of them in the reruns). The
+79,355 feedback turns across the main run, the replication, the three probes,
+the randomized A/B rerun, the six corrected-harness reruns (13,400 of them in
+the reruns) and the two five-arm corrected reruns (10,200; `corrected-sat`
+2,950 and `corrected-ep` 7,250, audited 24 Oct with the same script). The
 `--newline-fix` and `--aligned-feedback` flags change what the static and
 execution blocks contain, so the rerun stores were audited with the same
 script and the same hidden-side vocabulary as the originals. Whole-identifier
@@ -243,7 +246,10 @@ attribution over the main run, the replication and the three earlier probes
 (44,005 calls): one backend per model, zero reroutes. The post-green probe and
 the six reruns carry the same per-response backend field in every trajectory
 record (13,402 attributed calls in the reruns, again one backend per model),
-which is how the paper's total of 69,182 attributed calls is reached.
+which gave the earlier total of 69,182 attributed calls. The two five-arm
+corrected reruns add 10,205 (10,200 feedback turns plus 5 turn-0
+regenerations on the `corrected-ep` resume), one backend per model as before,
+for the paper's total of 79,387 attributed calls.
 
 **Reference and mutation audits (grading environment, upstream data).**
 
@@ -283,7 +289,8 @@ shipped store reproduces the behaviour that produced it). Every run manifest
 carries a `harness` block and every trajectory record a `harness` field that
 state which flags were on when that record was written, so the flag state of
 any trajectory can be read without consulting this document. The six rerun
-stores were produced with the flags on, as their manifests record
+stores and the two five-arm corrected reruns (both flags on) were produced
+with the flags on, as their manifests record
 (`newline-*`: `newline_fix`; `aligned-*`: `aligned_feedback` and
 `shuffle_arm_order`, with `arm_order_position` on each record); every other
 store was produced with all flags off. The flags are passed to
@@ -306,7 +313,7 @@ file (`test_turn_zero_is_always_accepted_even_by_gates`,
 
 Two properties of the original stores that the paper discloses and that these
 flags exist to correct: in every store produced with the flags off (all stores
-other than the six reruns), (a) the ALL arms' static block always listed the
+other than the six reruns and the two five-arm corrected reruns), (a) the ALL arms' static block always listed the
 extractor-introduced missing-newline finding, so every ALL-arm feedback turn
 ended with "Fix the issues above." and none with the finalise sentence; (b)
 after a gate rejection the execution block described the rejected candidate
@@ -349,11 +356,14 @@ build and validate the harness and feed no reported estimate.
 | `aligned-so` | The same two arms under the same two flags on all 226 main-run `signal_only` cells | 452 | D37, D38 |
 
 The paper's totals: 6,050 (main) + 1,450 (replication) + 2,709 (three probes:
-590 + 353 + 353 + 1,413) + 2,680 (six corrected-harness reruns: 706 + 386 +
-118 + 632 + 386 + 452) = 13,831 trajectories, 69,155 audited feedback prompts
-(13,400 of them in the reruns), 69,182 attributed model calls (13,402 in the
-reruns). Token totals: main 67.8M, replication 8.06M, probes 28.6M, reruns
-23.4M. The 570 serving-path trajectories are kept separate and are outside
+590 + 353 + 353 + 1,413) + 942 (randomized A/B rerun: 706 + 236) + 2,680 (six
+corrected-harness reruns: 706 + 386 + 118 + 632 + 386 + 452) + 2,040 (two
+five-arm corrected reruns: 590 + 1,450) = 15,871 trajectories, 79,355 audited
+feedback prompts (13,400 in the six reruns, 10,200 in the five-arm reruns),
+79,387 attributed model calls (13,402 and 10,205). Token totals: main 67.8M,
+replication 8.06M, probes 28.6M, randomized A/B rerun 10.2M, six reruns 23.4M,
+five-arm corrected reruns 14.2M (5.77M + 8.44M); 152.3M in all. The 570
+serving-path trajectories are kept separate and are outside
 those totals, as are the prescreens and the development stores. Every store
 the paper reports from is complete as shipped; `MANIFEST.json` carries the
 count of each and `analyse_reruns.py` reports an empty `missing` list.
@@ -401,6 +411,7 @@ Dates are 2026. Rows marked D-number are reproduced verbatim in `prereg/`.
 - Oct 21: joint success (`joint_all_passed`) added as a second, post hoc endpoint after the first supervisor review; contrasts reuse the pre-registered families and are labelled post hoc in the paper (D44).
 - Oct 22, 15:08: `corrected-sat`, `corrected-ep` and `corrected-main` launched together as five-arm reruns under both corrections with shuffled arm order, **without a freeze record**; read with the main analysis's contrasts and families; `corrected-main` paused incomplete on Oct 23 and is not shipped (D44).
 - Oct 23: joint-success reading of `aligned-so` at the supervisor's request (`data/audit/analysis_aligned-so_joint_all_passed_by-stratum.json`, D44).
+- Oct 24: `corrected-sat` and `corrected-ep` folded into the study totals (15,871 trajectories, 79,355 audited feedback prompts, 79,387 attributed calls, 152.3M tokens); both stores audited with `scripts/audit_prompts.py` (0 leaks, 0 missing prompts) and checked for one serving backend per model; `docs/study_overview.png` regenerated with the new totals. `corrected-main` remains paused and unshipped.
 
 ## 9. What cannot be reproduced, stated plainly
 
@@ -417,11 +428,13 @@ Dates are 2026. Rows marked D-number are reproduced verbatim in `prereg/`.
   vendor can re-point; a rerun months later may reach different weights.
 - **Costs.** Re-running the main experiment costs on the order of USD 150 in
   model calls (67.8M tokens); the replication 8.06M tokens; the three probes
-  28.6M; the six corrected-harness reruns 23.4M (about USD 55). Everything
+  28.6M; the randomized A/B rerun 10.2M; the six corrected-harness reruns
+  23.4M (about USD 55); the two five-arm corrected reruns 14.2M. Everything
   downstream of the stores (grading of stored programs, audits, analysis,
   figures) is free and reproduces exactly from this package.
 - **Two harness generations are shipped, and they are not interchangeable.**
-  Every store other than the six reruns was produced with the missing-newline
+  Every store other than the six reruns and the two five-arm corrected reruns
+  was produced with the missing-newline
   finding present in the ALL arms' static block and with the post-rejection
   execution block describing the rejected candidate; those stores are the
   *implemented-pipeline* result and are reproduced only with `--newline-fix`
@@ -465,8 +478,9 @@ revision sentence) run as two conditions inside each cell in per-cell randomized
 `arm_order_position`, and `completed_at`. Regenerate the analysis with
 `.venv/bin/python scripts/analyse_e1.py` (writes `data/audit/e1_confirmation.json`); audit with
 `scripts/audit_prompts.py --run e1-sw` and `--run e1-sat`. The pre-registration (D39) and the
-outcome (D40) are in `prereg/` and the decision log. Totals including these stores: 13,831
-trajectories, 69,155 audited prompts, 69,182 attributed calls.
+outcome (D40) are in `prereg/` and the decision log. Totals at that point, before the
+corrected-harness reruns: 13,831 trajectories, 69,155 audited prompts, 69,182 attributed
+calls; section 7 gives the current totals (15,871; 79,355; 79,387).
 
 ## Addendum (23 October 2026): the two traces reported in Section IV-B (stores e1-sw and e1-sat)
 

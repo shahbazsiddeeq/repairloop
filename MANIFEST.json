@@ -1,7 +1,7 @@
 {
  "package": "repairloop-artifact",
- "built_at_utc": "2026-10-23T17:33:07+00:00",
- "source_commit": "7b45303a99dd01ff2617ada33c839c8d3951d7a1",
+ "built_at_utc": "2026-10-23T23:14:12+00:00",
+ "source_commit": "ef1fb8ad2c2cd8c77713611bf9ca77526a3b1d30",
  "source_tree_clean": false,
  "layout": {
   "runs/": "one JSONL store per run id, one trajectory per line, plus <run id>.manifest.json (stores gzip-compressed; gunzip before use)",
@@ -1132,8 +1132,8 @@
    "bytes": 3546
   },
   "README.md": {
-   "sha256": "630d5b2f9204c4993cc871045c8291447a19594b50290c7b0e9f284e0ef5e351",
-   "bytes": 76512
+   "sha256": "d489cc41eedd3c8599f6f64b398dab20626adba5a7c1166a1cc5dc90f6a0ef4c",
+   "bytes": 77942
   },
   "configs/final.json": {
    "sha256": "5d856089ab06d1e5448d27313485726170f029f3edec2ed05150ab848a70d8c9",
@@ -1396,8 +1396,8 @@
    "bytes": 1432
   },
   "docs/study_overview.png": {
-   "sha256": "ae30269ef857a30ef27ed56fbd97ac5966d405c3862dd137b09e6e679388f9c7",
-   "bytes": 298905
+   "sha256": "4fe8ad5e8b1a41c477f8e008e3db2ce59cf1f2f7a3304951ffb45adb1d7bf6e0",
+   "bytes": 170826
   },
   "prereg/D21.md": {
    "sha256": "206eaee411a364b5fa6034c188dd7526202acfaa1953f94d798d7b8c61100997",
@@ -1896,8 +1896,8 @@
    "bytes": 12192
   },
   "scripts/make_overview.py": {
-   "sha256": "72a0908a34cea2338483422a3433ef64e22e32998354a40391ab1d3f7a7e1185",
-   "bytes": 8137
+   "sha256": "ae0f5cddd87b55813762ab7c804482dcd0805529abcec7852396db53c2cf8019",
+   "bytes": 8164
   },
   "scripts/measure_variance.py": {
    "sha256": "36ecf01bb04499376783489d0a5bf1b05bb69470fd7f9ede13f90d338c84c481",
