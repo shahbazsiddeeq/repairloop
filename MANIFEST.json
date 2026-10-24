@@ -1,7 +1,7 @@
 {
  "package": "repairloop-artifact",
- "built_at_utc": "2026-10-23T23:14:12+00:00",
- "source_commit": "ef1fb8ad2c2cd8c77713611bf9ca77526a3b1d30",
+ "built_at_utc": "2026-10-24T08:01:30+00:00",
+ "source_commit": "6f109a03af906633f75dc7117c7e62230bad3e01",
  "source_tree_clean": false,
  "layout": {
   "runs/": "one JSONL store per run id, one trajectory per line, plus <run id>.manifest.json (stores gzip-compressed; gunzip before use)",
@@ -1077,7 +1077,7 @@
   }
  ],
  "scan": {
-  "text_files_scanned": 222,
+  "text_files_scanned": 223,
   "identifying_strings_checked": 14,
   "key_pattern": "sk-[A-Za-z0-9-]{10,}",
   "hits": 0
@@ -1132,8 +1132,8 @@
    "bytes": 3546
   },
   "README.md": {
-   "sha256": "d489cc41eedd3c8599f6f64b398dab20626adba5a7c1166a1cc5dc90f6a0ef4c",
-   "bytes": 77942
+   "sha256": "89a78715bce0d6ba31e82fc9624b1eec5f891e481f3d616d40117ceedd28dd98",
+   "bytes": 78296
   },
   "configs/final.json": {
    "sha256": "5d856089ab06d1e5448d27313485726170f029f3edec2ed05150ab848a70d8c9",
@@ -1790,6 +1790,10 @@
   "scripts/analyse_mixture_models.py": {
    "sha256": "d75fe44fa1d28c193a17846d285cb34e5fb964c279ddbb33e8d139c78741f843",
    "bytes": 7745
+  },
+  "scripts/analyse_model_edits.py": {
+   "sha256": "dc3883792f5812da329353306b726257d4bb054adb37aba69fe71aa9a6533ca0",
+   "bytes": 2702
   },
   "scripts/analyse_postgreen.py": {
    "sha256": "55c12ea7428e0cdbb8558371282f2ba409bc0d1f90cdd910b3359dc08a9807da",

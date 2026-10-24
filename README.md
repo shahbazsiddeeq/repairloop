@@ -1672,3 +1672,4 @@ signal_only rerun (`--run aligned-so --endpoint joint_all_passed --strata by-str
 Not shipped: the `corrected-main` store, a five-arm corrected rerun of the 1,210 main-run cells that was
 incomplete (196 cells) when this package was built and is not used by the paper; it is excluded with
 `--skip-store corrected-main` and recorded under `skipped_stores` in `MANIFEST.json`.
+`scripts/analyse_model_edits.py` reads these two files and prints the per-model edit activity of N and EXEC-F in the main-run `silent_wrong` cells reported in Section IV-A of the paper (share of trajectories edited, distinct programs per trajectory, primary endpoint, share with a hidden regression); run it with `python scripts/analyse_model_edits.py`.
