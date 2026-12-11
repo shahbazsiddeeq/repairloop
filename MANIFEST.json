@@ -1,7 +1,7 @@
 {
  "package": "repairloop-artifact",
- "built_at_utc": "2026-10-24T08:01:30+00:00",
- "source_commit": "6f109a03af906633f75dc7117c7e62230bad3e01",
+ "built_at_utc": "2026-12-11T08:59:23+00:00",
+ "source_commit": "aa598a215cc089ccb4cdf167591c5f92d04fca55",
  "source_tree_clean": false,
  "layout": {
   "runs/": "one JSONL store per run id, one trajectory per line, plus <run id>.manifest.json (stores gzip-compressed; gunzip before use)",
@@ -1016,11 +1016,6 @@
    "count": 1
   },
   {
-   "file": "pyproject.toml",
-   "kind": "pyproject authors -> Anonymous",
-   "count": 1
-  },
-  {
    "file": "runs/control-v2.jsonl",
    "kind": "absolute path -> <REPO>/<PROJECT>/<HOME>",
    "count": 6
@@ -1077,8 +1072,8 @@
   }
  ],
  "scan": {
-  "text_files_scanned": 223,
-  "identifying_strings_checked": 14,
+  "text_files_scanned": 227,
+  "identifying_strings_checked": 3,
   "key_pattern": "sk-[A-Za-z0-9-]{10,}",
   "hits": 0
  },
@@ -1107,9 +1102,13 @@
   "corrected-main"
  ],
  "files": {
+  "CITATION.cff": {
+   "sha256": "9b83c2e65ee013a8ad0e5c015fa4d438b276d55a7511d66398fe8849c0a3ddc2",
+   "bytes": 1380
+  },
   "LICENSE": {
-   "sha256": "1be05212bbc3e8a3b410502ff52011aa94ac2ce96520ffa59392ab3ef84c3deb",
-   "bytes": 11883
+   "sha256": "d70f4982b3d76cf2de4645d4cb1bfbc0ec71a502455ddcb87805a8865c9d70e7",
+   "bytes": 11859
   },
   "LICENSES/BigCodeBench-Apache-2.0.txt": {
    "sha256": "a858540b8dfd0c74db6953edaae85bde0b671643a7e2fb04a065f4dfd25fc28c",
@@ -1132,8 +1131,8 @@
    "bytes": 3546
   },
   "README.md": {
-   "sha256": "89a78715bce0d6ba31e82fc9624b1eec5f891e481f3d616d40117ceedd28dd98",
-   "bytes": 78296
+   "sha256": "db9246826737c760d654d689ea7fe0e67037ae72251ce01dbc6d6343490631fd",
+   "bytes": 78974
   },
   "configs/final.json": {
    "sha256": "5d856089ab06d1e5448d27313485726170f029f3edec2ed05150ab848a70d8c9",
@@ -1315,6 +1314,10 @@
    "sha256": "e65690f3ec68ad073473595c20f8621fe4f8d9323eb8789ce0831ceeba1cd82e",
    "bytes": 488
   },
+  "data/audit/q_by_killrate.json": {
+   "sha256": "8f00456dc7c285b4ca7dedb228c80bc2aadbdc3dc7389df2e00ae1fdb3263782",
+   "bytes": 1072
+  },
   "data/audit/reference_audit_summary.json": {
    "sha256": "de35c90e63b757f07266bb0b72e8eaedbbcced990245206dec99c53fac568208",
    "bytes": 1030
@@ -1448,8 +1451,8 @@
    "bytes": 28781
   },
   "pyproject.toml": {
-   "sha256": "7fe490abb56ccb414990a70d4d79f7e11263f66808260d7917acbde7b1b1b4fc",
-   "bytes": 1885
+   "sha256": "883c6448a1bbcefa24b8b2ca398e4ead9712b1b5cb2527104680e3c25b0bec0b",
+   "bytes": 2020
   },
   "requirements-grade.lock": {
    "sha256": "b5fbfab2cbb1217b327edcccaa64a9fdccbadd417da6a05bb97dbff96f1a0fbf",
@@ -1803,6 +1806,10 @@
    "sha256": "7298ee7b5f75197264931d2e9362079e13b221c84e881e0718d2c859a63d40a6",
    "bytes": 3693
   },
+  "scripts/analyse_q_by_killrate.py": {
+   "sha256": "8977196c13298702aed9c8292b380d8aab00b5c0661ad5f25cc5c8a2ee96f966",
+   "bytes": 3179
+  },
   "scripts/analyse_reruns.py": {
    "sha256": "ee09c0f1e4d440bb716b24267f40f37dc7a045f4e62ad7ecbeef939db82643f1",
    "bytes": 8798
@@ -1866,6 +1873,10 @@
   "scripts/export_processed.py": {
    "sha256": "aee27ce2110c78a129817d129d7900513a721719f2f472f4b86c6de9fc992299",
    "bytes": 4783
+  },
+  "scripts/export_workbook.py": {
+   "sha256": "3acbabad211e185846fa356d815fc5ee7885b94b212940bdd1901be29aa302a7",
+   "bytes": 8927
   },
   "scripts/fetch_upstream.py": {
    "sha256": "123e90602c994ff1374dc938a7181800022f81701f45e2fdaf8493fa3f623f74",

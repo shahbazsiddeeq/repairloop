@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "Repair-loop study: implementation, run stores, audits, and protocol record"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/shahbazsiddeeq/repairloop"
+authors:
+  - given-names: "Shahbaz"
+    family-names: "Siddeeq"
+    affiliation: "Tampere University, Finland"
+  - given-names: "Muhammad"
+    family-names: "Waseem"
+    affiliation: "Tampere University, Finland"
+  - given-names: "Jussi"
+    family-names: "Rasku"
+    affiliation: "Tampere University, Finland"
+  - given-names: "Mika"
+    family-names: "Saari"
+    affiliation: "Tampere University, Finland"
+  - given-names: "Pekka"
+    family-names: "Abrahamsson"
+    affiliation: "Tampere University, Finland"
+preferred-citation:
+  type: conference-paper
+  title: "Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair"
+  year: 2027
+  collection-title: "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Agentic AI for Software Engineering Track"
+  authors:
+    - given-names: "Shahbaz"
+      family-names: "Siddeeq"
+    - given-names: "Muhammad"
+      family-names: "Waseem"
+    - given-names: "Jussi"
+      family-names: "Rasku"
+    - given-names: "Mika"
+      family-names: "Saari"
+    - given-names: "Pekka"
+      family-names: "Abrahamsson"

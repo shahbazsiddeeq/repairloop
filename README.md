@@ -1,6 +1,6 @@
-# Artifact: feedback channel, acceptance policy and held-out correctness in LLM repair loops
+# Artifact: Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair
 
-This package accompanies a double-anonymous submission. It contains the
+This package accompanies the paper "Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair" by Shahbaz Siddeeq, Muhammad Waseem, Jussi Rasku, Mika Saari, and Pekka Abrahamsson (Tampere University, Finland), accepted at SANER 2027, Agentic AI for Software Engineering track. `CITATION.cff` gives the citation. The experimental dataset as an Excel workbook and CSV files is in the companion repository https://github.com/shahbazsiddeeq/repairloop-dataset. The package contains the
 complete harness (`repairloop`), the frozen test splits, every run store with
 per-turn feedback text and prompt hashes, every audit output the paper cites,
 the pre-registration records, and the scripts that regenerate each reported
@@ -163,6 +163,7 @@ invocation cannot present itself as the full probe.
 ./.venv/bin/python scripts/analyse_review_addenda.py            # per-arm tokens, quality baselines with CIs
 ./.venv/bin/python scripts/audit_split_sensitivity.py --analyse # alternative salted splits (needs --grade first, grading environment)
 ./.venv/bin/python scripts/analyse_mixture.py                  # break-even q thresholds of Section IV-H -> data/audit/mixture_sensitivity.json
+./.venv/bin/python scripts/analyse_q_by_killrate.py            # silently wrong share q by hidden-suite mutant kill rate, and on the replication (stopping paragraph; post hoc, added for the camera-ready) -> data/audit/q_by_killrate.json
 ./.venv/bin/python scripts/make_overview.py                    # the paper's Fig. 1, study overview (no data needed) -> data/figures/
 ./.venv/bin/python scripts/make_figure_row.py --run main        # the paper's Fig. 2 (four result panels, print width) -> data/figures/
 ./.venv/bin/python scripts/make_figures.py --run main           # per-stratum two-panel figures -> data/figures/

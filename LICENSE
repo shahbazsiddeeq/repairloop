@@ -186,7 +186,7 @@
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright [yyyy] [name of copyright owner]
+   Copyright 2026 Shahbaz Siddeeq, Muhammad Waseem, Jussi Rasku, Mika Saari, and Pekka Abrahamsson
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -203,9 +203,8 @@
 -------------------------------------------------------------------------------
 
 -------------------------------------------------------------------------------
-NOTE FOR ANONYMOUS REVIEW: the copyright owner field above is intentionally left
-as the Apache template placeholder while this artifact is under double-anonymous
-review. It is filled in at camera-ready.
+Copyright 2026 Shahbaz Siddeeq, Muhammad Waseem, Jussi Rasku, Mika Saari, and Pekka Abrahamsson,
+Tampere University, Finland.
 
 This licence covers the original code in this repository. Material derived from
 third-party benchmarks retains its own licence; see NOTICE.md and LICENSING.md.

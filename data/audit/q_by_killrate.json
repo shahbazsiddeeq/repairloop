@@ -1,0 +1,63 @@
+{
+ "note": "exploratory, post hoc, not pre-registered; descriptive shares, no inference",
+ "main": {
+  "all": {
+   "silent_wrong": 353,
+   "saturated": 2076,
+   "q": 0.1453
+  },
+  "no_kill_rate": {
+   "silent_wrong": 52,
+   "saturated": 421,
+   "q": 0.1099
+  },
+  "bands": {
+   "[0.00,0.25)": {
+    "silent_wrong": 69,
+    "saturated": 492,
+    "q": 0.123
+   },
+   "[0.25,0.50)": {
+    "silent_wrong": 48,
+    "saturated": 292,
+    "q": 0.1412
+   },
+   "[0.50,0.75)": {
+    "silent_wrong": 68,
+    "saturated": 404,
+    "q": 0.1441
+   },
+   "[0.75,1.00]": {
+    "silent_wrong": 116,
+    "saturated": 467,
+    "q": 0.199
+   }
+  },
+  "all_mutants_killed": {
+   "silent_wrong": 72,
+   "saturated": 382,
+   "q": 0.1586
+  }
+ },
+ "replication": {
+  "all": {
+   "silent_wrong": 193,
+   "saturated": 1330,
+   "q": 0.1267
+  },
+  "humanevalplus": {
+   "silent_wrong": 31,
+   "saturated": 444,
+   "q": 0.0653
+  },
+  "mbppplus": {
+   "silent_wrong": 162,
+   "saturated": 886,
+   "q": 0.1546
+  }
+ },
+ "saturated_share_undetected_to_reach_break_even": {
+  "A": 0.209,
+  "B": 0.382
+ }
+}
