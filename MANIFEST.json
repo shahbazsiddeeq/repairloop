@@ -1,7 +1,7 @@
 {
  "package": "repairloop-artifact",
- "built_at_utc": "2026-12-11T08:59:23+00:00",
- "source_commit": "aa598a215cc089ccb4cdf167591c5f92d04fca55",
+ "built_at_utc": "2026-12-11T09:50:23+00:00",
+ "source_commit": "2289a65fdfe687b94ea16e6bd485b16de88f8b7a",
  "source_tree_clean": false,
  "layout": {
   "runs/": "one JSONL store per run id, one trajectory per line, plus <run id>.manifest.json (stores gzip-compressed; gunzip before use)",
@@ -1103,8 +1103,8 @@
  ],
  "files": {
   "CITATION.cff": {
-   "sha256": "9b83c2e65ee013a8ad0e5c015fa4d438b276d55a7511d66398fe8849c0a3ddc2",
-   "bytes": 1380
+   "sha256": "acda42ab170950719bed8784112815143e5f00e6babb6b5345e0ca5b1e34629b",
+   "bytes": 1411
   },
   "LICENSE": {
    "sha256": "d70f4982b3d76cf2de4645d4cb1bfbc0ec71a502455ddcb87805a8865c9d70e7",
@@ -1131,8 +1131,8 @@
    "bytes": 3546
   },
   "README.md": {
-   "sha256": "db9246826737c760d654d689ea7fe0e67037ae72251ce01dbc6d6343490631fd",
-   "bytes": 78974
+   "sha256": "1fb574617bfd21ee261605078315eb363965f60cd72be0b86b1fa757a9826ae4",
+   "bytes": 79074
   },
   "configs/final.json": {
    "sha256": "5d856089ab06d1e5448d27313485726170f029f3edec2ed05150ab848a70d8c9",

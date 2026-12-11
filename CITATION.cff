@@ -4,6 +4,7 @@ title: "Repair-loop study: implementation, run stores, audits, and protocol reco
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/shahbazsiddeeq/repairloop"
+doi: "10.5281/zenodo.25084349"
 authors:
   - given-names: "Shahbaz"
     family-names: "Siddeeq"

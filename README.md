@@ -1,6 +1,6 @@
 # Artifact: Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair
 
-This package accompanies the paper "Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair" by Shahbaz Siddeeq, Muhammad Waseem, Jussi Rasku, Mika Saari, and Pekka Abrahamsson (Tampere University, Finland), accepted at SANER 2027, Agentic AI for Software Engineering track. `CITATION.cff` gives the citation. The experimental dataset as an Excel workbook and CSV files is in the companion repository https://github.com/shahbazsiddeeq/repairloop-dataset. The package contains the
+This package accompanies the paper "Hidden Faults Despite Passing Tests: An Empirical Study of Iterative LLM Code Repair" by Shahbaz Siddeeq, Muhammad Waseem, Jussi Rasku, Mika Saari, and Pekka Abrahamsson (Tampere University, Finland), accepted at SANER 2027, Agentic AI for Software Engineering track. `CITATION.cff` gives the citation. The archived copy of this package and of the dataset is at https://doi.org/10.5281/zenodo.25084349. The experimental dataset as an Excel workbook and CSV files is in the companion repository https://github.com/shahbazsiddeeq/repairloop-dataset. The package contains the
 complete harness (`repairloop`), the frozen test splits, every run store with
 per-turn feedback text and prompt hashes, every audit output the paper cites,
 the pre-registration records, and the scripts that regenerate each reported
